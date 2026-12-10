@@ -23,7 +23,7 @@ jobs:
       - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/discover_topics.py --min-stars 500 --months 18
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
           # A personal access token lets the PR trigger CI; GITHUB_TOKEN-created PRs don't run workflows.
           token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}

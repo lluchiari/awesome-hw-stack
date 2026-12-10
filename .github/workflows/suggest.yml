@@ -38,7 +38,7 @@ jobs:
           args: --config lychee.toml --accept 200..=299,403,429 --no-progress new-urls.txt
           fail: false
 
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
           # A personal access token lets the PR trigger CI; GITHUB_TOKEN-created PRs don't run workflows.
           token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
