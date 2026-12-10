@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Components & Materials — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Advances in film resistor technology
+  url: https://passive-components.eu/advances-in-film-resistor-technology/
+  description: Thin and thick film resistor construction, stability and pulse handling.
+  sub: passives
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Richi's Lab
+  url: https://www.richis-lab.de/index.htm
+  description: Decapped chips and die photos with analysis of IC internals.
+  sub: semiconductors
+  type: website
+  level: advanced
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: All about magnetization direction (K&J Magnetics)
+  url: https://www.kjmagnetics.com/blog.asp?p=magnetization-direction
+  description: How magnet magnetization directions are specified and why they matter.
+  sub: magnetics
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: e-Magnetica
+  url: https://www.e-magnetica.pl/doku.php/start
+  description: Encyclopedia of magnetism, magnetic materials, devices and sensors.
+  sub: magnetics
+  type: website
+  level: advanced
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: K&J Magnetics
+  url: https://www.kjmagnetics.com/
+  description: Magnet supplier with excellent calculators and technical blog.
+  sub: magnetics
+  type: vendor
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Magpylib
+  url: https://magpylib.readthedocs.io/en/stable/
+  description: Python library for fast analytical magnetic field computation.
+  sub: magnetics
+  type: library
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TI Magnetic Sense Simulator (TIMSS)
+  url: https://webench.ti.com/timss/
+  description: Online simulator for Hall-effect sensor and magnet placement.
+  sub: magnetics
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Magnetic angle sensors: resolution explained (MPS)'
+  url: https://www.monolithicpower.com/en/magnetic-angle-sensors-resolution-explained
+  description: Resolution, noise and accuracy in magnetic angle sensors.
+  sub: sensors
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Sinais de encoder incremental: HTL ou TTL (POSITAL)'
+  url: https://www.posital.com/pt/produtos/interface-de-comunicacao/incremental/incremental-encoder.php
+  description: Comparison of push-pull HTL and RS-422 TTL encoder outputs.
+  sub: sensors
+  type: article
+  level: intermediate
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Edmund Optics Knowledge Center
+  url: https://www.edmundoptics.com/knowledge-center/
+  description: Application notes and tutorials on optics, lasers and imaging.
+  sub: optics
+  type: website
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+  original_url: https://www.edmundoptics.com/knowledge-center?Query=&CategoryId=33613&
+- name: Introdução à safira óptica
+  url: https://chineselens.com/pt/introduction-to-optical-sapphire/
+  description: Optical sapphire properties and uses.
+  sub: optics
+  type: article
+  level: intermediate
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Hirose Electric
+  url: https://www.hirose.com/en/product
+  description: Connector manufacturer catalogue (board-to-board, FPC, RF).
+  sub: connectors
+  type: vendor
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Ladd Industries (DEUTSCH connectors)
+  url: https://laddinc.com/
+  description: Distributor of DEUTSCH sealed connectors used in vehicles and industrial gear.
+  sub: connectors
+  type: vendor
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TKP Connectors
+  url: http://www.tkp.com.tw/en/index.html
+  description: Terminals and connectors manufacturer (Taiwan).
+  sub: connectors
+  type: vendor
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ChipDocs – National Semiconductor
+  url: http://www.chipdocs.com/manufacturers/NSC.html
+  description: Manufacturer logo and part references for National Semiconductor.
+  sub: marking-codes
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Device marking conventions (TI/National)
+  url: https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/151/devicemarkingconventions.pdf
+  description: TI document explaining marking codes for National Semiconductor parts.
+  sub: marking-codes
+  type: docs
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: IC logos (Elnec)
+  url: https://www.elnec.com/en/support/ic-logos/?method=logo
+  description: Identify chip manufacturers by their package logo.
+  sub: marking-codes
+  type: website
+  level: all
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Yoo Need One - SMD Marking Database
+  url: https://smd.yooneed.one/
+  description: Surface Mount Device (SMD) component marking database.
+  sub: marking-codes
+  type: website
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'

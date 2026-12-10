@@ -1,0 +1,397 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Microcontrollers & Firmware — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Getting started with Atollic TrueStudio and STM32
+  url: https://westsideelectronics.com/getting-started-with-atollic-truestudio-and-stm32/
+  description: STM32 first steps (TrueStudio is now replaced by STM32CubeIDE).
+  sub: arm
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+  note: Atollic TrueStudio is discontinued; the workflow carries over to STM32CubeIDE.
+- name: Keil Cortex-M Learning Platform
+  url: http://www2.keil.com/mdk5/learn
+  description: Arm/Keil learning material for Cortex-M development with MDK.
+  sub: arm
+  type: course
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ST STM32F0 review (Jay Carlson)
+  url: https://jaycarlson.net/pf/st-stm32f0/
+  description: Hands-on review of the STM32F0 from the "$1 microcontroller" series.
+  sub: arm
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: STM32 MCU wiki (ST)
+  url: https://wiki.st.com/stm32mcu/wiki/Main_Page
+  description: Official ST wiki with tutorials on HAL, CubeIDE, peripherals and middleware.
+  sub: arm
+  type: docs
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: STM32 tutorials (WebLearning playlist)
+  url: https://www.youtube.com/playlist?list=PLaSBRRMONZaaTOlA4T7OZw6fIEsmMM9fa
+  description: Video series on STM32 peripherals.
+  sub: arm
+  type: video
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: STM32duino wiki
+  url: https://stm32duinoforum.com/forum/wiki_subdomain/index_title_Main_Page.html
+  description: Archive of the STM32duino community wiki.
+  sub: arm
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: avr-libc manual
+  url: https://www.nongnu.org/avr-libc/user-manual/modules.html
+  description: Reference for the standard C library and headers of avr-gcc.
+  sub: avr
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Peter Fleury – AVR software
+  url: http://www.peterfleury.epizy.com/avr-software.html
+  description: Well-known AVR libraries for HD44780 LCD, I2C master and UART.
+  sub: avr
+  type: library
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Program AVR using Arduino (Riktronics)
+  url: https://riktronics.wordpress.com/2016/07/26/program-avr-using-arduino-simplest-way/
+  description: Use an Arduino as ISP to program bare AVR chips.
+  sub: avr
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: RJHcoding
+  url: http://www.rjhcoding.com/index.php
+  description: 'AVR bare-metal tutorials: GPIO, timers, ADC, UART, SD cards.'
+  sub: avr
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Technoblogy
+  url: http://www.technoblogy.com/
+  description: David Johnson-Davies' ATtiny/AVR projects, full of clever low-level tricks.
+  sub: avr
+  type: blog
+  level: intermediate
+  original_url: http://www.technoblogy.com/show?KVM
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: GPUTILS – GNU PIC utilities
+  url: https://gputils.sourceforge.io/
+  description: Open-source assembler, linker and disassembler for PIC MCUs.
+  sub: pic
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: MPLAB XC8 tutorials for absolute beginners (StudentCompanion)
+  url: https://www.studentcompanion.co.za/category/tutorials/mplab-xc8/
+  description: Step-by-step PIC programming in C with XC8.
+  sub: pic
+  type: course
+  level: beginner
+  original_url: https://www.studentcompanion.co.za/category/tutorials/mplab-xc8/page/2/
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: PIC microcontroller tutorials (Microcontrollers Lab)
+  url: https://microcontrollerslab.com/category/pic-microcontroller-tutorials/
+  description: Large collection of PIC peripheral tutorials.
+  sub: pic
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: PIC18F4550 I2C (ElectronicWings)
+  url: http://www.electronicwings.com/pic/pic18f4550-i2c
+  description: I2C master tutorial on PIC18 with MPLAB.
+  sub: pic
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Arduino core for ESP32
+  url: https://github.com/espressif/arduino-esp32
+  description: Official Arduino support for ESP32.
+  sub: esp
+  type: library
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: ESP-IDF
+  url: https://github.com/espressif/esp-idf
+  description: Espressif's official development framework for ESP32 chips.
+  sub: esp
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: ESP32 OTA programming in Arduino IDE (Last Minute Engineers)
+  url: https://lastminuteengineers.com/esp32-ota-updates-arduino-ide/
+  description: Basic over-the-air firmware updates on the ESP32.
+  sub: esp
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ESP8266 NodeMCU access point web server (Random Nerd Tutorials)
+  url: https://randomnerdtutorials.com/esp8266-nodemcu-access-point-ap-web-server/
+  description: Run a web server on the ESP8266 in AP mode.
+  sub: esp
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ESPHome
+  url: https://github.com/esphome/esphome
+  description: Configure ESP devices with YAML for home automation.
+  sub: esp
+  type: tool
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Random Nerd Tutorials
+  url: https://randomnerdtutorials.com/
+  description: Huge library of ESP32, ESP8266, Arduino and Raspberry Pi tutorials.
+  sub: esp
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Custom characters on a 16x2 LCD (EngineersGarage)
+  url: https://www.engineersgarage.com/making-custom-characters-on-lcd-using-arduino/
+  description: Create and display custom glyphs on HD44780 displays with Arduino.
+  sub: arduino
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: garretlab – Arduino internals
+  url: https://garretlab.web.fc2.com/en/
+  description: Detailed explanations of Arduino core functions and their implementation.
+  sub: arduino
+  type: docs
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Unofficial list of 3rd-party board support URLs
+  url: https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
+  description: Board manager URLs for non-official Arduino cores.
+  sub: arduino
+  type: list
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Wokwi
+  url: https://wokwi.com/
+  description: Online simulator for Arduino, ESP32 and Raspberry Pi Pico.
+  sub: arduino
+  type: tool
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: XOD visual programming for Arduino
+  url: https://www.youtube.com/watch?v=qxjLH_3US04
+  description: Program Arduino with visual node blocks.
+  sub: arduino
+  type: video
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Embassy
+  url: https://github.com/embassy-rs/embassy
+  description: Async embedded framework in Rust.
+  sub: frameworks
+  type: library
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: libopencm3
+  url: https://github.com/libopencm3/libopencm3
+  description: Open-source low-level hardware library for ARM Cortex-M MCUs.
+  sub: frameworks
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: LVGL
+  url: https://github.com/lvgl/lvgl
+  description: Embedded graphics library for MCU displays.
+  sub: frameworks
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: MicroPython
+  url: https://github.com/micropython/micropython
+  description: Python 3 implementation for microcontrollers.
+  sub: frameworks
+  type: tool
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: PlatformIO
+  url: https://github.com/platformio/platformio-core
+  description: Cross-platform build system and library manager for embedded development.
+  sub: frameworks
+  type: tool
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: TinyUSB
+  url: https://github.com/hathach/tinyusb
+  description: Portable USB host/device stack for MCUs.
+  sub: frameworks
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Introduction to bootloader design for microcontrollers (ESDT ep. 1)
+  url: https://www.youtube.com/watch?v=fPDOMTqdfsY
+  description: How MCU bootloaders work and how to design one.
+  sub: bootloaders
+  type: video
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microchip Device Firmware Update (MDFU) protocol specification
+  url: https://ww1.microchip.com/downloads/aemDocuments/documents/DEV/ProductDocuments/SupportingCollateral/Microchip-Device-Firmware-Update-MDFU-Protocol-DS50003743.pdf
+  description: Specification of Microchip's firmware update protocol.
+  sub: bootloaders
+  type: docs
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Tiny PIC bootloader
+  url: http://www.etc.ugal.ro/cchiculita/software/picbootloader.htm
+  description: Very small serial bootloader for PIC16/PIC18.
+  sub: bootloaders
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Black Magic Probe
+  url: https://github.com/blackmagic-debug/blackmagic
+  description: JTAG/SWD probe with a built-in GDB server.
+  sub: debug
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Convertendo ST-Link em J-Link (Embarcados)
+  url: https://embarcados.com.br/convertendo-st-link-em-um-j-link/
+  description: How to reflash an ST-LINK as a SEGGER J-Link.
+  sub: debug
+  type: article
+  level: intermediate
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OpenOCD
+  url: https://github.com/openocd-org/openocd
+  description: Open On-Chip Debugger for JTAG/SWD debugging and flashing.
+  sub: debug
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: probe-rs
+  url: https://github.com/probe-rs/probe-rs
+  description: Modern debugging and flashing toolkit for ARM and RISC-V targets.
+  sub: debug
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Renode
+  url: https://github.com/renode/renode
+  description: Simulate MCUs and boards to test firmware without hardware.
+  sub: debug
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: stlink (open-source ST-LINK tools)
+  url: https://github.com/stlink-org/stlink
+  description: Open-source flashing and debugging tools for STM32 with ST-LINK probes.
+  sub: debug
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Embedded Artistry
+  url: https://embeddedartistry.com/
+  description: Embedded software best practices, architecture and tooling.
+  sub: practices
+  type: blog
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Interrupt (Memfault)
+  url: https://interrupt.memfault.com/blog/
+  description: 'In-depth embedded firmware articles: debugging, CI, OTA, fault handling.'
+  sub: practices
+  type: blog
+  level: intermediate
+  essential: true
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Making Embedded Systems (Elecia White), 2nd ed.
+  url: https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/
+  description: Design patterns and practices for embedded software, from architecture to power.
+  sub: practices
+  type: book
+  level: intermediate
+  essential: true
+  isbn: '9781098151546'
+  sources: [curated]
+  added: '2026-10-21'
+- name: Bus Pirate firmware
+  url: https://github.com/BusPirate/Bus_Pirate
+  description: Firmware of the classic multi-protocol hacking tool (I2C, SPI, UART, 1-Wire).
+  sub: reference
+  type: repo
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Marlin firmware
+  url: https://github.com/MarlinFirmware/Marlin
+  description: Mature 3D-printer firmware; good real-world codebase for motion control, thermal control and HAL design.
+  sub: reference
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: VESC firmware (bldc)
+  url: https://github.com/vedderb/bldc
+  description: Open-source motor controller firmware (FOC for BLDC/PMSM); excellent reference for motor control on STM32.
+  sub: reference
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: QEMU
+  url: https://github.com/qemu/qemu
+  description: Machine emulator for running and debugging firmware and Linux images without hardware.
+  sub: debug
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'

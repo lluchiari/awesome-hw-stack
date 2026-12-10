@@ -1,0 +1,368 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Hardware Security & Reverse Engineering — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: A primer guide to reverse engineering (Purism)
+  url: https://puri.sm/posts/primer-to-reverse-engineering/
+  description: Firmware and hardware RE approach for beginners.
+  sub: reverse-engineering
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Beginner reverse engineering part 1: finding main()'
+  url: https://www.youtube.com/watch?v=tWSa1L5L394
+  description: Intro video on locating main in a stripped binary.
+  sub: reverse-engineering
+  type: video
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Dr Josh Stroschein (YouTube)
+  url: https://www.youtube.com/channel/UCI8zwug_Lv4_-KPT62oeDUA
+  description: Malware analysis and reverse engineering lessons.
+  sub: reverse-engineering
+  type: channel
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Hack The World (Juan Carlos Jimenez)
+  url: https://jcjc-dev.com/
+  description: 'Hardware hacking series: UART, JTAG, firmware extraction on real devices.'
+  sub: reverse-engineering
+  type: blog
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Hacking the PIC 18F1320 (bunnie)
+  url: https://www.bunniestudios.com/blog/?page_id=40
+  description: Classic write-up on breaking PIC code protection.
+  sub: reverse-engineering
+  type: article
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Ken Shirriff's blog
+  url: http://www.righto.com/
+  description: Deep reverse engineering of chips, vintage computers and hardware.
+  sub: reverse-engineering
+  type: blog
+  level: advanced
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Pentax Hack
+  url: http://www.pentax-hack.info/index.html
+  description: Community reverse engineering of Pentax camera firmware.
+  sub: reverse-engineering
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: What are disassemblers? (CTF 101)
+  url: https://ctf101.org/reverse-engineering/what-are-disassemblers/
+  description: Intro to disassemblers and decompilers for reverse engineering.
+  sub: reverse-engineering
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CAN bus reverse engineering (video)
+  url: https://www.youtube.com/watch?v=zwNJocB-y1Y
+  description: Walk-through of identifying signals in captured CAN traffic.
+  sub: car-hacking
+  type: video
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CAN bus reverse engineering with Arduino and iOS
+  url: https://medium.com/@alexandreblin/can-bus-reverse-engineering-with-arduino-and-ios-5627f2b1709a
+  description: Case study decoding a car's CAN messages to build a custom app.
+  sub: car-hacking
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CAN bus sniffer – reverse engineer vehicle data (CSS Electronics)
+  url: https://www.csselectronics.com/pages/can-bus-sniffer-reverse-engineering
+  description: Using SavvyCAN and Wireshark to decode unknown CAN data.
+  sub: car-hacking
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'CAN Hacking: Introductions (Hackaday)'
+  url: https://hackaday.com/2013/10/21/can-hacking-introductions/
+  description: Hackaday series intro to sniffing and injecting CAN traffic.
+  sub: car-hacking
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: canDrive
+  url: https://github.com/adamtheone/canDrive
+  description: Tools and hardware for hacking your car's CAN bus.
+  sub: car-hacking
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Car Hacking Village – Getting started
+  url: https://www.carhackingvillage.com/getting-started
+  description: 'Starting point for automotive security research: tools, CAN basics and community.'
+  sub: car-hacking
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: How to hack a car – a quick crash course (freeCodeCamp)
+  url: https://www.freecodecamp.org/news/hacking-cars-a-guide-tutorial-on-how-to-hack-a-car-5eafcfbbb7ec/
+  description: Hands-on intro with ICSim, can-utils and replay attacks.
+  sub: car-hacking
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Jeremy Daily – heavy-vehicle cybersecurity
+  url: https://www.engr.colostate.edu/se/jeremy-daily/
+  description: Research on truck networks, J1939 forensics and heavy-vehicle security.
+  sub: car-hacking
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Open Garages
+  url: https://github.com/opengarages
+  description: Community for vehicle research (home of ICSim and other tools).
+  sub: car-hacking
+  type: community
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: The Car Hacker's Handbook (Craig Smith)
+  url: https://nostarch.com/carhacking
+  description: CAN, diagnostics, ECU reverse engineering and vehicle security testing.
+  sub: car-hacking
+  type: book
+  level: intermediate
+  essential: true
+  isbn: '9781593277031'
+  sources: [curated]
+  added: '2026-10-21'
+- name: binwalk
+  url: https://github.com/ReFirmLabs/binwalk
+  description: Firmware analysis and extraction tool.
+  sub: tools
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: ChipWhisperer
+  url: https://github.com/newaetech/chipwhisperer
+  description: Side-channel power analysis and fault injection toolchain.
+  sub: tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: F2MC-16L disassembler (Coolfactor)
+  url: https://www.coolfactor.org/project/f2mc-16l/
+  description: Disassembler for Fujitsu F2MC-16L MCUs found in automotive ECUs.
+  sub: tools
+  type: tool
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Flipper Zero firmware
+  url: https://github.com/flipperdevices/flipperzero-firmware
+  description: Firmware of the Flipper Zero multi-tool.
+  sub: tools
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Ghidra
+  url: https://github.com/NationalSecurityAgency/ghidra
+  description: NSA's open-source reverse-engineering suite with decompiler.
+  sub: tools
+  type: tool
+  level: advanced
+  essential: true
+  original_url: https://github.com/orgs/NationalSecurityAgency/repositories
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Glasgow Interface Explorer
+  url: https://github.com/GlasgowEmbedded/glasgow
+  description: FPGA-based multi-tool for digital interfaces.
+  sub: tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: ImHex
+  url: https://github.com/WerWolv/ImHex
+  description: Hex editor for reverse engineers with pattern language and data inspectors.
+  sub: tools
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: INFILTRATE 2019 Ghidra demo materials
+  url: https://github.com/0xAlexei/INFILTRATE2019
+  description: Scripts and demos accompanying the Mastering Ghidra talk.
+  sub: tools
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Proxmark3 (Iceman)
+  url: https://github.com/RfidResearchGroup/proxmark3
+  description: RFID/NFC research tool firmware and client.
+  sub: tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: 'Three Heads are Better Than One: Mastering Ghidra'
+  url: https://vimeo.com/335158460
+  description: INFILTRATE 2019 talk on scripting and extending Ghidra.
+  sub: tools
+  type: video
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Crackmes.one
+  url: https://crackmes.one/
+  description: Reverse-engineering challenges uploaded by the community.
+  sub: ctf
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'CTF Field Guide: Find a CTF (Trail of Bits)'
+  url: https://trailofbits.github.io/ctf/intro/find.html
+  description: How to find and approach capture-the-flag competitions.
+  sub: ctf
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Legitimate Business Syndicate
+  url: https://legitbs.net/
+  description: Former DEF CON CTF organisers; archives of their challenges.
+  sub: ctf
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microcorruption
+  url: https://microcorruption.com/
+  description: Embedded security CTF exploiting a simulated MSP430 lock.
+  sub: ctf
+  type: website
+  level: intermediate
+  essential: true
+  original_url: https://microcorruption.com/login
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: NSA Codebreaker Challenge
+  url: https://nsa-codebreaker.org/resources
+  description: Annual NSA challenge with reverse-engineering and exploitation tasks; resources page included.
+  sub: ctf
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OverTheWire Wargames
+  url: https://overthewire.org/wargames/
+  description: Classic progressive wargames to learn Linux and security.
+  sub: ctf
+  type: website
+  level: beginner
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CodeRed (EC-Council)
+  url: https://codered.eccouncil.org/
+  description: Cybersecurity courses (some free).
+  sub: training
+  type: course
+  level: intermediate
+  original_url: https://codered.eccouncil.org/?logged=false
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Hack The Box
+  url: https://www.hackthebox.com/
+  description: Hacking labs and training paths.
+  sub: training
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Metasploit Unleashed
+  url: https://www.offsec.com/metasploit-unleashed/
+  description: Free OffSec course on the Metasploit framework.
+  sub: training
+  type: course
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Obtaining the OSCP in 2022 (West Side Electronics)
+  url: https://westsideelectronics.com/obtaining-the-oscp-in-2022/
+  description: Experience report on preparing for the OSCP exam.
+  sub: training
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TryHackMe
+  url: https://tryhackme.com/
+  description: Guided, browser-based cybersecurity labs.
+  sub: training
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: HackTricks
+  url: https://book.hacktricks.wiki/
+  description: Huge collection of pentesting and hardware/IoT hacking techniques.
+  sub: references
+  type: website
+  level: intermediate
+  essential: true
+  original_url: https://book.hacktricks.xyz/welcome/readme
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: SCADAhacker
+  url: https://scadahacker.com/
+  description: ICS/SCADA security resources and research.
+  sub: references
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: SecurityVulnerability.io
+  url: https://securityvulnerability.io/
+  description: Searchable vulnerability (CVE) database with exploit context.
+  sub: references
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: DEF CON
+  url: https://defcon.org/
+  description: The largest hacking conference, with hardware and car hacking villages.
+  sub: conferences
+  type: event
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: hardwear.io
+  url: https://hardwear.io/
+  description: Hardware security conference and trainings.
+  sub: conferences
+  type: event
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'

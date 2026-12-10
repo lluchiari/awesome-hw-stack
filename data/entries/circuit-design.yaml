@@ -1,0 +1,322 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Circuit Design & Simulation — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: 'Resolving the Signal part 9: reducing reference noise in delta-sigma ADCs'
+  url: https://www.allaboutcircuits.com/industry-articles/resolving-the-signal-part-9-reducing-reference-noise-delta-sigma-adc-circui/
+  description: Precision ADC reference noise reduction techniques.
+  sub: analog
+  type: article
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Grounding DC power supplies (Control.com)
+  url: https://control.com/technical-articles/grounding-dc-power-supplies/
+  description: When and how to ground DC supplies in industrial control panels.
+  sub: power
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: MPS webinars
+  url: https://www.monolithicpower.com/en/support/webinars.html
+  description: Monolithic Power Systems webinars on power design, magnetics and sensors.
+  sub: power
+  type: course
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Radartutorial
+  url: https://www.radartutorial.eu/
+  description: 'Complete radar course: basics, antennas, signal processing, systems.'
+  sub: rf
+  type: website
+  level: all
+  essential: true
+  original_url: https://www.radartutorial.eu/01.basics/!rb02.en.html
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: RF Cafe
+  url: https://www.rfcafe.com/index.htm
+  description: RF engineering reference with formulas, tables and articles.
+  sub: rf
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Laser diode driver basics (Wavelength Electronics)
+  url: https://www.teamwavelength.com/laser-diode-driver-basics/
+  description: Fundamentals of driving laser diodes safely.
+  sub: optoelectronics
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Laser diodes and drivers – an improved primer (Codrey)
+  url: https://www.codrey.com/electronic-circuits/laser-diodes-drivers-an-improved-primer/
+  description: Laser diode operation and constant-current driver circuits.
+  sub: optoelectronics
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Catálogo de motores de passo (Kalatec)
+  url: https://www.kalatec.com.br/wp-content/uploads/2019/09/Cat%C3%A1logo_Motores-de-Passo_Kalatec_08.2018.pdf
+  description: Brazilian stepper motor catalogue with torque curves and wiring.
+  sub: motion
+  type: datasheet
+  level: beginner
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Galil motion controllers
+  url: https://www.galil.com/motion-controllers
+  description: Industrial motion controllers; good application notes on servo/stepper tuning.
+  sub: motion
+  type: vendor
+  level: intermediate
+  original_url: http://www.galil.com/motion-controllers?gclid=CjwKCAjwxaXtBRBbEiwAPqPxcLbgCYalfy3oJmFoU66QJnye13VxeSrDOA-1J9kcP98qTiymRkX4ehoCWXIQAvD_BwE
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Vacuum robot reference designs (TI)
+  url: https://www.ti.com/solution/vacuum-robot
+  description: TI system block diagrams and reference designs for robot vacuum subsystems.
+  sub: reference-designs
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+  original_url: https://www.ti.com/solution/vacuum-robot?variantid=11008&subsystemid=13790&HQS=SYS-null-null-EERD-eq-eerd-AAC-wwe
+- name: Circuit JS/Falstad
+  url: http://www.falstad.com/circuit/circuitjs.html
+  description: Free, open source online simulator with electron flow visualization (rewrite of original Java applet by Paul Falstad).
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Circuits.io
+  url: https://circuits.io/
+  description: Former Autodesk online simulator, now part of Tinkercad Circuits.
+  sub: simulators
+  type: tool
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: CppSim
+  url: https://www.cppsim.com/
+  description: Free, open source circuit simulator that leverages the C++ language to achieve very fast simulation times.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: EveryCircuit
+  url: https://everycircuit.com
+  description: Free to try online, visual, interactive circuit simulator for simpler circuits.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: GeckoCIRCUITS
+  url: https://github.com/geckocircuits/GeckoCIRCUITS
+  description: Open-source power electronics circuit simulator.
+  sub: simulators
+  type: tool
+  level: advanced
+  original_url: https://de.wikipedia.org/wiki/GeckoCircuits
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: iCircuit
+  url: http://icircuitapp.com/
+  description: Easy analog and digital circuit simulator with real-time analysis.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: LTspice
+  url: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
+  description: Industry-standard free SPICE simulator from Analog Devices. See also the unofficial LTwiki.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: LTspice DC analysis tutorial
+  url: http://www.zen22142.zen.co.uk/ltspice/dccircuits.htm
+  description: Simple LTspice exercises on DC circuits.
+  sub: simulators
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Micro-Cap
+  url: http://www.spectrum-soft.com/download/download.shtm
+  description: Professional-grade mixed signal simulator with wide variety of interactive simulation types.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: ngspice
+  url: http://ngspice.sourceforge.net/
+  description: Open source SPICE circuit simulator.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Qucs
+  url: http://qucs.sourceforge.net/
+  description: Open source, cross-platform, non-SPICE-based circuit simulator, with S-parameter and Harmonic Balance capability.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Qucs-S
+  url: https://ra3xdh.github.io/
+  description: Open source fork of Qucs using SPICE for simulation.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: QucsStudio
+  url: http://qucsstudio.de/
+  description: Free, closed-source, Windows-only fork of Qucs with a similar interface, new engine, and more features.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: TINA-TI
+  url: http://www.ti.com/tool/TINA-TI
+  description: Exclusive DesignSoft-TINA build for Texas Instruments, bundled with Texas Instruments Models.
+  sub: simulators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: NinjaCalc
+  url: https://gbmhunter.github.io/NinjaCalc/
+  description: An embedded engineering calculator toolbox for doing calculations in a breeze.
+  sub: calculators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: OminiPCB Engineering Tools
+  url: https://ominipcb.com/engineering-tools
+  description: Online PCB engineering calculators and tools for trace width, impedance, stack-up, vias, cost, weight, panelization, and manufacturing calculations.
+  sub: calculators
+  type: tool
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Saturn PCB Design Toolkit
+  url: https://saturnpcb.com/saturn-pcb-toolkit/
+  description: Free PCB calculator for trace width, impedance, via current and more.
+  sub: calculators
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Inkscape Electric Symbols
+  url: https://github.com/upb-lea/Inkscape_electric_Symbols
+  description: Circuit drawing symbols for Inkscape.
+  sub: documentation-tools
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Tabula
+  url: http://tabula.ondata.it/
+  description: Extract tabular data from a pdf, very useful for extracting pin tables or part characteristics from datasheets.
+  sub: documentation-tools
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: WaveDrom
+  url: https://wavedrom.com/
+  description: Create waveforms and timing diagrams from a JSON description file.
+  sub: documentation-tools
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: WebPlotDigitizer
+  url: https://automeris.io/WebPlotDigitizer/
+  description: Extract data from plots, charts, etc., very useful for getting part performance curves from datasheets.
+  sub: documentation-tools
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: datasheet-scrubber
+  url: https://github.com/idea-fasoc/datasheet-scrubber
+  description: Extracts key specifications from PDF datasheets automatically.
+  sub: documentation-tools
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Oregano
+  url: https://github.com/drahnr/oregano
+  description: Schematic capture and circuit simulation front-end for Linux.
+  sub: simulators
+  type: tool
+  level: beginner
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: EEsim
+  url: https://github.com/danchitnis/EEsim
+  description: SPICE circuit simulator that runs in the browser.
+  sub: simulators
+  type: tool
+  level: beginner
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SAX
+  url: https://github.com/flaport/sax
+  description: S-parameter frequency-domain circuit simulation in Python (JAX).
+  sub: rf
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SimulIDE
+  url: https://github.com/SimulIDE/SimulIDE
+  description: Simple real-time circuit simulator that can also run AVR, PIC and Arduino firmware.
+  sub: simulators
+  type: tool
+  level: beginner
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: XicTools
+  url: https://github.com/wrcad/xictools
+  description: Circuit simulation (WRspice) and IC layout package.
+  sub: simulators
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Xyce
+  url: https://github.com/Xyce/Xyce
+  description: Parallel SPICE-compatible simulator from Sandia National Laboratories.
+  sub: simulators
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: spyci
+  url: https://github.com/gmagno/spyci
+  description: Python package to read SPICE raw output files.
+  sub: simulators
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'

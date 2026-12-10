@@ -1,0 +1,289 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Open Hardware Movement — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Designing Open Hardware for 21st century science
+  url: https://www.youtube.com/watch?v=Od_9yJqc098
+  description: Presentation by Andre Maia Chagas.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Get your open hardware manufactured
+  url: https://www.youtube.com/watch?v=ifTaGRTPwLc
+  description: Tips by Ian of Dangerous Prototypes.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: How Open Hardware will Take Over the World
+  url: https://www.youtube.com/watch?v=Rfu_MKgu2Ik
+  description: TEDx talk by Nathan Seidle.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'On behalf of mankind: thank you for sharing!'
+  url: https://www.youtube.com/watch?v=HBS8sS138GE
+  description: TEDx talk by Jerry de Vos.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Hardware Projects to Fight COVID-19
+  url: https://www.youtube.com/watch?v=c1pwbnDAub0
+  description: Collection video from N-O-D-E.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open source and the future of hardware
+  url: https://www.youtube.com/watch?v=_EZT57dtWHM
+  description: Talk by Neil Gershenfeld.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Revolution of the open hardware
+  url: https://www.youtube.com/watch?v=t56bojFAnUg
+  description: TEDx talk by Bram Geenen.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Why do open hardware
+  url: https://www.youtube.com/watch?v=UYRhupdnUcY
+  description: Talk by Limor Fried (ladyada).
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Why open source hardware is(n't) working
+  url: https://www.youtube.com/watch?v=7ifGu22bhd4
+  description: Presentation by David Cuartielles.
+  sub: talks
+  type: video
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Emerging Business Models for Open Source Hardware
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3331121
+  description: Paper by Joshua M. Pearce.
+  sub: papers
+  type: paper
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'Haves and have nots must find a better way: The case for open scientific hardware'
+  url: https://doi.org/10.1371/journal.pbio.3000014
+  description: Paper by Andre Maia Chagas.
+  sub: papers
+  type: paper
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'Open Labware: 3-D Printing Your Own Lab Equipment'
+  url: https://doi.org/10.1371/journal.pbio.1002086
+  description: Paper by Tom Baden, Andre Maia Chagas, Greg Gage, Timothy Marzullo, Lucia L. Prieto-Godino, Thomas Euler.
+  sub: papers
+  type: paper
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'Open-Source Hardware in Education: A Systematic Mapping Study'
+  url: http://dx.doi.org/10.1109/ACCESS.2018.2881929
+  description: Paper by Ruben Heradio, Jesus Chacon, Hector Vargas, Daniel Galan, Jacobo Saenz, Luis De La Torre, Sebastian Dormido.
+  sub: papers
+  type: paper
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'The Bridge: Open Source Hardware (NAE)'
+  url: https://www.nae.edu/174695/Fall-Bridge-on-Open-Source-Hardware
+  description: National Academy of Engineering issue dedicated to open-source hardware.
+  sub: papers
+  type: paper
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: 'Towards national policy for open source hardware research: The case of Finland'
+  url: https://doi.org/10.1016/j.techfore.2020.119986
+  description: Paper by I. T. S. Heikkinen, H. Savin, J. Partanen, J. SeppäläJ, M. Pearce.
+  sub: papers
+  type: paper
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: What is the “Source” of Open Source Hardware?
+  url: https://doi.org/10.5334/joh.7
+  description: Paper by Jérémy Bonvoisin, Robert Mies, Jean-François Boujut, Rainer Stark.
+  sub: papers
+  type: paper
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Building Open Source Hardware (Alicia Gibb)
+  url: https://www.informit.com/store/building-open-source-hardware-diy-manufacturing-for-9780321906045
+  description: Practical guide to designing, licensing and manufacturing open hardware.
+  sub: books
+  type: book
+  level: beginner
+  original_url: https://books.google.com/books?id=wg27BQAAQBAJ&pg=PP1
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Free to Make (Dale Dougherty)
+  url: https://www.northatlanticbooks.com/shop/free-to-make/
+  description: How the maker movement is changing schools, jobs and minds.
+  sub: books
+  type: book
+  level: beginner
+  original_url: https://books.google.com/books?id=jz1bCwAAQBAJ&pg=PP1
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open-Source Lab (Joshua M. Pearce)
+  url: https://www.sciencedirect.com/book/9780124104624/open-source-lab
+  description: How to build your own scientific hardware and reduce lab costs.
+  sub: books
+  type: book
+  level: intermediate
+  original_url: https://books.google.com/books?id=0bOKAAAAQBAJ&pg=PP1
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: The Hardware Hacker (Andrew "bunnie" Huang)
+  url: https://nostarch.com/hardwarehacker
+  description: Essays on hardware manufacturing in Shenzhen, open hardware and reverse engineering.
+  sub: books
+  type: book
+  level: intermediate
+  essential: true
+  original_url: https://books.google.com/books?id=qAYvDwAAQBAJ&printsec=frontcover&dq=Hardware+hacker+bunnie+huang&hl=nl&newbks=1&newbks_redir=1&sa=X&ved=2ahUKEwj_zsyX5dOTAxVDh_0HHUb5A1UQ6AF6BAgIEAM
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open source hardware is the future (podcast)
+  url: https://www.youtube.com/watch?v=m6x03I9cDpw
+  description: Podcast episode on the future of open hardware.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: The Amp Hour – Open Hardware and the Creative Economy
+  url: https://www.youtube.com/watch?v=nVVhPMAtDyk
+  description: Podcast episode on open hardware and the creative economy.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Command Line Heroes – Makers Unite
+  url: https://open.spotify.com/episode/1yGuG9TKvS2lkH7wgRO8YF
+  description: Podcast episode on the maker movement.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open source hardware podcast
+  url: https://www.programmingelectronics.com/category/radio-show/
+  description: Podcast by the Programming Electronics Academy.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Physics World – global impact of open hardware
+  url: https://open.spotify.com/episode/4pjaUpl96YhjqBvjzV0K1H
+  description: Episode on the global impact of open hardware.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Road to Open Science – open hardware
+  url: https://soundcloud.com/utrechtuniversity/r2os-a-closer-look-at-open-hardware-with-jose-urra-llanusa-and-santosh-ilamparuthi
+  description: Episode on open hardware in the Netherlands.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Semiconductor Insiders – Open Hardware Diversity Alliance
+  url: https://semiwiki.com/podcast/podcast-ep44-open-hardware-diversity-alliance/
+  description: Podcast episode on the Open Hardware Diversity Alliance.
+  sub: media
+  type: podcast
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: HardwareX Journal
+  url: https://www.journals.elsevier.com/hardwarex
+  description: An open-access scientific hardware journal.
+  sub: guides
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Collective
+  url: https://opencollective.com/
+  description: Enables groups to quickly set up a collective, raise funds and manage them transparently.
+  sub: guides
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Source Guide
+  url: https://opensource.guide/
+  description: A website created by GitHub to help people work on open source projects.
+  sub: guides
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OSHWA Certification
+  url: https://certification.oshwa.org/
+  description: Provides an easy and straightforward way for producers to indicate that their products meet a uniform and well-defined standard for open-source compliance.
+  sub: guides
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: The Journal of Open Hardware
+  url: https://openhardware.metajnl.com/
+  description: Peer-reviewed open-access journal for open hardware research and development.
+  sub: guides
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open-source hardware (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Open-source_hardware
+  description: General information about open-source hardware.
+  sub: guides
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Hardware Academy
+  url: https://openhardware.academy/
+  description: Courses on developing and documenting open-source hardware.
+  sub: training
+  type: course
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Hardware Makers
+  url: https://openhardware.space
+  description: Training program teaching researchers to build and share open hardware.
+  sub: training
+  type: course
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'

@@ -1,0 +1,605 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# FPGA, CPLD & Chip Design — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: fpga4fun
+  url: https://www.fpga4fun.com/
+  description: Classic FPGA project tutorials (UART, VGA, SPI, HDMI).
+  sub: fpga
+  type: website
+  level: intermediate
+  sources: [curated]
+  added: '2026-10-21'
+- name: HDLBits
+  url: https://hdlbits.01xz.net/
+  description: Browser-based Verilog exercises with instant simulation feedback.
+  sub: fpga
+  type: course
+  level: beginner
+  essential: true
+  sources: [curated]
+  added: '2026-10-21'
+- name: iCEBreaker
+  url: https://codeberg.org/icebreaker-fpga/icebreaker
+  description: Low-cost FPGA development board based around the Lattice iCE40.
+  sub: fpga
+  type: repo
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Icepi Zero
+  url: https://github.com/cheyao/icepi-zero
+  description: A Lattice ECP5-based FPGA development board in the form factor of the Raspberry Pi Zero.
+  sub: fpga
+  type: repo
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Nandland
+  url: https://nandland.com/
+  description: Beginner FPGA tutorials in VHDL and Verilog.
+  sub: fpga
+  type: website
+  level: beginner
+  sources: [curated]
+  added: '2026-10-21'
+- name: ATF22V10C (Microchip)
+  url: https://www.microchip.com/wwwproducts/en/ATF22V10C
+  description: Product page of the classic 22V10 SPLD.
+  sub: cpld
+  type: datasheet
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ATF22V10C programming algorithm
+  url: https://www.ecstaticlyrics.com/electronics/ATF22V10C/
+  description: Reverse-engineered programming algorithm for the ATF22V10C GAL.
+  sub: cpld
+  type: article
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'How-to: programmable logic devices (Hackaday)'
+  url: https://hackaday.com/2008/12/11/how-to-programmable-logic-devices-cpld/
+  description: Intro to CPLDs with a hands-on example.
+  sub: cpld
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Amaranth HDL
+  url: https://github.com/amaranth-lang/amaranth
+  description: Python-based hardware description language.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: cocotb
+  url: https://github.com/cocotb/cocotb
+  description: Write HDL testbenches in Python.
+  sub: hdl-tools
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: GTKWave
+  url: https://github.com/gtkwave/gtkwave
+  description: Waveform viewer for VCD/FST simulation output.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Icarus Verilog
+  url: http://iverilog.icarus.com/
+  description: Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: LiteX
+  url: https://github.com/enjoy-digital/litex
+  description: Build FPGA SoCs from Python.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: nextpnr
+  url: https://github.com/YosysHQ/nextpnr
+  description: Portable FPGA place-and-route tool.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Surfer
+  url: https://surfer-project.org/
+  description: An extensible and snappy waveform viewer.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Verilator
+  url: https://www.veripool.org/wiki/verilator
+  description: Free, open source Verilog compiler. Test benches are in C++ or SystemC. Very fast, but limited to 2-state, cycle-based simulation, and synthesizeable code only.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Yosys
+  url: https://yosyshq.net/yosys/
+  description: A framework for RTL synthesis.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: KLayout
+  url: https://www.klayout.de/
+  description: A tool for viewing and editing integrated circuit layouts.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: LibreLane
+  url: https://fossi-foundation.org/librelane/
+  description: An infrastructure library for creating integrated circuit design flows.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Magic
+  url: https://opencircuitdesign.com/magic/
+  description: A VLSI layout tool, primarily used for analog layout.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Circuit Design
+  url: http://opencircuitdesign.com
+  description: Tim Edwards' open-source chip design suite (Magic, Netgen, Qflow, XCircuit).
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: OpenRAM
+  url: https://openram.org/
+  description: A framework for creating SRAM netlists, layouts, and more.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenROAD
+  url: https://theopenroadproject.org/
+  description: An application that implements an RTL-to-GDSII flow.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: SkyWater PDK
+  url: https://github.com/google/skywater-pdk
+  description: A process design kit for SkyWater's 130 nm process node.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: async_fifo
+  url: https://github.com/dpretet/async_fifo
+  description: Dual-clock asynchronous FIFO in Verilog, a common building block for clock-domain crossing.
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: BaseJump STL
+  url: https://github.com/bespoke-silicon-group/basejump_stl
+  description: Large SystemVerilog standard library of reusable hardware components from the Bespoke Silicon Group.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: basic_verilog
+  url: https://github.com/pConst/basic_verilog
+  description: 'Collection of small, practical Verilog/SystemVerilog modules: debouncers, FIFOs, counters, CDC helpers.'
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Berkeley HardFloat
+  url: https://github.com/ucb-bar/berkeley-hardfloat
+  description: IEEE floating-point units in hardware from UC Berkeley.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: PULP common_cells
+  url: https://github.com/pulp-platform/common_cells
+  description: 'SystemVerilog primitives used across the PULP RISC-V platform: arbiters, FIFOs, CDC, counters.'
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: CVFPU (FPnew)
+  url: https://github.com/openhwgroup/cvfpu
+  description: Parametric floating-point unit from the OpenHW Group, used in CORE-V cores.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Analog Devices HDL
+  url: https://github.com/analogdevicesinc/hdl
+  description: HDL reference designs and IP cores for Analog Devices converters and FPGA carrier boards.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: lambdalib
+  url: https://github.com/siliconcompiler/lambdalib
+  description: Hardware abstraction library that keeps RTL portable across process nodes and FPGAs.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: lambdapdk
+  url: https://github.com/siliconcompiler/lambdapdk
+  description: Collection of open-source process design kits packaged for SiliconCompiler.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: libsv
+  url: https://github.com/bensampson5/libsv
+  description: Parameterised SystemVerilog library of digital building blocks with tests.
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: mathlib
+  url: https://github.com/asfigo/mathlib
+  description: SystemVerilog math library for verification and modelling.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: OH! (Open Hardware) library
+  url: https://github.com/aolofsson/oh
+  description: Verilog component library by Andreas Olofsson, from the Parallella/Epiphany projects.
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Open Logic
+  url: https://github.com/open-logic/open-logic
+  description: 'Vendor-independent FPGA standard library in VHDL: FIFOs, CDC, interfaces, AXI.'
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: pztb-core
+  url: https://github.com/pezy-computing/pztb-core
+  description: Class libraries for building SystemVerilog testbenches.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: pzbcm
+  url: https://github.com/pezy-computing/pzbcm
+  description: Basic common SystemVerilog modules from PEZY Computing.
+  sub: hdl-libraries
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: ROHD-HCL
+  url: https://github.com/intel/rohd-hcl
+  description: Reusable, configurable hardware components written with Intel's ROHD framework (Dart).
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SURF
+  url: https://github.com/slaclab/surf
+  description: 'Large VHDL library for FPGA development from SLAC: Ethernet, AXI, serial protocols, DSP.'
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: vlsiffra
+  url: https://github.com/antonblanchard/vlsiffra
+  description: Generator of fast standard-cell adders and multipliers for ASICs.
+  sub: hdl-libraries
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: d3-hwschematic
+  url: https://github.com/Nic30/d3-hwschematic
+  description: Renders hardware netlists (e.g. from Yosys) as interactive schematics in the browser.
+  sub: hdl-tools
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Kactus2
+  url: https://github.com/kactus2/kactus2dev
+  description: Graphical design environment for IP-XACT based SoC and IP packaging.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Hdl21 Schematics
+  url: https://github.com/Vlsir/Hdl21Schematics
+  description: Schematic capture for analog IC design built around the Hdl21 Python HDL.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Xschem
+  url: https://github.com/StefanSchippers/xschem
+  description: Schematic editor for VLSI, ASIC and analog custom designs, common in open-PDK flows.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: ChampSim
+  url: https://github.com/ChampSim/ChampSim
+  description: Trace-based simulator for microarchitecture studies (caches, prefetchers, branch predictors).
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Dromajo
+  url: https://github.com/chipsalliance/dromajo
+  description: RISC-V RV64GC functional emulator for co-simulation with RTL.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: ESSENT
+  url: https://github.com/ucsc-vama/essent
+  description: High-performance simulator generator for FIRRTL/Chisel designs.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: FireSim
+  url: https://github.com/firesim/firesim
+  description: FPGA-accelerated, cycle-accurate hardware simulation in the cloud.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: gem5
+  url: https://github.com/gem5/gem5
+  description: Modular platform for computer-system architecture research.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: MuchiSim
+  url: https://github.com/PrincetonUniversity/muchisim
+  description: Cycle-level simulator for power, performance and area of multi-chiplet designs.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: GHDL
+  url: https://github.com/ghdl/ghdl
+  description: Open-source VHDL simulator (VHDL-87/93/2008), also usable with Yosys for synthesis.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: IRSIM
+  url: https://github.com/RTimothyEdwards/irsim
+  description: Switch-level simulator for digital transistor circuits.
+  sub: asic
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: libsystemctlm-soc
+  url: https://github.com/Xilinx/libsystemctlm-soc
+  description: SystemC/TLM-2.0 co-simulation framework from Xilinx (AMD).
+  sub: arch-sim
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Logisim-evolution
+  url: https://github.com/logisim-evolution/logisim-evolution
+  description: Visual digital logic designer and simulator, great for learning.
+  sub: hdl-tools
+  type: tool
+  level: beginner
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: LWTR4SC
+  url: https://github.com/Minres/LWTR4SC
+  description: Lightweight transaction recording for SystemC models.
+  sub: arch-sim
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Noxim
+  url: https://github.com/davidepatti/noxim
+  description: Network-on-chip simulator.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: NVC
+  url: https://github.com/nickg/nvc
+  description: Fast VHDL compiler and simulator.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: PySysC
+  url: https://github.com/accellera-official/PySysC
+  description: Use SystemC models from Python.
+  sub: arch-sim
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Ramulator 2
+  url: https://github.com/CMU-SAFARI/ramulator2
+  description: Cycle-accurate DRAM simulator.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SimEng
+  url: https://github.com/UoB-HPC/SimEng
+  description: Fast, modifiable cycle-level CPU simulator framework.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SST
+  url: https://github.com/sstsimulator/sst-core
+  description: Structural Simulation Toolkit for connecting simulated hardware components at scale.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SystemC Components
+  url: https://github.com/Minres/SystemC-Components
+  description: Productivity library for SystemC simulation (tracing, registers, utilities).
+  sub: arch-sim
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: TinyFive
+  url: https://github.com/OpenMachine-ai/tinyfive
+  description: Lightweight RISC-V emulator and assembler in pure Python.
+  sub: arch-sim
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SCViewer
+  url: https://github.com/Minres/SCViewer
+  description: Eclipse-based viewer for VCD and SystemC transaction traces.
+  sub: hdl-tools
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: d3-wave
+  url: https://github.com/Nic30/d3-wave
+  description: D3.js waveform viewer for the browser.
+  sub: hdl-tools
+  type: library
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Konata
+  url: https://github.com/shioyadan/Konata
+  description: Instruction pipeline visualiser for gem5 and other simulators.
+  sub: arch-sim
+  type: tool
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: simview
+  url: https://github.com/pieter3d/simview
+  description: Terminal-based SystemVerilog design browser and waveform viewer.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Sootty
+  url: https://github.com/Ben1152000/sootty
+  description: Displays VCD waveforms in the terminal.
+  sub: hdl-tools
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: verilog-vcd-parser
+  url: https://github.com/ben-marshall/verilog-vcd-parser
+  description: C++ parser for Value Change Dump (VCD) files.
+  sub: hdl-tools
+  type: library
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: GMM-7550
+  url: https://github.com/ak-fau/gmm7550
+  description: Open module for the CologneChip GateMate FPGA.
+  sub: fpga
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Fomu
+  url: https://github.com/im-tomu/fomu-hardware
+  description: Tiny FPGA board that fits inside a USB port.
+  sub: fpga
+  type: repo
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: PicoEVB
+  url: https://github.com/RHSResearchLLC/PicoEVB
+  description: M.2 Artix-7 FPGA evaluation board.
+  sub: fpga
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Qomu
+  url: https://github.com/QuickLogic-Corp/qomu-dev-board
+  description: QuickLogic eFPGA development board in a USB form factor.
+  sub: fpga
+  type: repo
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'

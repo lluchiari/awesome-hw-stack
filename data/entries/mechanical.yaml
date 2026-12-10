@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Mechanical & Enclosures — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Andrew CAD (YouTube)
+  url: https://www.youtube.com/c/AndrewCAD/videos
+  description: FreeCAD tutorials from first sketch to full parametric parts.
+  sub: cad
+  type: channel
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CAD CAM Lessons (YouTube)
+  url: https://www.youtube.com/channel/UCMDxOMPPh5i92Bahyg8BbdQ
+  description: Large library of FreeCAD and CAM tutorials, from basics to toolpaths.
+  sub: cad
+  type: channel
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CadQuery
+  url: https://github.com/CadQuery/cadquery
+  description: Parametric 3D CAD with Python scripts.
+  sub: cad
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: FreeCAD
+  url: https://www.freecad.org/
+  description: A mechanical computer-aided design program for designing 3D parametric parts.
+  sub: cad
+  type: tool
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: FreeCAD practice part – Joko Engineering
+  url: https://www.youtube.com/watch?v=1Ns_pZRUwFQ
+  description: Step-by-step modelling of a practice part in FreeCAD, good first exercise.
+  sub: cad
+  type: video
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'FreeCAD: working with imported STEP files'
+  url: https://www.youtube.com/watch?v=gfo9BnqN8j8
+  description: How to import, inspect and modify STEP models in FreeCAD.
+  sub: cad
+  type: video
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: KiCad StepUp
+  url: https://github.com/easyw/kicadStepUpMod
+  description: A mechanical collaboration tool for moving projects between KiCad and FreeCAD.
+  sub: cad
+  type: tool
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenSCAD
+  url: https://openscad.org/
+  description: Script-based solid 3D CAD modeller.
+  sub: cad
+  type: tool
+  level: beginner
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: 3D ContentCentral
+  url: https://www.3dcontentcentral.com/
+  description: Free supplier CAD models (STEP, SolidWorks) for mechanical and electronic parts.
+  sub: models
+  type: website
+  level: all
+  original_url: https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=379014
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: GrabCAD Library
+  url: https://grabcad.com/library
+  description: Community library of CAD models, including many electronic components.
+  sub: models
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TraceParts
+  url: https://www.traceparts.com/
+  description: Supplier CAD catalogues in all major formats.
+  sub: models
+  type: website
+  level: all
+  original_url: https://www.traceparts.com/br/search
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Essentra Components (Brasil)
+  url: http://www.essentracomponents.com.br/
+  description: Cable management, protective caps, feet and PCB hardware.
+  sub: enclosures
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OKW Enclosures
+  url: https://www.okw.com/
+  description: Plastic and aluminium enclosures with accessories and customisation.
+  sub: enclosures
+  type: vendor
+  level: all
+  original_url: https://www.okw.com/pt/Contato/Rede-Global-de-Vendas-OKW
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Elmer
+  url: https://github.com/ElmerCSC/elmerfem
+  description: A software suite for running finite element method simulations.
+  sub: simulation
+  type: tool
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'

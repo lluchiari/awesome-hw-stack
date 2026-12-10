@@ -1,0 +1,39 @@
+# Monthly: look for popular, active repositories in hardware-related GitHub topics.
+# Candidates go to data/inbox/github-topics.yaml in a pull request for manual triage.
+name: Discover GitHub topics
+
+on:
+  schedule:
+    - cron: "41 7 1 * *"   # 1st of each month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/discover_topics.py --min-stars 500 --months 18
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          # A personal access token lets the PR trigger CI; GITHUB_TOKEN-created PRs don't run workflows.
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          branch: bot/discover-topics
+          delete-branch: true
+          commit-message: "chore: new candidates from GitHub topics"
+          title: "New candidates from GitHub topics"
+          body: |
+            Repositories with 500+ stars and a push in the last 18 months, not yet in the list.
+            Move the good ones into `data/entries/`, write a description, set `sub`/`type`/`level`,
+            and remove the rest from `data/inbox/github-topics.yaml` before merging.
+          labels: discovery
+          add-paths: data/inbox/github-topics.yaml

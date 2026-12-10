@@ -1,0 +1,59 @@
+# Runs on every pull request. Branch protection should require this check + 1 approving review.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+
+      - name: Validate data (schema, duplicates, private hosts, ISBN)
+        run: python scripts/validate.py
+
+      - name: Build README and site content
+        run: python scripts/build.py
+
+      - name: List URLs added by this pull request
+        if: github.event_name == 'pull_request'
+        run: python scripts/export_urls.py --changed origin/${{ github.base_ref }} > new-urls.txt && cat new-urls.txt
+
+      - name: Check new links
+        if: github.event_name == 'pull_request' && hashFiles('new-urls.txt') != ''
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --accept 200..=299,403,429 --no-progress new-urls.txt
+          fail: true
+          failIfEmpty: false
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt && python scripts/build.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci && npm run build
+        working-directory: site

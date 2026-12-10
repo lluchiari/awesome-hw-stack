@@ -1,0 +1,232 @@
+# Taxonomy of awesome-hw-stack, ordered from low level (physics, components) to high level (software, career).
+# Each entry file lives in data/entries/<id>.yaml and every entry's `sub` must be one of the ids below.
+
+- id: fundamentals
+  title: Fundamentals & Learning
+  icon: "🧭"
+  description: Courses, books, tutorial sites and research tools to build the base.
+  subs:
+    - {id: courses, title: "Courses & MOOCs"}
+    - {id: university, title: "University course archives"}
+    - {id: tutorial-sites, title: "Tutorial websites"}
+    - {id: free-books, title: "Free online books"}
+    - {id: books, title: "Books (reference only)"}
+    - {id: research, title: "Research & papers"}
+
+- id: components
+  title: Components & Materials
+  icon: "🔩"
+  description: Passives, semiconductors, magnetics, optics, sensors, connectors and marking codes.
+  subs:
+    - {id: passives, title: "Passive components"}
+    - {id: semiconductors, title: "Semiconductors & IC internals"}
+    - {id: magnetics, title: "Magnetics"}
+    - {id: sensors, title: "Sensors & encoders"}
+    - {id: optics, title: "Optics"}
+    - {id: connectors, title: "Connectors"}
+    - {id: marking-codes, title: "Marking codes & logos"}
+
+- id: circuit-design
+  title: Circuit Design & Simulation
+  icon: "📐"
+  description: Analog, power, RF, optoelectronics, motion, simulators and calculators.
+  subs:
+    - {id: analog, title: "Analog & mixed-signal"}
+    - {id: power, title: "Power electronics & grounding"}
+    - {id: rf, title: "RF & radar"}
+    - {id: optoelectronics, title: "Optoelectronics & laser drivers"}
+    - {id: motion, title: "Motors & motion control"}
+    - {id: reference-designs, title: "Reference designs"}
+    - {id: simulators, title: "Circuit simulators"}
+    - {id: calculators, title: "Calculators & engineering tools"}
+    - {id: documentation-tools, title: "Diagrams & datasheet tools"}
+
+- id: pcb
+  title: PCB Design & EDA
+  icon: "🟩"
+  description: EDA suites, KiCad and Altium ecosystems, libraries, code-driven EDA and design guides.
+  subs:
+    - {id: eda, title: "EDA suites"}
+    - {id: kicad, title: "KiCad"}
+    - {id: altium, title: "Altium"}
+    - {id: eagle, title: "Eagle (legacy)"}
+    - {id: code-eda, title: "Code-driven EDA"}
+    - {id: libraries, title: "Symbols, footprints & 3D models"}
+    - {id: guides, title: "Design guidelines & DFM"}
+    - {id: gerber, title: "Gerber viewers"}
+
+- id: mechanical
+  title: Mechanical & Enclosures
+  icon: "⚙️"
+  description: Mechanical CAD, 3D models, enclosures and simulation.
+  subs:
+    - {id: cad, title: "Mechanical CAD"}
+    - {id: models, title: "3D model libraries"}
+    - {id: enclosures, title: "Enclosures & mechanical parts"}
+    - {id: simulation, title: "FEM & simulation"}
+
+- id: manufacturing
+  title: Manufacturing & Sourcing
+  icon: "🏭"
+  description: PCB fabs, SMT and soldering, part search, inventory and retailers.
+  subs:
+    - {id: fabs, title: "PCB fabrication & assembly"}
+    - {id: smt, title: "SMT, stencils & reflow"}
+    - {id: soldering, title: "Soldering & rework"}
+    - {id: sourcing, title: "Part search & sourcing"}
+    - {id: inventory, title: "Inventory management"}
+    - {id: retailers, title: "Retailers & kits"}
+
+- id: test
+  title: Test, Measurement & Compliance
+  icon: "🔬"
+  description: Instruments, measurement technique, production test, EMC, safety, thermal and DAQ.
+  subs:
+    - {id: instruments, title: "Instruments & lab tools"}
+    - {id: measurement, title: "Measurement techniques"}
+    - {id: production-test, title: "Production test, ICT & HIL"}
+    - {id: emc, title: "EMC & signal integrity"}
+    - {id: safety, title: "Functional & product safety"}
+    - {id: thermal, title: "Thermal & thermography"}
+    - {id: daq, title: "DAQ, LabVIEW & NI"}
+
+- id: programmable-logic
+  title: FPGA, CPLD & Chip Design
+  icon: "🧮"
+  description: FPGAs, PLDs, HDL tooling and open-source silicon.
+  subs:
+    - {id: fpga, title: "FPGA learning & boards"}
+    - {id: cpld, title: "CPLD, GAL & PLD"}
+    - {id: hdl-tools, title: "HDL simulation & synthesis"}
+    - {id: hdl-libraries, title: "HDL IP libraries"}
+    - {id: arch-sim, title: "Architecture & system simulators"}
+    - {id: asic, title: "Open silicon & IC design"}
+
+- id: firmware
+  title: Microcontrollers & Firmware
+  icon: "🧠"
+  description: MCU families, frameworks, bootloaders, debug tools, best practices and reference code.
+  subs:
+    - {id: arm, title: "ARM Cortex-M & STM32"}
+    - {id: avr, title: "AVR"}
+    - {id: pic, title: "PIC"}
+    - {id: esp, title: "ESP32 & ESP8266"}
+    - {id: arduino, title: "Arduino"}
+    - {id: frameworks, title: "Frameworks & libraries"}
+    - {id: bootloaders, title: "Bootloaders & firmware update"}
+    - {id: debug, title: "Debug & programming tools"}
+    - {id: practices, title: "Embedded best practices"}
+    - {id: reference, title: "Reference firmware to study"}
+
+- id: protocols
+  title: Buses & Protocols
+  icon: "🔌"
+  description: CAN, J1939, CANopen, Ethernet, EtherCAT, USB, wireless and industrial networks.
+  subs:
+    - {id: can, title: "CAN bus fundamentals"}
+    - {id: can-tools, title: "CAN tools & libraries"}
+    - {id: j1939, title: "SAE J1939 & DBC"}
+    - {id: canopen, title: "CANopen"}
+    - {id: ethernet, title: "Ethernet & Single Pair Ethernet"}
+    - {id: ethercat, title: "EtherCAT"}
+    - {id: usb, title: "USB"}
+    - {id: wireless, title: "Wireless, BLE & cellular IoT"}
+    - {id: serial, title: "Interfaces & other buses"}
+    - {id: industrial, title: "Industrial automation"}
+
+- id: os
+  title: RTOS, Embedded Linux & Drivers
+  icon: "🐧"
+  description: Real-time kernels, embedded Linux, kernel and driver development, OS development.
+  subs:
+    - {id: rtos, title: "RTOS"}
+    - {id: linux, title: "Embedded Linux, kernel & drivers"}
+    - {id: osdev, title: "OS development"}
+
+- id: software
+  title: Software & Tools
+  icon: "💻"
+  description: C/C++, Python, Qt, design patterns, algorithms, DSP, Git and practice platforms.
+  subs:
+    - {id: c-cpp, title: "C & C++"}
+    - {id: python, title: "Python"}
+    - {id: qt, title: "Qt"}
+    - {id: patterns, title: "Design patterns & architecture"}
+    - {id: algorithms, title: "Algorithms & data structures"}
+    - {id: dsp, title: "Signal processing"}
+    - {id: tools, title: "Developer tools"}
+    - {id: git, title: "Git & collaboration"}
+    - {id: practice, title: "Coding challenges"}
+
+- id: security
+  title: Hardware Security & Reverse Engineering
+  icon: "🕵️"
+  description: Reverse engineering, car hacking, tools, CTFs, training and conferences.
+  subs:
+    - {id: reverse-engineering, title: "Reverse engineering"}
+    - {id: car-hacking, title: "Car & vehicle hacking"}
+    - {id: tools, title: "Tools"}
+    - {id: ctf, title: "CTFs & wargames"}
+    - {id: training, title: "Training platforms"}
+    - {id: references, title: "References & databases"}
+    - {id: conferences, title: "Conferences"}
+
+- id: projects
+  title: Open Hardware Projects
+  icon: "🚀"
+  description: Open projects to learn from, from robots and instruments to satellites.
+  subs:
+    - {id: automation, title: "Automation, manufacturing & robotics"}
+    - {id: motor-control, title: "Motor control"}
+    - {id: instruments, title: "Scientific & test instruments"}
+    - {id: consumer, title: "Consumer devices"}
+    - {id: dev-boards, title: "Development boards"}
+    - {id: vehicle, title: "Vehicle telematics"}
+    - {id: space, title: "Space"}
+    - {id: retro, title: "Retro computing & cool hacks"}
+    - {id: makers, title: "Maker & Fab Academy docs"}
+
+- id: community
+  title: Blogs, Channels & Communities
+  icon: "📣"
+  description: Blogs, YouTube channels, podcasts, forums, news, platforms, events and other lists.
+  subs:
+    - {id: blogs, title: "Blogs"}
+    - {id: youtube, title: "YouTube channels"}
+    - {id: podcasts, title: "Podcasts"}
+    - {id: forums, title: "Forums & Q&A"}
+    - {id: news, title: "News & magazines"}
+    - {id: platforms, title: "Project-sharing platforms"}
+    - {id: events, title: "Events & conferences"}
+    - {id: people, title: "People to follow"}
+    - {id: other-lists, title: "Other awesome lists"}
+
+- id: open-hardware
+  title: Open Hardware Movement
+  icon: "🔓"
+  description: Talks, papers, books, guides and training about open-source hardware.
+  subs:
+    - {id: talks, title: "Talks"}
+    - {id: papers, title: "Papers"}
+    - {id: books, title: "Books (reference only)"}
+    - {id: media, title: "Podcasts & media"}
+    - {id: guides, title: "Guides, certification & journals"}
+    - {id: training, title: "Training programs"}
+
+- id: career
+  title: Career & Business
+  icon: "💼"
+  description: Interviews, marketing and the business side of hardware.
+  subs:
+    - {id: interview, title: "Interview preparation"}
+    - {id: marketing, title: "Marketing for engineers"}
+
+- id: brasil
+  title: Brasil (Português)
+  icon: "🇧🇷"
+  description: "Recursos específicos do Brasil — fornecedores, serviços, tributação e conteúdo em português."
+  subs:
+    - {id: fornecedores, title: "Fornecedores de componentes"}
+    - {id: servicos, title: "Painéis, etiquetas & serviços"}
+    - {id: tributario, title: "NCM & importação"}
+    - {id: conteudo, title: "Comunidades & conteúdo"}

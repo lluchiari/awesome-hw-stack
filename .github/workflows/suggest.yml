@@ -1,0 +1,66 @@
+# When someone opens a "Suggest a resource" issue, turn it into a pull request.
+# The PR still needs CI to pass and a maintainer's approval before it is merged.
+name: Suggestion to pull request
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  to-pr:
+    if: contains(github.event.issue.labels.*.name, 'suggestion')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+
+      - id: entry
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python scripts/issue_to_entry.py
+
+      - run: python scripts/validate.py && python scripts/build.py
+
+      - run: python scripts/export_urls.py --changed HEAD > new-urls.txt && cat new-urls.txt
+
+      - name: Check the suggested link
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --accept 200..=299,403,429 --no-progress new-urls.txt
+          fail: false
+
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          # A personal access token lets the PR trigger CI; GITHUB_TOKEN-created PRs don't run workflows.
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          branch: suggestion/issue-${{ github.event.issue.number }}
+          commit-message: "Add ${{ steps.entry.outputs.name }}"
+          title: "Add ${{ steps.entry.outputs.name }}"
+          body: |
+            Closes #${{ github.event.issue.number }}
+
+            Generated from the suggestion form. Review the description, level and category before approving.
+          labels: suggestion
+          add-paths: |
+            data/entries/*.yaml
+
+      - name: Explain what went wrong
+        if: failure() && steps.entry.outputs.error != ''
+        uses: actions/github-script@v7
+        env:
+          ERR: ${{ steps.entry.outputs.error }}
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              ...context.repo, issue_number: context.issue.number,
+              body: `🤖 I couldn't turn this into a pull request: ${process.env.ERR}\n\nEdit the issue to fix it and I'll try again.`
+            })

@@ -1,0 +1,62 @@
+# Weekly: check every link, mark dead ones, attach Wayback Machine snapshots, refresh GitHub metadata.
+# Results arrive as a pull request for the maintainer to review — nothing changes on main without approval.
+name: Link health
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC (03:17 in São Paulo)
+  workflow_dispatch:
+    inputs:
+      save_new:
+        description: "How many live pages without a snapshot to send to the Wayback Machine"
+        default: "25"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - run: python scripts/export_urls.py > urls.txt
+
+      - name: Check all links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --no-progress urls.txt
+          format: json
+          output: lychee.json
+          fail: false
+
+      - name: Apply results and fill Wayback snapshots
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+        run: python scripts/link_health.py lychee.json --save-new "${{ github.event.inputs.save_new || '25' }}"
+
+      - name: Refresh GitHub repository metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/enrich_github.py
+
+      - run: python scripts/validate.py && python scripts/build.py
+
+      - name: Open pull request for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          # A personal access token lets the PR trigger CI; GITHUB_TOKEN-created PRs don't run workflows.
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          branch: bot/link-health
+          delete-branch: true
+          commit-message: "chore: weekly link health"
+          title: "Link health report"
+          body-path: link-health-report.md
+          labels: link-health
+          add-paths: |
+            data/entries/*.yaml

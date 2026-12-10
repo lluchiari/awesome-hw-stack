@@ -1,0 +1,15 @@
+# lychee link checker configuration — https://lychee.cli.rs
+max_concurrency = 16
+max_retries = 2
+retry_wait_time = 4
+timeout = 25
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# Only 2xx is "alive" here so bot-blocked sites (403/429) reach scripts/link_health.py, which marks them "unverified".
+# Pull-request checks pass `--accept 200..=299,403,429` so bot protection never blocks a contribution.
+accept = ["200..=299"]
+cache = true
+max_cache_age = "2d"
+exclude = [
+  "^https://web\\.archive\\.org/",   # snapshots are checked by the Wayback API instead
+  "^https://(www\\.)?linkedin\\.com/",
+]

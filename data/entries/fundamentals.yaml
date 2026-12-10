@@ -1,0 +1,390 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Fundamentals & Learning — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Analog Circuit Design – Prof. Ali Hajimiri (Caltech)
+  url: https://youtube.com/playlist?list=PLc7Gz02Znph-c2-ssFpRrzYwbzplXfXUT
+  description: Full Caltech lecture series on analog circuit design.
+  sub: courses
+  type: course
+  level: advanced
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Complete Digital Electronics Course (Arabic)
+  url: https://youtube.com/playlist?list=PLww54WQ2wa5obq6IbRbIiql8oHaTUp3T_
+  description: Arabic video course on digital electronics.
+  sub: courses
+  type: course
+  level: beginner
+  lang: ar
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Complete Practical Electronics Course (Arabic)
+  url: https://youtube.com/playlist?list=PLww54WQ2wa5rOJ7FcXxi-CMNgmpybv7ei
+  description: Arabic video course on practical electronics.
+  sub: courses
+  type: course
+  level: beginner
+  lang: ar
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Coursera – Electrical Engineering
+  url: https://www.coursera.org/browse/physical-science-and-engineering/electrical-engineering
+  description: Coursera's catalogue of electrical engineering courses, some with free audit.
+  sub: courses
+  type: course
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: DistroForge Learn
+  url: https://distroforge.com/learn
+  description: 'Free courses on how the electric distribution grid works: AC power, transformers, protection coordination, reliability, and field safety.'
+  sub: courses
+  type: course
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: edX – Electronics
+  url: https://www.edx.org/learn/electronics
+  description: Electronics courses from universities on edX.
+  sub: courses
+  type: course
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Khan Academy – Electrical Engineering
+  url: https://www.khanacademy.org/science/electrical-engineering
+  description: Non-profit learning platform with a full course on electrical engineering and related topics.
+  sub: courses
+  type: course
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: MIT 6.002 Circuits and Electronics (OCW)
+  url: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-002-circuits-and-electronics-spring-2007/
+  description: MIT OpenCourseWare introductory course on circuits and electronics.
+  sub: courses
+  type: course
+  level: beginner
+  essential: true
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: MOOC List – Electronics
+  url: https://www.mooc-list.com/categories/eng-electronics
+  description: MOOC search engine that gathers electronics courses from all online MOOC platforms.
+  sub: courses
+  type: course
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: NEETS (Navy Electricity and Electronics Training Series)
+  url: https://www.fcctests.com/neets/Neets.htm
+  description: U.S. Navy Non-Resident Training Course Material.
+  sub: courses
+  type: course
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: NPTEL
+  url: https://nptel.ac.in/course.html
+  description: Free Indian university courses in electronics, electrical and communication engineering.
+  sub: courses
+  type: course
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: NXP University Programs Knowledge Base
+  url: https://community.nxp.com/t5/University-Programs-Knowledge/tkb-p/uvp%40tkb
+  description: Lab material and courseware from NXP's university program.
+  sub: courses
+  type: course
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Professional Electronics Design (Arabic)
+  url: https://youtube.com/playlist?list=PLww54WQ2wa5oKEhE_D3UVbKWwml8o8_Fu
+  description: Arabic video course on professional electronic design.
+  sub: courses
+  type: course
+  level: intermediate
+  lang: ar
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Professional PCB Design (Arabic)
+  url: https://www.youtube.com/playlist?list=PLww54WQ2wa5pBm96kQTkqAyMXn9F4Q0i9
+  description: Arabic video course on PCB design.
+  sub: courses
+  type: course
+  level: intermediate
+  lang: ar
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Stanford EE261 – The Fourier Transform and its Applications
+  url: https://see.stanford.edu/Course/EE261
+  description: Brad Osgood's full lecture course with notes; the reference for Fourier analysis.
+  sub: courses
+  type: course
+  level: advanced
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TutorialSearch
+  url: https://tutorialsearch.io/
+  description: Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
+  sub: courses
+  type: course
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Udemy – Electronics courses
+  url: https://www.udemy.com/topic/electronics/
+  description: Paid electronics courses on Udemy, often discounted.
+  sub: courses
+  type: course
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Berkeley EECS
+  url: http://inst.eecs.berkeley.edu/classes-eecs.html
+  description: Comprehensive EE & CS course website archives.
+  sub: university
+  type: course
+  level: intermediate
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Dr. Jacob Baker
+  url: http://cmosedu.com
+  description: CMOS circuit design courses and tutorials by Prof. R. Jacob Baker.
+  sub: university
+  type: course
+  level: advanced
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Electronics 3 (Algonquin College)
+  url: https://elearning.algonquincollege.com/coursemat/saurioc/electron-3.htm
+  description: Course notes on op-amps, filters and power electronics.
+  sub: university
+  type: course
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Filtros – Prof. Petry (CEFET)
+  url: https://professorpetry.com.br/Ensino/Repositorio/Docencia_CEFET/PI-1/2011_1/
+  description: Course material on analog filters.
+  sub: university
+  type: course
+  level: intermediate
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: James M. Conrad – Educational materials
+  url: https://webpages.charlotte.edu/~jmconrad/EducationalMaterials/index.html
+  description: Embedded systems course materials from UNC Charlotte.
+  sub: university
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: UT Austin course archives (Abraham, McDermott, Valvano)
+  url: https://www.cerc.utexas.edu/~jaa/teaching.html
+  description: Course materials from UT Austin professors, including Valvano's embedded systems classes.
+  sub: university
+  type: course
+  level: intermediate
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: 'SparkFun Learn – skills tutorials'
+  url: https://learn.sparkfun.com/tutorials/tags/skill
+  description: Technical tutorials on core EE skills from SparkFun.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Adafruit Learning System
+  url: https://learn.adafruit.com/
+  description: Thousands of guides for Adafruit products, projects and electronics topics.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: AirgapFlux
+  url: https://explore.airgapflux.in/
+  description: A collection of electrical (power and energy) and electronic engineering (+control and DSP) resources.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: All About Circuits
+  url: https://www.allaboutcircuits.com/education/
+  description: Offers a wide variety of learning resources including textbooks, video lectures and worksheets.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  essential: true
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Electronics Club
+  url: https://electronicsclub.info/
+  description: A website for anyone wishing to learn about electronics or build simple projects. Written for beginners but used by many others as a quick reference.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Electronics Notes
+  url: https://www.electronics-notes.com/
+  description: Broad reference on electronics, components, radio and test methods.
+  sub: tutorial-sites
+  type: website
+  level: all
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Electronics Tutorials
+  url: https://www.electronics-tutorials.ws/
+  description: Very descriptive tutorials across many fields of electronics.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ElectronicWings
+  url: https://www.electronicwings.com/
+  description: Tutorials for AVR, PIC, ARM, ESP and sensors.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Explore Embedded
+  url: https://exploreembedded.com/
+  description: Embedded tutorials and dev board guides.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Last Minute Engineers
+  url: https://lastminuteengineers.com/
+  description: Clear tutorials on modules and sensors with Arduino and ESP.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microcontrollers Lab
+  url: https://microcontrollerslab.com/
+  description: Tutorials and projects for many MCU families.
+  sub: tutorial-sites
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Electronics textbook (Wikibooks PDF)
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Electronics.pdf
+  description: Free textbook on electronic components and circuits, DC and AC analysis.
+  sub: free-books
+  type: book
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Lessons In Electric Circuits
+  url: https://www.ibiblio.org/kuphaldt/electricCircuits/
+  description: Free high quality textbooks and worksheets with emphasis on theory, simulation, and the socratic method.
+  sub: free-books
+  type: book
+  level: beginner
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Basic Electronics student handbook (CBSE)
+  url: http://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Basic_Electronics_XI.pdf
+  description: Free government textbook on diodes, rectifiers, transistors, SCR, DIAC and TRIAC.
+  sub: free-books
+  type: book
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Ultimate Electronics book
+  url: https://ultimateelectronicsbook.com/
+  description: Free online book with interactive schematics and simulations by CircuitLab.
+  sub: free-books
+  type: book
+  level: beginner
+  sources: [bookmarks, kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Electrical Engineering 101 (Darren Ashby)
+  url: https://shop.elsevier.com/books/electrical-engineering-101/ashby/978-0-12-386001-9
+  description: Practical basics of electronics theory and practice. Linked to the publisher (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: beginner
+  original_url: https://www.dropbox.com/s/cv5nk91ow8jsjp7/Darren%20Ashby%20-%20Electrical%20Engineering%20101%20-%203rd%20Edition.pdf?dl=0
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: 'Electronics: Circuits and Systems (Owen Bishop)'
+  url: https://www.routledge.com/Electronics-Circuits-and-Systems/Bishop/p/book/9780080966342
+  description: Accessible textbook covering analog, digital and system-level electronics. Linked to the publisher (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: beginner
+  original_url: http://aems.edu.sd/wp-content/uploads/2019/02/Electronics-Circuits-and-Systems-Fourth-Edition-PDFDrive.com-.pdf
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Engineering Circuit Analysis (Hayt, Kemmerly & Durbin)
+  url: https://www.mheducation.com/highered/product/engineering-circuit-analysis-hayt-kemmerly/M9780073545516.html
+  description: Classic circuit analysis textbook with many worked problems. Linked to the publisher (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: beginner
+  original_url: https://www.dropbox.com/s/zoyywgy0tgdz7my/Hayt%20Kemmerly%20-%20Engineering%20Circuit%20Analysis.pdf?dl=0
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Foundations of Analog and Digital Electronic Circuits (Agarwal & Lang)
+  url: https://shop.elsevier.com/books/foundations-of-analog-and-digital-electronic-circuits/agarwal/978-1-55860-735-4
+  description: MIT-style text bridging circuit theory and digital design. Linked to the publisher (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: intermediate
+  original_url: https://www.dropbox.com/s/g09ot8yzsp1dmrd/Agarwal%20and%20Lang%20-%20Foundations%20of%20Analog%20and%20Digital%20-%202005.pdf?dl=0
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Microelectronic Circuits (Sedra & Smith)
+  url: https://global.oup.com/academic/product/microelectronic-circuits-9780190853464
+  description: Standard university text on transistor-level circuits. Linked to the publisher (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: intermediate
+  original_url: https://www.dropbox.com/s/d1tasdkd5u6serm/Sedra%20Smith%20-%20Microelectronic%20Circuits%20-%205th%20Edition.pdf?dl=0
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: The Art of Electronics (Horowitz & Hill), 3rd ed.
+  url: https://artofelectronics.net/
+  description: The reference book every electronics engineer should read. Linked to the official site (the original link pointed to an unofficial PDF copy).
+  sub: books
+  type: book
+  level: intermediate
+  essential: true
+  isbn: '9780521809269'
+  sources: [curated, SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: ACM Digital Library
+  url: https://dl.acm.org/
+  description: ACM's archive of computing papers, journals and conference proceedings, including embedded and systems research.
+  sub: research
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Semantic Scholar
+  url: https://www.semanticscholar.org/
+  description: AI-assisted search engine for scientific papers, with citation graphs and paper summaries.
+  sub: research
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'

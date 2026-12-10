@@ -1,0 +1,885 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Blogs, Channels & Communities — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Bald Engineer
+  url: https://www.baldengineer.com
+  description: Project logs, tutorials and articles about electronics and embedded software by James Lewis.
+  sub: blogs
+  type: blog
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Big Mess o' Wires
+  url: https://www.bigmessowires.com/
+  description: Steve Chamberlin's retro-computing and electronics projects.
+  sub: blogs
+  type: blog
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Bri's world
+  url: http://www.aaabbb.de/index_en.php
+  description: Electronics and programming projects (German/English).
+  sub: blogs
+  type: blog
+  level: intermediate
+  lang: de
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: bunnie's blog
+  url: https://www.bunniestudios.com
+  description: Andrew 'Bunnie' Huang covers hardware hacking, open hardware, manufacturing and more.
+  sub: blogs
+  type: blog
+  level: advanced
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Dangerous Prototypes
+  url: http://dangerousprototypes.com/blog/
+  description: Open source hardware projects and app note round-ups.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks, kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: EE & CS blog
+  url: https://eeandcs.blogspot.com/
+  description: Electronics and computer science notes.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Hackaday
+  url: https://hackaday.com
+  description: Probably the most popular blog covering electronics and hardware hacking with a whole staff of writers.
+  sub: blogs
+  type: blog
+  level: all
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Interrupt Labs
+  url: https://interruptlabs.ca/index.html
+  description: Hardware security and embedded projects blog.
+  sub: blogs
+  type: blog
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Jay Carlson
+  url: https://jaycarlson.net/
+  description: In-depth MCU and embedded Linux comparisons and design guides.
+  sub: blogs
+  type: blog
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Jet Holt
+  url: https://jetholt.com/
+  description: Personal electronics and engineering blog.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: N-O-D-E
+  url: https://n-o-d-e.net/
+  description: Blog about DIY electronics, hardware, and technology.
+  sub: blogs
+  type: blog
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: OminiPCB Blog
+  url: https://ominipcb.com/blog
+  description: Articles covering PCB design, manufacturing, PCBA, EMS, DFM, component sourcing, and electronics engineering.
+  sub: blogs
+  type: blog
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Open4Tech
+  url: https://open4tech.com/
+  description: Embedded systems articles on protocols, MCUs and firmware concepts.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Rheingold Heavy
+  url: https://rheingoldheavy.com
+  description: More project logs, tutorials and articles about electronics and embedded software, these ones by Dan Hienzsch.
+  sub: blogs
+  type: blog
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Steve Friedl's Unixwiz.net
+  url: http://www.unixwiz.net/
+  description: Long-lived tech tips on Unix, networking and security.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Syonyk's Project Blog
+  url: https://www.sevarg.net/
+  description: Hardware projects, e-bikes, solar and electronics repairs.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Thomas Fischl (fischl.de)
+  url: https://www.fischl.de/
+  description: Author of USBasp and other AVR and USB tools.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: West Side Electronics
+  url: https://westsideelectronics.com/
+  description: Embedded and security blog with STM32 and OSCP write-ups.
+  sub: blogs
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Afrotechmods
+  url: https://www.youtube.com/user/afrotechmods
+  description: Tutorials on electronics projects, often suitable for beginners as well.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Andreas Spiess
+  url: https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ
+  description: Projects and comparison of electronic devices.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Ben Eater
+  url: https://www.youtube.com/playlist?list=PLowKtXNTBypGqImE405J2565dvjafglHU
+  description: Series of videos on building an 8-bit computer on breadboards with excellent explanations of all the sub-circuits.
+  sub: youtube
+  type: channel
+  level: beginner
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: BigClive
+  url: http://bigclive.com
+  description: YouTube channel about teardowns (including dangerous products), circuit reverse-engineering and tutorials.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: EEVblog
+  url: https://www.youtube.com/user/EEVblog
+  description: One of the earliest and most successful YouTube channels where Dave Jones does teardowns, tutorials and more.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: ElectroBOOM
+  url: https://www.youtube.com/user/msadaghd
+  description: YouTube channel that debunks and explains EE topics with a lot of comedy thrown in.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: GreatScott!
+  url: https://www.youtube.com/user/greatscottlab
+  description: Electronics tutorials, projects and how to's.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Jeremy Blum
+  url: https://www.youtube.com/user/sciguy14
+  description: Arduino tutorial series and projects.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Julian Ilett
+  url: https://www.youtube.com/user/julius256
+  description: Experiments with cheap electronic modules to see what is useful.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Micah Scott
+  url: https://www.youtube.com/user/micahjd
+  description: Video logs of reverse engineering and repurposing consumer electronics.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: MikesElectricStuff
+  url: https://www.youtube.com/channel/UCcs0ZkP_as4PpHDhFcmCHyA
+  description: Teardowns, large lighting projects, xrays and more.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Mr. Carlson's Lab
+  url: https://www.youtube.com/user/MrCarlsonsLab
+  description: Teardowns, repairs and restorations with an emphasis on classic electronics gear.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Phil's Lab
+  url: https://www.youtube.com/c/PhilS94
+  description: Analog and digital electronics design, PCB design, control systems, digital signal processing, STM32, KiCad, RF, etc.
+  sub: youtube
+  type: channel
+  level: intermediate
+  essential: true
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Proto G
+  url: https://www.youtube.com/user/garofalo42
+  description: Electronics projects channel.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Robert Feranec
+  url: https://www.youtube.com/user/matarofe
+  description: 100+ Hardware design tips and tricks. Videos about Schematic design and PCB layout.
+  sub: youtube
+  type: channel
+  level: intermediate
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Strange Parts
+  url: https://strangeparts.com
+  description: YouTube channel about electronics, manufacturing, making, world travel, living in and making things in China.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: The Signal Path
+  url: https://www.youtube.com/user/TheSignalPathBlog
+  description: Very in depth teardowns, repairs and reviews of lab equipment and prototyping products.
+  sub: youtube
+  type: channel
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: w2aew
+  url: https://www.youtube.com/channel/UCiqd3GLTluk2s_IBt7p_LjA
+  description: Excellent tutorials about basic and complex analog hardware.
+  sub: youtube
+  type: channel
+  level: intermediate
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Embedded.fm
+  url: https://embedded.fm/
+  description: Christopher and Elecia White discuss embedded systems development and much more, often with guests.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Internet of Things
+  url: https://iotpodcast.com/
+  description: Hosted by Stacey Higginbotham they discuss IoT topics and news.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: MacroFab Engineering Podcast
+  url: https://macrofab.com/blog/podcast/
+  description: Weekly podcast where Parker and Stephen from MacroFab discuss EE topics and industry news.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Programming Electronics Academy Podcast
+  url: https://programmingelectronics.com/oshpodcast/
+  description: Podcast focused on how to program embedded systems.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: The Amp Hour
+  url: https://theamphour.com/
+  description: Off-the-cuff chat about electronics with Chris Gammel and Dave Jones (EEVBlog), often with guests.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: The Engineering Commons Podcast
+  url: http://theengineeringcommons.com/
+  description: Covers general engineering topics from mechanical to electrical.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: The Spark Gap Podcast
+  url: http://thesparkgap.net
+  description: Covers a specific EE topic each episode, sometimes with guests.
+  sub: podcasts
+  type: podcast
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: r/arduino
+  url: https://www.reddit.com/r/arduino/
+  description: A place for any Arduino discussion.
+  sub: forums
+  type: forum
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: r/ArduinoProjects
+  url: https://www.reddit.com/r/ArduinoProjects/
+  description: Show your Arduino projects and see others.
+  sub: forums
+  type: forum
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: r/AskElectronics
+  url: https://www.reddit.com/r/AskElectronics/
+  description: Subreddit for help with electronics questions.
+  sub: forums
+  type: forum
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: r/ECE
+  url: https://www.reddit.com/r/ECE/
+  description: Discussion of all things related to electrical and computer engineering.
+  sub: forums
+  type: forum
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: r/ElectricalEngineering
+  url: https://www.reddit.com//r/ElectricalEngineering/
+  description: Subreddit for electrical engineering.
+  sub: forums
+  type: forum
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: r/electronic_circuits
+  url: https://www.reddit.com/r/electronic_circuits/
+  description: Subreddit for discussing circuit diagrams and schematics.
+  sub: forums
+  type: forum
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: r/electronics
+  url: https://www.reddit.com/r/electronics/
+  description: One of the two most active subreddits for EE topics, with r/ECE.
+  sub: forums
+  type: forum
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: EEVBlog beginners forum
+  url: https://www.eevblog.com/forum/beginners/
+  description: Good place for beginner questions, other sub-forums on EEVblog should be suitable for questions on more advanced topics.
+  sub: forums
+  type: forum
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: EEVBlog forum
+  url: https://www.eevblog.com/forum/
+  description: Probably the largest and most active forum to discuss Electronic Engineering topics.
+  sub: forums
+  type: forum
+  level: all
+  essential: true
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Electrical Engineering Stack Exchange
+  url: https://electronics.stackexchange.com/
+  description: Q&A site for electronics design questions.
+  sub: forums
+  type: forum
+  level: all
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EmbDev.net
+  url: https://embdev.net/
+  description: Forum for embedded development (English sister of mikrocontroller.net).
+  sub: forums
+  type: forum
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Circuit Cellar
+  url: https://circuitcellar.com/
+  description: Magazine on MCUs, embedded systems and EE projects.
+  sub: news
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EDN Network
+  url: https://www.edn.com/
+  description: Electronics design news and technical articles.
+  sub: news
+  type: website
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: EEWeb
+  url: https://www.eeweb.com/
+  description: Electrical engineering news and resources.
+  sub: news
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Electronics Weekly
+  url: https://www.electronicsweekly.com/
+  description: Industry news on business, design, products and components.
+  sub: news
+  type: website
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Embedded.com
+  url: https://www.embedded.com/
+  description: Embedded systems news and technical articles.
+  sub: news
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Medical Design Briefs
+  url: https://www.medicaldesignbriefs.com/
+  description: News and articles on medical-device engineering.
+  sub: news
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microwaves & RF
+  url: http://www.mwrf.com/
+  description: News related to microelectronics and RF.
+  sub: news
+  type: website
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: PCB Today
+  url: https://ominipcb.com/pcb-today
+  description: PCB industry intelligence covering manufacturing, electronics supply chains, technology developments, and market trends.
+  sub: news
+  type: website
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Planet Analog
+  url: https://www.planetanalog.com/
+  description: Analog design articles and columns from industry experts.
+  sub: news
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: BoardRepo
+  url: https://boardrepo.com
+  description: Share KiCad and Altium projects as a link, with schematics, PCB views, BOM, and gerbers rendered in the browser.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: CADLAB
+  url: https://cadlab.io/
+  description: Another Git-based project hosting and collaboration platform for hardware development.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Electronics Projects Hub
+  url: https://electronicsprojectshub.com/
+  description: Small site with electronics projects.
+  sub: platforms
+  type: community
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Eyrie
+  url: https://eyrie.io
+  description: For viewing Eagle and KiCad designs online.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Hackaday.io
+  url: https://hackaday.io
+  description: Social site for sharing projects from the popular blog.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Hackster.io
+  url: https://www.hackster.io/
+  description: Community for learning hardware and sharing projects, organised by platform and topic.
+  sub: platforms
+  type: community
+  level: all
+  sources: [bookmarks, kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Instructables
+  url: https://www.instructables.com/
+  description: A social site for sharing projects. Filter for "circuits" for more electronics related projects.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: InventHub
+  url: https://inventhub.io/
+  description: Git-based project hosting and collaboration platform for hardware development.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Kitspace
+  url: https://kitspace.org
+  description: Open-source project-sharing site that helps you buy parts and rebuild projects.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Open Hardware Observatory
+  url: https://en.oho.wiki/wiki/Home
+  description: Free blueprints for sustainable open hardware.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Hardware Repository
+  url: https://ohwr.org/about
+  description: For electronics designers at experimental physics facilities to collaborate on open hardware designs.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Openhardware.io
+  url: https://www.openhardware.io/about
+  description: Tracking amazing open hardware projects.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Openhardware.science
+  url: https://openhardware.science/
+  description: Gathering for Open Science Hardware (GOSH) community.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Life Science
+  url: https://openlifesci.org/
+  description: Program to make Open Science ambassadors in research.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Thingiverse
+  url: https://www.thingiverse.com/
+  description: A platform for sharing and contributing to design hardware for 3D printing, laser cutting and CNC milling.
+  sub: platforms
+  type: community
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: WikiFactory
+  url: https://wikifactory.com/
+  description: A project hosting and collaboration platform for product development. Filter for "electronics" for more electronics related projects.
+  sub: platforms
+  type: community
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: FOSDEM
+  url: https://fosdem.org
+  description: Annual open source event in Brussels.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Hackaday Supercon
+  url: https://hackaday.io/superconference/
+  description: Annual conference on hardware hacking and deep-dive technical workshops.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: KiCon
+  url: https://kicon.kicad.org/
+  description: Annual conferences about KiCad open source EDA organized in different regions.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Latch-Up
+  url: https://fossi-foundation.org/latch-up
+  description: A three-day conference dedicated to free and open source silicon. Hosted in North America every spring.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Maker Faire
+  url: https://makerfaire.com/
+  description: A celebration of the Maker Movement, locally organized.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Hardware Summit
+  url: https://oshwa.org/events/
+  description: Annual conference on open hardware.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Sauce
+  url: https://opensauce.com/
+  description: Annual science and technology convention for makers and creators.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: ORConf
+  url: https://fossi-foundation.org/orconf
+  description: Another three-day conference dedicated to free and open source silicon. Hosted in Europe every autumn.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: RISC-V Summits
+  url: https://riscv.org/community/risc-v-summits/
+  description: Annual summits organized by RISC-V International in different regions.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: World RISC-V Days
+  url: https://riscv.org/world-risc-v-days/
+  description: Synchronized global events voluntarily organized by RISC-V communities worldwide.
+  sub: events
+  type: event
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Simon Monk (GitHub)
+  url: https://github.com/simonmonk
+  description: Code for the many maker books by Simon Monk (Programming Arduino, Raspberry Pi Cookbook, Hacking Electronics).
+  sub: people
+  type: repo
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Walker / Machine-Hum (GitHub)
+  url: https://github.com/Machine-Hum
+  description: Hardware projects by the author of the ovrdrive self-destructing USB drive.
+  sub: people
+  type: repo
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Awesome KiCad Projects
+  url: https://github.com/way2pramil/awesome-kicad-projects
+  description: Curated list of open source hardware projects whose PCBs are designed in KiCad.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Awesome Lattice FPGAs
+  url: https://github.com/kelu124/awesome-latticeFPGAs
+  description: A curated list of awesome open-source FPGA boards.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Awesome Open
+  url: https://github.com/paulhendricks/awesome-open
+  description: A list of open companies and communities.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: cajt/listofrobotelectronics
+  url: https://github.com/cajt/list_of_robot_electronics
+  description: A GitHub list of resources, projects and products for robot electronics.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: delftopenhardware/awesome-open-hardware
+  url: https://github.com/delftopenhardware/awesome-open-hardware
+  description: Projects, tools, talks and papers about open-source hardware (one of this list's sources).
+  sub: other-lists
+  type: list
+  level: all
+  sources: [curated]
+  added: '2026-10-21'
+- name: embedded-boston/awesome-embedded-systems
+  url: https://github.com/embedded-boston/awesome-embedded-systems
+  description: Awesome list of embedded programming resources.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: intajay/open-electronics
+  url: https://github.com/intajay/open-electronics
+  description: 'Another GitHub list: resources for Electronics Enthusiasts and Hardware Hackers.'
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: kitspace/awesome-electronics
+  url: https://github.com/kitspace/awesome-electronics
+  description: Curated list of resources for electronic engineers and hobbyists (one of this list's sources).
+  sub: other-lists
+  type: list
+  level: all
+  sources: [curated]
+  added: '2026-10-21'
+- name: orbitalindex/awesome-space
+  url: https://github.com/orbitalindex/awesome-space
+  description: Curated list of space resources; the structural inspiration for this list.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [curated]
+  added: '2026-10-21'
+- name: PCB/EDA software list on the EEVblog forums
+  url: https://www.eevblog.com/forum/eda/pcbeda-software-list/
+  description: A much more comprehensive list of all the software tools available.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: PwnKitteh/InsanelyCheapElectronics
+  url: https://github.com/PwnKitteh/InsanelyCheapElectronics
+  description: List of cheap electronics modules from China for your projects.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: SergioGasquez/awesome-electronic-engineering
+  url: https://github.com/SergioGasquez/awesome-electronic-engineering
+  description: Learning resources, PCB tools, forums and blogs for electronic engineers (one of this list's sources).
+  sub: other-lists
+  type: list
+  level: all
+  sources: [curated]
+  added: '2026-10-21'
+- name: TCAD Central
+  url: https://tcadcentral.com/Software.html
+  description: List of Technology CAD (TCAD) software and resources from the maker of DEVSIM.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: TM90/awesome-hwd-tools
+  url: https://github.com/TM90/awesome-hwd-tools
+  description: A curated list of hardware design tools with a focus on chip design.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: upb-lea/awesome-open-source-power-electronics
+  url: https://github.com/upb-lea/awesome-open-source-power-electronics
+  description: Open source software list specialized on power electronics.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Vitorian/awesome-fpga
+  url: https://github.com/Vitorian/awesome-fpga
+  description: Awesome list of FPGA resources.
+  sub: other-lists
+  type: list
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: aolofsson/awesome-opensource-hardware
+  url: https://github.com/aolofsson/awesome-opensource-hardware
+  description: 'Large curated list of open-source chip and hardware design: PDKs, compilers, verification, HDL libraries and designs.'
+  sub: other-lists
+  type: list
+  level: all
+  sources: [curated]
+  added: '2026-12-10'
+- name: OSHWLab
+  url: https://oshwlab.com/
+  description: 'EasyEDA open hardware community: thousands of public schematics and PCBs you can open, clone and order.'
+  sub: platforms
+  type: community
+  level: all
+  sources: [curated]
+  added: '2026-12-10'
