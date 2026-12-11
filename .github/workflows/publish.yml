@@ -20,7 +20,11 @@ jobs:
   readme:
     runs-on: ubuntu-latest
     steps:
+      # The deploy key is on the ruleset bypass list, so this job may push the regenerated README to main.
+      # (GITHUB_TOKEN can't bypass rulesets on personal repositories.) See docs/SETUP.md.
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.DEPLOY_KEY }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
