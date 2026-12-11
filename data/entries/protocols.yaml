@@ -1,0 +1,416 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Buses & Protocols — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: 'CAN bus: introduction and history (Altium)'
+  url: https://resources.altium.com/p/Controller-Area-Network-Bus-Introduction-and-History
+  description: Background and evolution of the CAN standard.
+  sub: can
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Controller Area Network: the protocol (Altium)'
+  url: https://resources.altium.com/p/controller-area-network-bus-the-protocol
+  description: Frames, arbitration and error handling explained.
+  sub: can
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CSS Electronics
+  url: https://www.csselectronics.com/
+  description: CAN loggers vendor whose free guides on CAN, J1939, CANopen and OBD2 are among the best introductions.
+  sub: can
+  type: vendor
+  level: all
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Designing CAN bus circuitry (Altium)
+  url: https://resources.altium.com/p/can-bus-designing-can-bus-circuitry
+  description: Transceiver selection, termination and protection for CAN hardware.
+  sub: can
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microcontrollers with CAN (Kvaser)
+  url: https://www.kvaser.com/about-can/can-controllers-transceivers/microcontrollers-with-can/
+  description: Reference list of MCUs with built-in CAN controllers.
+  sub: can
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: can-utils
+  url: https://github.com/linux-can/can-utils
+  description: SocketCAN user-space utilities (candump, cansend, cangen).
+  sub: can-tools
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: canmatrix
+  url: https://github.com/ebroecker/canmatrix
+  description: Convert between CAN database formats (DBC, ARXML, KCD, XLS and more).
+  sub: can-tools
+  type: library
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: cantools
+  url: https://github.com/cantools/cantools
+  description: Parse DBC/KCD/ARXML and encode/decode CAN messages in Python.
+  sub: can-tools
+  type: library
+  level: intermediate
+  essential: true
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: iDoka/awesome-canbus
+  url: https://github.com/iDoka/awesome-canbus
+  description: Curated list of CAN bus tools, hardware, libraries and test equipment.
+  sub: can-tools
+  type: list
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: python-can
+  url: https://github.com/hardbyte/python-can
+  description: CAN bus library for Python supporting many interfaces.
+  sub: can-tools
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: SavvyCAN
+  url: https://github.com/collin80/SavvyCAN
+  description: Cross-platform CAN capture, reverse-engineering and DBC tool.
+  sub: can-tools
+  type: tool
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Beginner's guide to SAE J1939 embedded software development (Copperhill)
+  url: https://copperhilltech.com/blog/a-beginners-guide-to-sae-j1939-embedded-software-development/
+  description: Where to start when writing J1939 firmware; the Copperhill blog has many more posts.
+  sub: j1939
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: DBC format (SJSU Embedded Systems Learning Academy)
+  url: http://socialledge.com/sjsu/index.php/DBC_Format
+  description: Explanation of DBC syntax with examples.
+  sub: j1939
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: DBC introduction (Open Vehicles)
+  url: https://docs.openvehicles.com/en/latest/components/vehicle_dbc/docs/dbc-primer.html
+  description: Primer on the DBC file format used to describe CAN signals.
+  sub: j1939
+  type: docs
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: decoda
+  url: https://github.com/andrewdodd/decoda
+  description: Python library for decoding J1939 application data.
+  sub: j1939
+  type: library
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Introduction to the SAE J1939 standard (Burkhard Stubert)
+  url: https://embeddeduse.com/2020/01/17/introduction-to-the-sae-j1939-standard/
+  description: Engineer's view of J1939 for embedded software developers.
+  sub: j1939
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: J1939 Explained – A Simple Intro (CSS Electronics)
+  url: https://www.csselectronics.com/pages/j1939-explained-simple-intro-tutorial
+  description: Visual introduction to J1939 PGNs, SPNs and DBC decoding.
+  sub: j1939
+  type: article
+  level: beginner
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Open-SAE-J1939
+  url: https://github.com/DanielMartensson/Open-SAE-J1939
+  description: Portable C implementation of the SAE J1939 stack.
+  sub: j1939
+  type: library
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: opendbc
+  url: https://github.com/commaai/opendbc
+  description: Large collection of DBC files for car CAN networks.
+  sub: j1939
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: pretty_j1939
+  url: https://github.com/nmfta-repo/pretty_j1939
+  description: Python tools to pretty-print J1939 logs (NMFTA).
+  sub: j1939
+  type: tool
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'SAE J1939: The Ultimate Guide (AutoPi)'
+  url: https://www.autopi.io/blog/j1939-explained/
+  description: Overview of J1939 messages, addressing and transport protocol.
+  sub: j1939
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CAN in Automation – CANopen
+  url: https://www.can-cia.org/canopen
+  description: 'Official CiA pages on CANopen: object dictionary, PDO/SDO, profiles.'
+  sub: canopen
+  type: website
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CanFestival
+  url: https://canfestival.org/
+  description: Open-source CANopen master/slave stack.
+  sub: canopen
+  type: library
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: CANopenNode
+  url: https://github.com/CANopenNode/CANopenNode
+  description: Open-source CANopen protocol stack in C.
+  sub: canopen
+  type: library
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: '100BASE-T1 Ethernet: the evolution of automotive networking (TI)'
+  url: https://www.ti.com/lit/wp/szzy009/szzy009.pdf
+  description: White paper on single-pair automotive Ethernet.
+  sub: ethernet
+  type: appnote
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: AN1120 – Ethernet theory of operation (Microchip)
+  url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ApplicationNotes/ApplicationNotes/01120a.pdf
+  description: Concise application note on Ethernet frames, PHY/MAC and protocols.
+  sub: ethernet
+  type: appnote
+  level: beginner
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: How to design 100BASE-TX Ethernet schematics (TI)
+  url: https://training.ti.com/how-design-100base-tx-ethernet-schematics
+  description: Video training on PHY, magnetics and connector schematic design.
+  sub: ethernet
+  type: video
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Single Pair Ethernet: implementing 10BASE-T1L (TDK)'
+  url: https://product.tdk.com/en/techlibrary/applicationnote/single-pair-ethernet.html
+  description: Application note on 10BASE-T1L design for industrial sensors.
+  sub: ethernet
+  type: appnote
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: 'Vector e-learning: Ethernet addressing'
+  url: https://elearning.vector.com/mod/page/view.php?id=156
+  description: Free Vector e-learning module on Ethernet and IP addressing.
+  sub: ethernet
+  type: course
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ecat_servo
+  url: https://github.com/kubabuda/ecat_servo
+  description: Open EtherCAT CiA 402 servo drive implementation.
+  sub: ethercat
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EtherCAT master (ERIKA Enterprise wiki)
+  url: https://www.erika-enterprise.com/wiki/index.php?title=EtherCAT_Master
+  description: Notes on running an EtherCAT master on the ERIKA RTOS.
+  sub: ethercat
+  type: article
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EtherCAT master software – from setup to application
+  url: https://www.youtube.com/watch?v=PHFZMir9mjk
+  description: Video walkthrough of setting up an EtherCAT master application.
+  sub: ethercat
+  type: video
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EtherCAT Technology Group
+  url: https://www.ethercat.org/
+  description: 'Official EtherCAT organisation: specs overview, technology introduction and member products.'
+  sub: ethercat
+  type: website
+  level: intermediate
+  essential: true
+  original_url: https://www.ethercat.org/default.htm
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ethercat_qt_plot
+  url: https://github.com/vtretyakov/ethercat_qt_plot
+  description: Qt plotting tool built on the IgH EtherCAT master.
+  sub: ethercat
+  type: tool
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: EtherLab
+  url: https://etherlab.org/en_GB
+  description: Project site of the IgH EtherCAT master and EtherLab tools.
+  sub: ethercat
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: IgH EtherCAT master build guide (icshwi/etherlabmaster)
+  url: https://github.com/icshwi/etherlabmaster
+  description: Scripts and notes for building and configuring the IgH EtherCAT master.
+  sub: ethercat
+  type: tool
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: IgH EtherCAT Master for Linux
+  url: https://gitlab.com/etherlab.org/ethercat
+  description: Official repository of the IgH EtherCAT master (bookmarked mirror replaced with upstream).
+  sub: ethercat
+  type: library
+  level: advanced
+  original_url: https://github.com/ningfei/ethercat
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: igus delta robot experiments
+  url: https://github.com/arwie/igus_delta_robot_experiments
+  description: Real EtherCAT motion-control code (openIMC) for a delta robot.
+  sub: ethercat
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Microchip Harmony 3 EtherCAT
+  url: https://microchip-mplab-harmony.github.io/ethercat/index.html
+  description: EtherCAT slave library and applications for Microchip MCUs.
+  sub: ethercat
+  type: library
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Open EtherCAT Society (SOEM/SOES)
+  url: https://github.com/OpenEtherCATsociety
+  description: Home of SOEM (master) and SOES (slave), the open-source EtherCAT stacks.
+  sub: ethercat
+  type: library
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: What is EtherCAT? (acontis)
+  url: https://www.acontis.com/en/what-is-ethercat-communication-protocol.html
+  description: Clear explanation of EtherCAT frames, distributed clocks and topology.
+  sub: ethercat
+  type: article
+  level: beginner
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: An Introduction to USB Communication (Open4Tech)
+  url: https://open4tech.com/an-introduction-to-usb-communication-part-1/
+  description: Gentle overview of USB packets, endpoints and transfer types.
+  sub: usb
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: USB in a NutShell (Beyond Logic)
+  url: https://www.beyondlogic.org/usbnutshell/usb1.shtml
+  description: The classic, still-relevant introduction to USB descriptors, transfers and enumeration.
+  sub: usb
+  type: article
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: USBDev.ru – restoring USB flash drives
+  url: https://www.usbdev.ru/articles/thestart/
+  description: Guide to controller identification and low-level recovery tools for USB flash drives.
+  sub: usb
+  type: article
+  level: intermediate
+  lang: ru
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Exploring the basics of Bluetooth Low Energy (All About Circuits)
+  url: https://www.allaboutcircuits.com/technical-articles/exploring-the-basics-of-bluetooth-low-energy-a-beginners-guide-to-ble/
+  description: BLE roles, GATT, advertising and connections for beginners.
+  sub: wireless
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Quectel Masterclass library
+  url: https://www.quectel.com/masterclass-library/
+  description: Webinars on cellular IoT (LTE-M, NB-IoT, 5G), GNSS and module integration.
+  sub: wireless
+  type: course
+  level: intermediate
+  sources: [curated]
+  added: '2026-10-21'
+- name: InterfaceBus
+  url: http://www.interfacebus.com/
+  description: Reference on buses, connectors, pinouts and interface standards.
+  sub: serial
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Automation Insights
+  url: https://automation-insights.blog/
+  description: "Engineers' blog on industrial automation: PLCs, sensors, IO-Link and machine safety."
+  sub: industrial
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Balluff Innovating Automation blog
+  url: https://www.innovating-automation.blog/
+  description: Sensor and fieldbus vendor blog covering IO-Link, RFID, machine vision and Industry 4.0 topics.
+  sub: industrial
+  type: blog
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OpenPLC Editor
+  url: https://github.com/thiagoralves/OpenPLC_Editor
+  description: IEC 61131-3 PLC programming IDE for the open-source OpenPLC runtime.
+  sub: industrial
+  type: tool
+  level: intermediate
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'

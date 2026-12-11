@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Brasil (Português) — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Achei Componentes
+  url: https://www.acheicomponentes.com.br/
+  description: Loja online de componentes eletrônicos.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Alta Componentes
+  url: https://altacomponentes.com.br/
+  description: Distribuidor de componentes eletrônicos desde 1990.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Breda Conectores
+  url: https://bredaconectores.com.br/
+  description: Distribuidor de conectores.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Eletrodex
+  url: https://www.eletrodex.com.br/
+  description: Loja online de componentes, módulos e ferramentas.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Eletropeças
+  url: https://www.eletropecas.com/home
+  description: Distribuidor de componentes e conectores.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Metaltex
+  url: https://www.metaltex.com.br/
+  description: Fabricante e distribuidor de relés, chaves, motores de passo e componentes de automação.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  original_url: https://www.metaltex.com.br/produtos/componentes/chaves-modulares-mec
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Ponto da Eletrônica
+  url: https://www.pontodaeletronica.com.br/
+  description: Loja de componentes eletrônicos.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Santos Dumont Componentes
+  url: https://www.santosdumontcomp.com.br/Home
+  description: Distribuidor de componentes eletrônicos.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: TMF Componentes
+  url: https://tmf.com.br/index.php
+  description: Distribuidor de componentes eletrônicos em São Paulo.
+  sub: fornecedores
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Adespoint
+  url: http://www.adespoint.com.br/
+  description: Materiais autoadesivos e etiquetas.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Adhezive Tech – teclado de membrana
+  url: https://www.adhezivetech.com.br/teclado-membrana
+  description: Teclados de membrana e painéis frontais.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: AfixGraf
+  url: http://www.afixgraf.com.br/
+  description: Plaquetas de patrimônio, placas e etiquetas técnicas.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Fazan Etiquetas
+  url: https://www.fazan.ind.br/produtos-material/etiquetas-em-policarbonato/6
+  description: Etiquetas e overlays em policarbonato.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: KnowHow Interfaces
+  url: https://www.know.com.br/portfolio
+  description: Painéis frontais em policarbonato e teclados de membrana (Piracicaba).
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Soluções Mais
+  url: https://www.solucoesmais.com.br/
+  description: Painéis frontais, etiquetas e teclados de membrana.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Stampgraf – painel frontal em policarbonato
+  url: http://www.stampgraf.com.br/produto/painel-frontal-em-policarbonato
+  description: Serigrafia técnica industrial e painéis frontais em policarbonato.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Tecno Lacre
+  url: https://www.tecnolacre.com.br/
+  description: Lacres de segurança e etiquetas técnicas.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Terzian
+  url: https://www.terzian.com.br/
+  description: Etiquetas industriais e overlays gráficos.
+  sub: servicos
+  type: vendor
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Consulta de NCM (FreeNFe)
+  url: https://www.freenfe.com.br/consulta-ncm/
+  description: Busca de códigos NCM para classificação fiscal de produtos.
+  sub: tributario
+  type: tool
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Consulta NCM (Portal Único Siscomex)
+  url: https://portalunico.siscomex.gov.br/classif/
+  description: Consulta oficial do governo para classificação NCM.
+  sub: tributario
+  type: tool
+  level: all
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Embarcados
+  url: https://embarcados.com.br/
+  description: 'Maior comunidade brasileira de sistemas embarcados: artigos, webinars e eventos.'
+  sub: conteudo
+  type: website
+  level: all
+  lang: pt
+  essential: true
+  sources: [curated]
+  added: '2026-10-21'

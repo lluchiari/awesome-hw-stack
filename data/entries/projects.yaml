@@ -1,0 +1,616 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Open Hardware Projects — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Arduino smart hydroponic modular system
+  url: https://www.instructables.com/Arduino-Controlled-Smart-Hydroponic-Modular-System/
+  description: Step-by-step hydroponics controller build.
+  sub: automation
+  type: article
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ArduPilot
+  url: https://github.com/ArduPilot/ardupilot
+  description: Autopilot for drones, planes, rovers and boats.
+  sub: automation
+  type: repo
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: AwReflow – open-source reflow oven controller
+  url: https://andybrown.me.uk/2014/05/11/awreflow/
+  description: Cortex-M0 reflow controller with TFT display.
+  sub: automation
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: FarmBot
+  url: https://farm.bot/pages/open-source
+  description: Automated gardening machine to grow vegetables.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Gearotons M17
+  url: https://github.com/tomrodinger/servomotor
+  description: Integrated NEMA 17 servo motor with driver, motion controller and encoder.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Hacker Fab
+  url: https://docs.hackerfab.org/home
+  description: Nanofabrication tools for making integrated circuits.
+  sub: automation
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: JPL Open Source Rover
+  url: https://github.com/nasa-jpl/open-source-rover
+  description: A six wheeled, build-it-yourself, open-source rover.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Klipper
+  url: https://github.com/Klipper3d/klipper
+  description: 3D printer firmware splitting motion planning to a host computer.
+  sub: automation
+  type: repo
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Machines that Make (MIT CBA)
+  url: https://mtm.cba.mit.edu/
+  description: MIT Center for Bits and Atoms project on modular, open digital-fabrication machines and their control systems.
+  sub: automation
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Mekanika
+  url: https://www.mekanika.io/
+  description: Open-source CNC machines and tools for makers.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Millennium Machines
+  url: https://www.millennium-machines.com/
+  description: A project dedicated to designing desktop CNC mills.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Source Ecology
+  url: https://www.opensourceecology.org/
+  description: Open-source designs for industrial machines.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenPnP
+  url: https://github.com/openpnp/openpnp
+  description: Open-source pick-and-place machine software.
+  sub: automation
+  type: repo
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Opulo
+  url: https://docs.opulo.io/
+  description: Open-source desktop pick-and-place machine (LumenPnP).
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Precious Plastic
+  url: https://www.preciousplastic.com/
+  description: Tools to make plastic recycling as simple as possible.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: PX4 Autopilot
+  url: https://github.com/PX4/PX4-Autopilot
+  description: Professional open-source flight control stack.
+  sub: automation
+  type: repo
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: RepRap
+  url: https://reprap.org/wiki/RepRap
+  description: Humanity's first general-purpose, self-replicating manufacturing machine.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: SO-ARM 102
+  url: https://github.com/roboninecom/SO-ARM-102
+  description: 3D-printable leader-follower robotic arm with a parallel gripper, open CAD files, a bill of materials, and assembly instructions.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: VORON Design
+  url: https://www.vorondesign.com/
+  description: No-compromise 3D printer designs.
+  sub: automation
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: WikiHouse
+  url: https://www.wikihouse.cc/
+  description: Open-source, digitally fabricated housing system.
+  sub: automation
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Benjamin Vedder (vedder.se)
+  url: http://vedder.se/
+  description: 'Blog of the VESC author: motor control, FOC and robotics.'
+  sub: motor-control
+  type: blog
+  level: advanced
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Biohack Academy
+  url: https://assets.waag.org/biohackacademy
+  description: Biotechnological hardware such as an incubator, thermocycler, centrifuge, microscope, etc.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: GaudiLab
+  url: http://www.gaudi.ch/GaudiLabs/?page_id=19
+  description: Hardware projects for biology laboratories.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: HackRF Pro
+  url: https://github.com/greatscottgadgets/hackrf-pro
+  description: Upgraded version of the HackRF One, a low-cost software-defined radio.
+  sub: instruments
+  type: repo
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: LibreVNA
+  url: https://github.com/jankae/LibreVNA
+  description: A vector network analyzer capable of measurements up to 6 GHz.
+  sub: instruments
+  type: repo
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: mesoSPIM
+  url: http://mesospim.org/
+  description: Light-sheet microscopes for imaging in cleared tissue.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Open Bench Logic Sniffer (Dangerous Prototypes)
+  url: http://dangerousprototypes.com/docs/Open_Bench_Logic_Sniffer
+  description: Open hardware logic analyzer based on the SUMP design.
+  sub: instruments
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Open Gamma Detector
+  url: https://github.com/Open-Gamma-Project/Open-Gamma-Detector
+  description: Hackable, low-cost gamma-ray spectrometer.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenBCI
+  url: https://openbci.com/
+  description: Open-source brain-computer interface hardware.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenEEW
+  url: https://openeew.com/
+  description: Open-source earthquake early-warning sensors and software.
+  sub: instruments
+  type: website
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OpenFlexure
+  url: https://openflexure.org/
+  description: 3D-printed microscope with a precise mechanical stage.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: OpenSPIM
+  url: https://openspim.org/
+  description: Open-access platform for three-dimensional (3D) microscopy.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: openUC2
+  url: https://github.com/openUC2/UC2-GIT
+  description: Modular microscopy toolbox.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: pic0rick
+  url: https://github.com/kelu124/pic0rick/
+  description: A Raspberry Pi Pico platform for pulse-echo ultrasound imaging hardware.
+  sub: instruments
+  type: repo
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: SafeCast
+  url: https://safecast.org/
+  description: Environmental measurements for the public domain.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: SUMP FPGA logic analyzer
+  url: https://www.sump.org/projects/analyzer/
+  description: Classic open FPGA-based logic analyzer project.
+  sub: instruments
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: A200S V3 (CircuitMaker)
+  url: https://circuitmaker.com/Projects/Details/Euan-Mutch/A200S-V3
+  description: Complete open project published on CircuitMaker with schematic and PCB.
+  sub: consumer
+  type: repo
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Building a self-destructing USB drive (Interrupt Labs)
+  url: https://interruptlabs.ca/2022/07/29/I-m-Building-a-Self-Destructing-USB-Drive/
+  description: Design story of the ovrdrive project.
+  sub: consumer
+  type: article
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: freeDSP
+  url: https://freedsp.github.io
+  description: Family of open audio DSP boards.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Head Tracker
+  url: https://headtracker.gitbook.io/head-tracker/
+  description: Open-source head tracker for RC and FPV with BLE and PPM output.
+  sub: consumer
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Input Labs
+  url: https://inputlabs.io
+  description: Video game controllers featuring gyroscopic sensors.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Mutable Instruments
+  url: https://mutable-instruments.net/
+  description: Open-source Eurorack synthesizer modules, designs archived online.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: ovrdrive
+  url: https://github.com/Machine-Hum/ovrdrive
+  description: The open-source "exploding" USB drive.
+  sub: consumer
+  type: repo
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: PiKVM
+  url: https://pikvm.org/
+  description: Inexpensive DIY IP-KVM based on Raspberry Pi.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: PiSpot Show
+  url: https://github.com/GeiserX/PiSpot-Show
+  description: Raspberry Pi appliance that drives HDMI displays as self-updating Wi-Fi voucher kiosks with live weather.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: PiSpot Watch
+  url: https://github.com/GeiserX/PiSpot-Watch
+  description: Wrist-wearable Raspberry Pi Zero smartwatch with e-ink display that generates Wi-Fi voucher codes on demand.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Ploopy
+  url: https://ploopy.co/
+  description: 3D-printable peripherals running the QMK firmware.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: QMK firmware
+  url: https://github.com/qmk/qmk_firmware
+  description: Keyboard firmware for AVR and ARM controllers.
+  sub: consumer
+  type: repo
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: SlimeVR
+  url: https://slimevr.dev
+  description: Full-body tracking sensors for virtual reality and motion capture.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: SmartKnob
+  url: https://github.com/scottbez1/smartknob
+  description: Haptic input knob with BLDC motor and software-defined detents.
+  sub: consumer
+  type: repo
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: StereoPi
+  url: https://stereopi.com/
+  description: Open stereoscopic camera board based on Raspberry Pi Compute Module.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Tiny Film Camera
+  url: https://github.com/SuveenE/tiny-film-camera
+  description: Raspberry Pi Zero 2 W digital camera with physical controls, three selectable image filters, and a 3D-printable enclosure.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Winterbloom
+  url: https://winterbloom.com
+  description: Eurorack modules; Thea has some stellar design write-ups on her blog.
+  sub: consumer
+  type: website
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Arduino
+  url: https://www.arduino.cc/
+  description: Open electronics platform with boards, IDE and a huge community.
+  sub: dev-boards
+  type: website
+  level: beginner
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: nRF52840 ProMicro
+  url: https://github.com/sasodoma/nrf52840-promicro
+  description: A Nordic nRF52840-based development board in the form factor of the Arduino Pro Micro.
+  sub: dev-boards
+  type: repo
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Opendous
+  url: https://github.com/opendous
+  description: Open USB development boards based on LUFA.
+  sub: dev-boards
+  type: repo
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: OpenMV
+  url: https://github.com/openmv/openmv
+  description: Low-cost machine vision camera platform programmable in MicroPython.
+  sub: dev-boards
+  type: repo
+  level: intermediate
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: AutoPi documentation
+  url: https://docs.autopi.io/
+  description: Docs for the AutoPi telematics dongle (CAN, OBD-II, cloud).
+  sub: vehicle
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Open Vehicles Monitoring System (OVMS)
+  url: https://docs.openvehicles.com/en/latest/
+  description: Open-source vehicle telematics module and firmware, especially for EVs.
+  sub: vehicle
+  type: docs
+  level: intermediate
+  original_url: https://docs.openvehicles.com/en/latest/index.html
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: AcubeSAT (GitLab)
+  url: https://gitlab.com/acubesat
+  description: 'Fully open-source CubeSat: hardware, firmware and docs.'
+  sub: space
+  type: repo
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: ISS National Laboratory
+  url: https://www.issnationallab.org/
+  description: Research opportunities on the International Space Station.
+  sub: space
+  type: website
+  level: all
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: SpaceDot
+  url: https://spacedot.gr/
+  description: Open-source student space team at AUTh (Greece).
+  sub: space
+  type: website
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Floppy Emu technology design (Big Mess o' Wires)
+  url: http://www.bigmessowires.com/floppy-emu-tech-design/
+  description: Deep design write-up of a vintage Mac floppy emulator.
+  sub: retro
+  type: article
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Kerberos – C64/C128 MIDI interface
+  url: https://frank-buss.de/kerberos/
+  description: Open hardware MIDI and flash cartridge for Commodore computers.
+  sub: retro
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Parallella sampler (Frank Buss)
+  url: https://frank-buss.de/parallella/sampler/
+  description: FPGA-based sampler project on the Parallella board.
+  sub: retro
+  type: website
+  level: advanced
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Jim Hart – Fab Academy
+  url: https://fabacademy.org/2020/labs/lccc/students/jim-hart/
+  description: 'Documented Fab Academy assignments: electronics design, production and programming.'
+  sub: makers
+  type: docs
+  level: intermediate
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Kimura – Fab Academy (Insper)
+  url: http://fabacademy.org/2021/labs/insper/students/almir-kimurajunior/
+  description: Brazilian Fab Academy student documentation.
+  sub: makers
+  type: docs
+  level: intermediate
+  lang: pt
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Robotica DIY
+  url: https://roboticadiy.com/
+  description: DIY robotics tutorials with Arduino.
+  sub: makers
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: BaseJump motherboards
+  url: https://github.com/bespoke-silicon-group/bsg_motherboards
+  description: Open motherboards for BaseJump hardware accelerators.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Google Coral baseboard (Antmicro)
+  url: https://github.com/antmicro/google-coral-baseboard
+  description: Open baseboard for the Coral i.MX8 + Edge TPU module.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Parallella hardware
+  url: https://github.com/parallella/parallella-hw
+  description: Open board designs from Adapteva's Parallella project.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Artix DC-SCM (Antmicro)
+  url: https://github.com/antmicro/artix-dc-scm
+  description: Open OCP data-center secure control module with an Artix-7 FPGA.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Arty MPW tester (Antmicro)
+  url: https://github.com/antmicro/arty-mpw-tester
+  description: Fan-out board for testing Caravel MPW chips with an Arty FPGA.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: LPDDR5 testbed (Antmicro)
+  url: https://github.com/antmicro/lpddr5-testbed
+  description: Open test board for LPDDR5 memory.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: Scalenode CM4 baseboard (Antmicro)
+  url: https://github.com/antmicro/scalenode-cm4-baseboard
+  description: Open baseboard for the Raspberry Pi Compute Module 4.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'
+- name: SO-DIMM DDR5 tester (Antmicro)
+  url: https://github.com/antmicro/sodimm-ddr5-tester
+  description: Open test board for DDR5 SO-DIMM modules.
+  sub: dev-boards
+  type: repo
+  level: advanced
+  sources: [aolofsson/awesome-opensource-hardware]
+  added: '2026-12-10'

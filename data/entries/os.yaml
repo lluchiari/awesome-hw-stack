@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# RTOS, Embedded Linux & Drivers — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Apache NuttX
+  url: https://github.com/apache/nuttx
+  description: POSIX-compliant RTOS for MCUs.
+  sub: rtos
+  type: tool
+  level: advanced
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: ChibiOS
+  url: https://www.chibios.org/
+  description: Free RTOS and HAL for STM32 and other MCUs.
+  sub: rtos
+  type: website
+  level: intermediate
+  original_url: http://www.chibios.org/dokuwiki/doku.php?id=start
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: FreeRTOS kernel
+  url: https://github.com/FreeRTOS/FreeRTOS-Kernel
+  description: The most widely used small RTOS kernel.
+  sub: rtos
+  type: library
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Zephyr RTOS
+  url: https://github.com/zephyrproject-rtos/zephyr
+  description: Scalable open-source RTOS with broad board support and device tree.
+  sub: rtos
+  type: tool
+  level: intermediate
+  sources: [github-topics]
+  added: '2026-10-21'
+- name: Bootlin training materials
+  url: https://bootlin.com/docs/
+  description: Free slides and labs for embedded Linux, kernel drivers, Yocto and Buildroot.
+  sub: linux
+  type: course
+  level: intermediate
+  essential: true
+  sources: [curated]
+  added: '2026-10-21'
+- name: Buildroot
+  url: https://buildroot.org/
+  description: Simple tool to build complete embedded Linux systems.
+  sub: linux
+  type: tool
+  level: intermediate
+  sources: [curated]
+  added: '2026-10-21'
+- name: Elixir cross referencer (Bootlin)
+  url: https://elixir.bootlin.com/
+  description: Browse and search Linux kernel, U-Boot and Zephyr sources by symbol.
+  sub: linux
+  type: tool
+  level: intermediate
+  sources: [curated]
+  added: '2026-10-21'
+- name: 'Introduction to Embedded Linux (playlist)'
+  url: https://www.youtube.com/watch?v=9vsu67uMcko&list=PLEBQazB0HUyTpoJoZecRK6PpDG31Y7RPB
+  description: Video series on embedded Linux basics with Buildroot and Yocto.
+  sub: linux
+  type: video
+  level: intermediate
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Linux Device Drivers, 3rd ed. (Corbet, Rubini & Kroah-Hartman)
+  url: https://lwn.net/Kernel/LDD3/
+  description: Classic driver book, freely available from LWN under a Creative Commons license (dated kernel version).
+  sub: linux
+  type: book
+  level: advanced
+  isbn: '9780596005900'
+  sources: [curated]
+  added: '2026-10-21'
+- name: Linux Kernel Teaching (linux-kernel-labs)
+  url: https://linux-kernel-labs.github.io/
+  description: University course with labs on kernel modules, drivers, interrupts and memory.
+  sub: linux
+  type: course
+  level: advanced
+  sources: [curated]
+  added: '2026-10-21'
+- name: Low-Level Programming University
+  url: https://github.com/gurugio/lowlevelprogramming-university
+  description: 'Roadmap for becoming a low-level programmer: C, assembly, Linux kernel and device drivers.'
+  sub: linux
+  type: list
+  level: intermediate
+  essential: true
+  sources: [curated]
+  added: '2026-10-21'
+- name: So you want to build an embedded Linux system? (Jay Carlson)
+  url: https://jaycarlson.net/embedded-linux/
+  description: Hands-on comparison of embedded Linux SoCs with board designs and boot process.
+  sub: linux
+  type: article
+  level: intermediate
+  essential: true
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Tecmint
+  url: https://www.tecmint.com/
+  description: Practical Linux how-tos for system administration and command-line work.
+  sub: linux
+  type: website
+  level: beginner
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Yocto Project
+  url: https://www.yoctoproject.org/
+  description: Framework for custom embedded Linux distributions.
+  sub: linux
+  type: tool
+  level: advanced
+  sources: [curated]
+  added: '2026-10-21'
+- name: OSDev Wiki
+  url: https://wiki.osdev.org/
+  description: 'The reference wiki for writing your own operating system: boot, memory management, interrupts, drivers.'
+  sub: osdev
+  type: website
+  level: advanced
+  essential: true
+  original_url: https://wiki.osdev.org/Main_Page
+  sources: [bookmarks]
+  added: '2026-10-21'

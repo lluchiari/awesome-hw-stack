@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Career & Business — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: 'A C Test: The 0x10 Best Questions for Would-be Embedded Programmers'
+  url: https://rmbconsulting.us/publications/a-c-test-the-0x10-best-questions-for-would-be-embedded-programmers/
+  description: Classic embedded C interview test by Nigel Jones.
+  sub: interview
+  type: article
+  level: intermediate
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Embedded C interview questions and answers (Aticleworld)
+  url: https://aticleworld.com/embedded-c-interview-questions-2/
+  description: 100 Embedded C short interview questions.
+  sub: interview
+  type: article
+  level: intermediate
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: 'Interview Question Breakdown: Bad C Analysis'
+  url: https://embeddedartistry.com/blog/2017/06/05/interview-question-breakdown-bad-c-analysis/
+  description: Set of interview questions based on a C problem.
+  sub: interview
+  type: article
+  level: intermediate
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: What are some more obscure interview questions for embedded positions?
+  url: https://www.reddit.com/r/embedded/comments/bqoqpr/what_are_some_more_obscure_interview_questions/
+  description: r/embedded thread with interesting interview questions.
+  sub: interview
+  type: article
+  level: intermediate
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: Marketing for Engineers
+  url: https://github.com/goabstract/Marketing-for-Engineers
+  description: Curated marketing resources for engineers and makers launching a product.
+  sub: marketing
+  type: list
+  level: beginner
+  sources: [curated]
+  added: '2026-10-21'

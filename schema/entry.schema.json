@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/awesome-hw-stack/schema/entry.schema.json",
+  "title": "awesome-hw-stack entry file",
+  "description": "A list of resources belonging to one category (data/entries/<category>.yaml).",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["name", "url", "description", "sub", "type", "level"],
+    "properties": {
+      "name": {"type": "string", "minLength": 2, "maxLength": 120},
+      "url": {"type": "string", "pattern": "^https?://"},
+      "description": {"type": "string", "minLength": 10, "maxLength": 300},
+      "sub": {"type": "string", "description": "Subcategory id from data/categories.yaml"},
+      "type": {"enum": ["article", "docs", "appnote", "datasheet", "paper", "book", "course", "video", "channel", "podcast", "tool", "library", "repo", "list", "website", "blog", "forum", "community", "vendor", "event", "dataset"]},
+      "level": {"enum": ["beginner", "intermediate", "advanced", "all"]},
+      "lang": {"type": "string", "pattern": "^[a-z]{2}$", "description": "ISO 639-1 code; omit for English"},
+      "essential": {"type": "boolean", "description": "⭐ Reserved for exceptional, high-signal sources"},
+      "isbn": {"type": "string", "pattern": "^[0-9X-]{10,17}$"},
+      "tags": {"type": "array", "items": {"type": "string"}},
+      "original_url": {"type": "string", "description": "URL as first bookmarked, when the link was updated"},
+      "sources": {"type": "array", "items": {"type": "string"}},
+      "added": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+      "status": {"enum": ["ok", "redirect", "unverified", "dead", "archived-repo", "deprecated"], "description": "Maintained by the link-check bot"},
+      "archive_url": {"type": "string", "pattern": "^https://web\\.archive\\.org/"},
+      "checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+      "fail_count": {"type": "integer", "minimum": 0},
+      "stars": {"type": "integer", "minimum": 0},
+      "pushed_at": {"type": "string"},
+      "note": {"type": "string", "maxLength": 200}
+    }
+  }
+}

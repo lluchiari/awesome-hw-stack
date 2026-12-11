@@ -1,0 +1,9 @@
+# Project metadata used by scripts/build.py (README + website).
+# After creating the GitHub repository, set `owner` to your GitHub user or organisation.
+owner: lluchiari
+repo: awesome-hw-stack
+title: awesome-hw-stack
+tagline: From components to kernel drivers.
+description: >-
+  A curated map of electronics knowledge, ordered from the physics of components up to firmware,
+  protocols, embedded Linux and the business side of hardware.

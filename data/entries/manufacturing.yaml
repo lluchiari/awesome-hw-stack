@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../schema/entry.schema.json
+# Manufacturing & Sourcing — entries. Edit by hand or via the "Suggest a resource" issue form.
+# Fields: see CONTRIBUTING.md. `status`, `archive_url`, `stars` are maintained by the link-check bot.
+
+- name: Aisler
+  url: https://aisler.net
+  description: Affordable quality circuit boards made in and shipped from Europe (Germany).
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: American Standard Circuits
+  url: https://www.asc-i.com/
+  description: US PCB manufacturer with technical resources on RF, metal-core and flex boards.
+  sub: fabs
+  type: vendor
+  level: all
+  original_url: https://www.asc-i.com/index.php
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Dirty PCBs
+  url: http://dirtypcbs.com/store/pcbs
+  description: Low cost PCB batching service that prides itself on its "dirty" quality.
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: JLCPCB
+  url: https://jlcpcb.com/
+  description: Low-cost PCB fabrication with in-house SMT assembly.
+  sub: fabs
+  type: vendor
+  level: all
+  original_url: https://jlcpcb.com/quote
+  sources: [bookmarks, kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: OSH Park
+  url: https://oshpark.com
+  description: Low cost PCB batching service with high quality boards with a signature purple silkscreen.
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: PCBShopper
+  url: https://pcbshopper.com/
+  description: Comparison service for quite a lot of different PCB batching and assembly services.
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: PCBWay
+  url: https://www.pcbway.com/
+  description: Low cost PCB batching service with PCBA, CNC and 3D-Printing services.
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Prusa Research
+  url: https://www.prusa3d.com/
+  description: 3D printer maker that publishes its printer designs openly.
+  sub: fabs
+  type: vendor
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: Surface Mount Process
+  url: https://www.surfacemountprocess.com/
+  description: 'Practical knowledge base on SMT: paste, stencils, reflow profiles and defects.'
+  sub: smt
+  type: website
+  level: intermediate
+  essential: true
+  sources: [bookmarks]
+  added: '2026-10-21'
+- name: Soldering is Easy (comic)
+  url: https://mightyohm.com/blog/2011/04/soldering-is-easy-comic-book/
+  description: Comic book that goes over the basics of soldering that has been translated into quite a few languages.
+  sub: soldering
+  type: article
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Uses of Different Soldering Iron Tips
+  url: https://www.instructables.com/id/Uses-of-Different-Soldering-Iron-Tips/
+  description: What each soldering iron tip shape is good for.
+  sub: soldering
+  type: article
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Findchips
+  url: https://www.findchips.com/
+  description: Part search across distributors from Supplyframe.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: ICBOMS
+  url: https://icboms.com
+  description: Open electronic component search engine, BOM management platform, and semiconductor distribution database.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: JLCSearch
+  url: https://jlcsearch.tscircuit.com
+  description: Find the most popular in-stock JLC components for different categories.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Octopart
+  url: https://octopart.com
+  description: The best-known part search engine for price and stock across distributors.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Parts.io
+  url: https://parts.io/
+  description: Part search engine from Supplyframe focused on discovering new parts.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: RoboPartPicker
+  url: https://robopartpicker.com
+  description: Compiles bills of materials from open robotics projects and tracks parts sourcing, keeping unresolved and unpriced lines visible instead of dropping them.
+  sub: sourcing
+  type: website
+  level: all
+  sources: [delftopenhardware/awesome-open-hardware]
+  added: '2026-10-21'
+- name: InvenTree
+  url: https://inventree.org
+  description: Open source web service for managing part inventory with parametric search, extensive API and plugin system.
+  sub: inventory
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Part-DB
+  url: https://github.com/Part-DB/Part-DB
+  description: Another open source web service for managing part inventory with a permission system and a good barcode generator.
+  sub: inventory
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: PartsBox
+  url: https://partsbox.io
+  description: Web service to manage your part inventory with a nice user interface and Octopart integration.
+  sub: inventory
+  type: tool
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Storing your electronic components (Reddit)
+  url: https://es.reddit.com/r/electronics/comments/7xz1vs/tip_storing_your_electronic_components/
+  description: Reddit thread with lots of ways to store your components.
+  sub: inventory
+  type: tool
+  level: all
+  sources: [SergioGasquez/awesome-electronic-engineering]
+  added: '2026-10-21'
+- name: AdaBox
+  url: https://www.adafruit.com/adabox/
+  description: Quarterly Adafruit subscription box with curated products and projects.
+  sub: retailers
+  type: vendor
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Adafruit
+  url: https://www.adafruit.com/
+  description: Retailer and designer of open-source boards with excellent tutorials.
+  sub: retailers
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: HackerBoxes
+  url: https://hackerboxes.com/
+  description: Monthly subscription box with projects, components and tools.
+  sub: retailers
+  type: vendor
+  level: beginner
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: SparkFun
+  url: https://www.sparkfun.com/
+  description: Retailer and designer of open source electronics development boards and other equipment and materials with excellent accompanying tutorials.
+  sub: retailers
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
+- name: Tindie
+  url: https://www.tindie.com
+  description: Marketplace for electronics makers to sell low volume batches of their own designs.
+  sub: retailers
+  type: vendor
+  level: all
+  sources: [kitspace/awesome-electronics]
+  added: '2026-10-21'
