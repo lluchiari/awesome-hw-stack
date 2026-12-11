@@ -1,0 +1,3 @@
+# Keep LF line endings in the repo even when scripts run on Windows
+* text=auto eol=lf
+*.png binary

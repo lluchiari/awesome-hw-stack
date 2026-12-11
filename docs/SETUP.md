@@ -27,10 +27,23 @@ Then run `python scripts/build.py` and commit. This updates the README badges an
 |---|---|
 | **Settings → Pages** | Source: **GitHub Actions** |
 | **Settings → Actions → General** | Workflow permissions: **Read and write**, and tick **Allow GitHub Actions to create and approve pull requests** |
-| **Settings → Rules → Rulesets → New branch ruleset** (target `main`) | **Require a pull request** with **1 approval** and **review from Code Owners**. **Require status checks**: `validate` and `site`. Add **GitHub Actions** to the *bypass list* so the Publish workflow can commit the regenerated README |
+| **Settings → Rules → Rulesets → New branch ruleset** (target `main`) | **Require a pull request** with **1 approval** and **review from Code Owners**. **Require status checks**: `validate` and `site`. Add **Deploy keys** to the *bypass list* (see step 3a) so the Publish workflow can commit the regenerated README |
 | **Issues → Labels** | Create `suggestion`, `link-health` and `discovery` |
 
 With this ruleset, nothing reaches `main` without automatic checks **and** your approval. That includes changes from the bots.
+
+### 3a. Deploy key for the Publish workflow
+
+Personal repositories can't put GitHub Actions on a ruleset bypass list, so the Publish workflow pushes with a deploy key instead:
+
+```bash
+ssh-keygen -t ed25519 -C "awesome-hw-stack publish" -f deploy_key -N ""
+```
+
+1. **Settings → Deploy keys → Add deploy key**: paste the contents of `deploy_key.pub`, name it `publish`, and tick **Allow write access**.
+2. **Settings → Secrets and variables → Actions → New repository secret**: name it `DEPLOY_KEY` and paste the contents of `deploy_key` (the private key).
+3. In the `main` ruleset, **Bypass list → Add bypass → Deploy keys**.
+4. Delete both key files from your computer, and never commit them.
 
 ## 4. Optional secrets (Settings → Secrets and variables → Actions)
 
