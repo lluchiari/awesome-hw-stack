@@ -10,6 +10,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Altium CircuitMaker
   url: https://circuitmaker.com/
   description: Free community PCB tool from Altium; designs are public.
@@ -18,6 +20,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: DesignSpark PCB
   url: https://www.rs-online.com/designspark/pcb-software
   description: Gratis EDA package without restrictions, sponsored by RS Components.
@@ -26,6 +30,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: DipTrace
   url: https://diptrace.com
   description: Quality Schematic Capture and PCB Design software with (pin and signal layer restricted) free version.
@@ -34,6 +40,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Eagle (discontinued)
   url: https://www.autodesk.com/products/eagle/overview
   description: Autodesk EAGLE reached end of life in June 2026; kept for legacy projects. Autodesk points users to Fusion Electronics.
@@ -42,7 +50,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
-  status: deprecated
+  status: unverified
+  checked: '2026-12-15'
 - name: EasyEDA
   url: https://easyeda.com/
   description: Easy to use with both browser based and cross platform app versions. Integrates LCSC and JLCPCB component catalogs with 3D models.
@@ -51,6 +60,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Fritzing
   url: http://fritzing.org/home/
   description: Open-source tool for breadboard diagrams, schematics and simple PCBs.
@@ -59,6 +70,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: gEDA
   url: http://geda-project.org
   description: Another open source package, good for people that like scripting and makefiles, Linux and BSD only.
@@ -67,6 +80,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Horizon EDA
   url: https://github.com/horizon-eda/horizon
   description: A free and open source EDA tool with the focus on shortcut operation.
@@ -75,6 +90,10 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 1336
+  pushed_at: '2026-11-17'
 - name: KiCad
   url: https://kicad.org/
   description: Open-source EDA suite with schematic, PCB layout, push-and-shove router and 3D viewer.
@@ -84,6 +103,8 @@
   essential: true
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: LibrePCB
   url: https://librepcb.org/
   description: A new, powerful and intuitive EDA tool for everyone, cross-platform and GNU GPLv3.
@@ -92,6 +113,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: AddOhms – custom Arduino design series
   url: https://www.youtube.com/watch?v=5fvdxd0QhTw&list=PLRIGIzu0Z7KllhKqPsNDwitjpK45SHoKg
   description: 'Video series designing an Arduino-compatible board: schematic, PCB and test.'
@@ -100,6 +123,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: B. A. Bryce – KiCad PCB tutorial
   url: http://babryce.com/kicad/tutorial.html
   description: Short yet efficient KiCad tutorial that uses an example to guide you through all the processes of creating a PCB.
@@ -108,6 +133,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: KiCad cheatsheet
   url: https://silica.io/wp-content/uploads/2018/06/kicad-cheatsheet.pdf
   description: Short PDF with KiCad menus and keyboard shortcuts.
@@ -116,6 +143,8 @@
   level: beginner
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Contextual Electronics' Getting to Blinky Tutorial
   url: https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q
   description: A more comprehensive beginner to intermediate video tutorial.
@@ -124,6 +153,8 @@
   level: beginner
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Contextual Electronics' Shine on You Crazy KiCad
   url: https://contextualelectronics.com/courses/shine-on-you-crazy-kicad/
   description: Beginner video tutorial that gets you to a manufactured board as quickly as possible.
@@ -132,6 +163,8 @@
   level: beginner
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Kitspace KiCad footprint collection
   url: https://github.com/kitspace/kicad_footprints
   description: Collection of all the KiCad footprints available online and some scripts to manage them.
@@ -140,6 +173,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 379
+  pushed_at: '2023-01-25'
 - name: InteractiveHtmlBom
   url: https://github.com/openscopeproject/InteractiveHtmlBom
   description: A html BOM generation tool for manual pick and place.
@@ -148,6 +185,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 4687
+  pushed_at: '2026-12-10'
 - name: Keyboard PCB Guide
   url: https://github.com/ruiqimao/keyboard-pcb-guide
   description: Comprehensive written tutorial that takes you through creating a keyboard PCB.
@@ -156,6 +197,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 5007
+  pushed_at: '2024-07-02'
 - name: KiBot
   url: https://github.com/INTI-CMNB/KiBot
   description: Generate the fabrication and documentation files for your KiCad projects easily, repeatable, and most of all, scriptably.
@@ -164,6 +209,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 768
+  pushed_at: '2026-12-10'
 - name: kicad-jlcpcb-tools
   url: https://github.com/Bouni/kicad-jlcpcb-tools
   description: KiCad plugin to generate JLCPCB fabrication and assembly files and pick parts.
@@ -172,6 +221,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 2190
+  pushed_at: '2026-12-13'
 - name: KiCad.info Forums
   url: https://forum.kicad.info
   description: User discussion and help forum.
@@ -180,6 +233,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: KiCanvas
   url: https://kicanvas.org/
   description: An open source online viewer of KiCad schematics and boards.
@@ -188,6 +243,8 @@
   level: beginner
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: KiKit
   url: https://github.com/yaqwsx/KiKit
   description: Panelization, fabrication outputs and automation for KiCad boards.
@@ -196,6 +253,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 2087
+  pushed_at: '2026-11-08'
 - name: Language PCB (syntax highlighting)
   url: https://github.com/Alhadis/language-pcb
   description: Syntax highlighting for Gerber, Excellon and other PCB file formats.
@@ -204,6 +265,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 21
+  pushed_at: '2022-02-10'
 - name: PcbDraw
   url: https://github.com/yaqwsx/PcbDraw
   description: Generate pretty board drawings and pinout diagrams from KiCad files.
@@ -212,6 +277,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 1465
+  pushed_at: '2026-10-09'
 - name: SparkFun KiCad libraries
   url: https://github.com/sparkfun/SparkFun-KiCad-Libraries
   description: SparkFun's symbol and footprint libraries for KiCad.
@@ -220,14 +289,23 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 741
+  pushed_at: '2026-12-02'
 - name: Xesscorp's list of KiCad 3rd party tools
-  url: https://github.com/xesscorp/kicad-3rd-party-tools
+  url: https://github.com/devbisme/kicad-3rd-party-tools
   description: Long list of third-party tools, plugins and scripts for KiCad.
   sub: kicad
   type: list
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 853
+  pushed_at: '2026-05-15'
+  original_url: https://github.com/xesscorp/kicad-3rd-party-tools
 - name: Altium Designer Libraries
   url: https://www.altium.com/documentation/other_installers
   description: '`.IntLib` and `.PcbLib` of electronic components from different manufacturers.'
@@ -236,6 +314,8 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Altium Query Language reference
   url: https://www.altium.com/documentation/altium-designer/query-language-reference-ad
   description: Reference for queries used in design rules, filters and selection in Altium Designer.
@@ -244,6 +324,8 @@
   level: advanced
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: issus/altium-library
   url: https://github.com/issus/altium-library
   description: Open-source Altium database library with thousands of components and footprints.
@@ -253,6 +335,10 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 2581
+  pushed_at: '2026-08-07'
 - name: Adafruit Eagle Library
   url: https://github.com/adafruit/Adafruit-Eagle-Library
   description: Adafruit's Eagle part library.
@@ -261,6 +347,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 1031
+  pushed_at: '2020-07-20'
 - name: List of ULPs everyone should know
   url: https://www.element14.com/community/community/eagle/blog/2015/01/19/eagle-ulps-every-user-should-know
   description: Eagle community list of essential User Language Programs (ULPs).
@@ -269,6 +359,8 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: SparkFun Electronics Eagle Libraries
   url: https://github.com/sparkfun/SparkFun-Eagle-Libraries
   description: SparkFun's Eagle part libraries.
@@ -277,6 +369,10 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 1818
+  pushed_at: '2024-08-23'
 - name: atopile
   url: https://github.com/atopile/atopile
   description: 'Design circuit boards with code: reusable modules, constraints and a compiler that produces KiCad layouts.'
@@ -286,6 +382,10 @@
   essential: true
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 4196
+  pushed_at: '2026-10-14'
 - name: SKiDL
   url: https://github.com/devbisme/skidl
   description: Describe circuit netlists in Python.
@@ -294,6 +394,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 1758
+  pushed_at: '2026-11-09'
 - name: tscircuit
   url: https://tscircuit.com
   description: Open source EDA package for schematic and PCB design using React.
@@ -302,6 +406,8 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Component Search Engine
   url: https://componentsearchengine.com/
   description: Free symbols, footprints and 3D models for many CAD tools.
@@ -310,6 +416,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: SnapEDA
   url: https://www.snapeda.com/
   description: Free symbols, footprints and 3D models for KiCad, Altium, Eagle and more.
@@ -318,6 +426,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Ultra Librarian
   url: https://www.ultralibrarian.com/
   description: Free CAD library of symbols, footprints and 3D models from manufacturers.
@@ -326,6 +436,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Design for manufacture and assembly (Surface Mount Process)
   url: https://www.surfacemountprocess.com/design-for-manufacture-and-assembly.html
   description: 'DFM/DFA rules for SMT boards: pads, panels, fiducials, spacing.'
@@ -334,6 +446,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: PCB Design Tutorial (David L. Jones)
   url: http://www.alternatezone.com/electronics/files/PCBDesignTutorialRevA.pdf
   description: Long, detailed classic guide covering the whole PCB design process.
@@ -342,6 +456,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: How to design a motherboard for your electronics project
   url: https://www.staycaffeinated.com/2021/02/21/how-to-design-a-motherboard-for-your-project-part-1
   description: Introductory tutorial on Schematic & PCB design.
@@ -350,6 +466,8 @@
   level: beginner
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Top 5 PCB Design Guidelines Every PCB Designer Needs to Know
   url: https://resources.altium.com/pcb-design-blog/top-pcb-design-guidelines-every-pcb-designer-needs-to-know
   description: General PCB design guidelines from Altium.
@@ -358,6 +476,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Upverter
   url: https://upverter.com/
   description: Cloud-based schematic and PCB design tool.
@@ -366,6 +486,8 @@
   level: beginner
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: CircuitPeople
   url: https://circuitpeople.com
   description: No frills 2D layer viewer for Gerbers, without the excessive processing.
@@ -374,6 +496,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: GC-Prevue
   url: http://www.graphicode.com/GC-Prevue_Gerber_Viewer
   description: Commercial Gerber viewer with a free version; handles some files better than Gerbv.
@@ -382,6 +506,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Gerblook
   url: https://www.gerblook.org/
   description: Online Gerber viewer powered by Gerbv.
@@ -390,6 +516,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Gerbv
   url: http://gerbv.geda-project.org/
   description: Excellent Gerber viewer for Linux and BSD.
@@ -398,6 +526,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Mayhew Labs 3dpcb
   url: http://mayhewlabs.com/3dpcb
   description: Online 3D Gerber viewer.
@@ -406,6 +536,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Reference Gerber Viewer
   url: https://gerber.ucamco.com/
   description: Free and online Gerber viewer developed by Ucamco.
@@ -414,6 +546,8 @@
   level: all
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Salitronic Gerber Analyzer
   url: https://salitronic.com/gerber_analyzer
   description: Free in-browser viewer for Gerber, ODB++ and IPC-2581. Shows each layer and the assembled board, and runs a DRC, a layer diff and a pick-and-place view. No install or sign-up.
@@ -422,6 +556,8 @@
   level: all
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Stackrate Viewer
   url: https://stackrate.de/viewer/
   description: Easy to use online gerber viewer with trace hovering and measurement tools.
@@ -430,6 +566,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Tracespace Viewer
   url: https://tracespace.io/
   description: Gerber viewer that lets you inspect the individual layers as well as the board preview.
@@ -438,6 +576,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: ZofZPCB
   url: https://www.zofzpcb.com/
   description: Free 3D Gerber viewer.
@@ -446,6 +586,8 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: kicad-boardview
   url: https://github.com/whitequark/kicad-boardview
   description: Converts KiCad PCB layouts to the Boardview format used by repair and debug viewers.
@@ -454,6 +596,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 185
+  pushed_at: '2025-02-11'
 - name: CuFlow
   url: https://github.com/jamesbowman/cuflow
   description: 'Experimental procedural PCB layout: describe the board in Python and generate Gerbers.'
@@ -462,6 +608,10 @@
   level: advanced
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 310
+  pushed_at: '2026-11-22'
 - name: Freerouting
   url: https://github.com/freerouting/freerouting
   description: Open-source PCB autorouter that works with KiCad and other EDA tools via Specctra DSN.
@@ -470,6 +620,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 2374
+  pushed_at: '2026-12-14'
 - name: kicad-skip
   url: https://github.com/psychogenic/kicad-skip
   description: Python library to read and edit KiCad schematic and layout files from scripts.
@@ -478,6 +632,10 @@
   level: advanced
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 230
+  pushed_at: '2024-05-26'
 - name: kicad-footprint-generator
   url: https://gitlab.com/kicad/libraries/kicad-footprint-generator
   description: Official scripts that generate the KiCad footprint library from parametric definitions.
@@ -486,6 +644,8 @@
   level: advanced
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
 - name: kicad-library-utils
   url: https://gitlab.com/kicad/libraries/kicad-library-utils
   description: Official checkers and helper scripts used to maintain KiCad libraries.
@@ -494,6 +654,8 @@
   level: advanced
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
 - name: pcbflow
   url: https://github.com/michaelgale/pcbflow
   description: Python PCB layout and design package based on CuFlow.
@@ -502,6 +664,10 @@
   level: advanced
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 203
+  pushed_at: '2025-02-12'
 - name: Antmicro hardware components
   url: https://github.com/antmicro/hardware-components
   description: KiCad component library used across Antmicro's open boards.
@@ -510,3 +676,7 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 65
+  pushed_at: '2026-10-27'

@@ -11,6 +11,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Alta Componentes
   url: https://altacomponentes.com.br/
   description: Distribuidor de componentes eletrônicos desde 1990.
@@ -20,6 +22,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015246/https://altacomponentes.com.br/
+  checked: '2026-12-15'
 - name: Breda Conectores
   url: https://bredaconectores.com.br/
   description: Distribuidor de conectores.
@@ -29,6 +34,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015317/https://bredaconectores.com.br/
+  checked: '2026-12-15'
 - name: Eletrodex
   url: https://www.eletrodex.com.br/
   description: Loja online de componentes, módulos e ferramentas.
@@ -38,6 +46,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20210919101729/https://www.eletrodex.com.br/
+  checked: '2026-12-15'
 - name: Eletropeças
   url: https://www.eletropecas.com/home
   description: Distribuidor de componentes e conectores.
@@ -47,6 +58,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015438/https://www.eletropecas.com/home
+  checked: '2026-12-15'
 - name: Metaltex
   url: https://www.metaltex.com.br/
   description: Fabricante e distribuidor de relés, chaves, motores de passo e componentes de automação.
@@ -57,6 +71,8 @@
   original_url: https://www.metaltex.com.br/produtos/componentes/chaves-modulares-mec
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Ponto da Eletrônica
   url: https://www.pontodaeletronica.com.br/
   description: Loja de componentes eletrônicos.
@@ -66,6 +82,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015514/https://www.pontodaeletronica.com.br/
+  checked: '2026-12-15'
 - name: Santos Dumont Componentes
   url: https://www.santosdumontcomp.com.br/Home
   description: Distribuidor de componentes eletrônicos.
@@ -75,6 +94,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: TMF Componentes
   url: https://tmf.com.br/index.php
   description: Distribuidor de componentes eletrônicos em São Paulo.
@@ -84,6 +105,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20240223232615/https://tmf.com.br/index.php
+  checked: '2026-12-15'
 - name: Adespoint
   url: http://www.adespoint.com.br/
   description: Materiais autoadesivos e etiquetas.
@@ -93,6 +117,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015648/http://www.adespoint.com.br/
+  checked: '2026-12-15'
 - name: Adhezive Tech – teclado de membrana
   url: https://www.adhezivetech.com.br/teclado-membrana
   description: Teclados de membrana e painéis frontais.
@@ -102,6 +129,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: AfixGraf
   url: http://www.afixgraf.com.br/
   description: Plaquetas de patrimônio, placas e etiquetas técnicas.
@@ -111,6 +140,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015719/https://www.afixgraf.com.br/
+  checked: '2026-12-15'
 - name: Fazan Etiquetas
   url: https://www.fazan.ind.br/produtos-material/etiquetas-em-policarbonato/6
   description: Etiquetas e overlays em policarbonato.
@@ -120,6 +152,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20260716161418/http://fazan.ind.br/produtos-material/etiquetas-em-policarbonato/6
+  checked: '2026-12-15'
 - name: KnowHow Interfaces
   url: https://www.know.com.br/portfolio
   description: Painéis frontais em policarbonato e teclados de membrana (Piracicaba).
@@ -129,6 +164,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015831/https://www.know.com.br/portfolio
+  checked: '2026-12-15'
 - name: Soluções Mais
   url: https://www.solucoesmais.com.br/
   description: Painéis frontais, etiquetas e teclados de membrana.
@@ -138,6 +176,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015855/https://www.solucoesmais.com.br/
+  checked: '2026-12-15'
 - name: Stampgraf – painel frontal em policarbonato
   url: http://www.stampgraf.com.br/produto/painel-frontal-em-policarbonato
   description: Serigrafia técnica industrial e painéis frontais em policarbonato.
@@ -147,6 +188,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015915/http://www.stampgraf.com.br/produto/painel-frontal-em-policarbonato
+  checked: '2026-12-15'
 - name: Tecno Lacre
   url: https://www.tecnolacre.com.br/
   description: Lacres de segurança e etiquetas técnicas.
@@ -156,6 +200,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215015951/https://www.tecnolacre.com.br/
+  checked: '2026-12-15'
 - name: Terzian
   url: https://www.terzian.com.br/
   description: Etiquetas industriais e overlays gráficos.
@@ -165,6 +212,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215020022/https://www.terzian.com.br/
+  checked: '2026-12-15'
 - name: Consulta de NCM (FreeNFe)
   url: https://www.freenfe.com.br/consulta-ncm/
   description: Busca de códigos NCM para classificação fiscal de produtos.
@@ -174,6 +224,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20260720041218/https://freenfe.com.br/consulta-ncm
+  checked: '2026-12-15'
 - name: Consulta NCM (Portal Único Siscomex)
   url: https://portalunico.siscomex.gov.br/classif/
   description: Consulta oficial do governo para classificação NCM.
@@ -183,6 +236,9 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215020138/https://portalunico.siscomex.gov.br/classif/
+  checked: '2026-12-15'
 - name: Embarcados
   url: https://embarcados.com.br/
   description: 'Maior comunidade brasileira de sistemas embarcados: artigos, webinars e eventos.'
@@ -193,3 +249,6 @@
   essential: true
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215020205/https://embarcados.com.br/
+  checked: '2026-12-15'

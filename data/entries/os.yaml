@@ -10,6 +10,10 @@
   level: advanced
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 4167
+  pushed_at: '2026-12-15'
 - name: ChibiOS
   url: https://www.chibios.org/
   description: Free RTOS and HAL for STM32 and other MCUs.
@@ -19,6 +23,8 @@
   original_url: http://www.chibios.org/dokuwiki/doku.php?id=start
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: FreeRTOS kernel
   url: https://github.com/FreeRTOS/FreeRTOS-Kernel
   description: The most widely used small RTOS kernel.
@@ -27,6 +33,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 4722
+  pushed_at: '2026-12-01'
 - name: Zephyr RTOS
   url: https://github.com/zephyrproject-rtos/zephyr
   description: Scalable open-source RTOS with broad board support and device tree.
@@ -35,6 +45,10 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 17350
+  pushed_at: '2026-12-14'
 - name: Bootlin training materials
   url: https://bootlin.com/docs/
   description: Free slides and labs for embedded Linux, kernel drivers, Yocto and Buildroot.
@@ -44,6 +58,8 @@
   essential: true
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Buildroot
   url: https://buildroot.org/
   description: Simple tool to build complete embedded Linux systems.
@@ -52,6 +68,8 @@
   level: intermediate
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Elixir cross referencer (Bootlin)
   url: https://elixir.bootlin.com/
   description: Browse and search Linux kernel, U-Boot and Zephyr sources by symbol.
@@ -60,6 +78,8 @@
   level: intermediate
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: 'Introduction to Embedded Linux (playlist)'
   url: https://www.youtube.com/watch?v=9vsu67uMcko&list=PLEBQazB0HUyTpoJoZecRK6PpDG31Y7RPB
   description: Video series on embedded Linux basics with Buildroot and Yocto.
@@ -68,6 +88,8 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Linux Device Drivers, 3rd ed. (Corbet, Rubini & Kroah-Hartman)
   url: https://lwn.net/Kernel/LDD3/
   description: Classic driver book, freely available from LWN under a Creative Commons license (dated kernel version).
@@ -77,6 +99,8 @@
   isbn: '9780596005900'
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Linux Kernel Teaching (linux-kernel-labs)
   url: https://linux-kernel-labs.github.io/
   description: University course with labs on kernel modules, drivers, interrupts and memory.
@@ -85,6 +109,8 @@
   level: advanced
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Low-Level Programming University
   url: https://github.com/gurugio/lowlevelprogramming-university
   description: 'Roadmap for becoming a low-level programmer: C, assembly, Linux kernel and device drivers.'
@@ -94,6 +120,10 @@
   essential: true
   sources: [curated]
   added: '2026-10-21'
+  status: archived-repo
+  checked: '2026-12-15'
+  stars: 12761
+  pushed_at: '2025-03-24'
 - name: So you want to build an embedded Linux system? (Jay Carlson)
   url: https://jaycarlson.net/embedded-linux/
   description: Hands-on comparison of embedded Linux SoCs with board designs and boot process.
@@ -103,6 +133,8 @@
   essential: true
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Tecmint
   url: https://www.tecmint.com/
   description: Practical Linux how-tos for system administration and command-line work.
@@ -111,6 +143,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Yocto Project
   url: https://www.yoctoproject.org/
   description: Framework for custom embedded Linux distributions.
@@ -119,6 +153,8 @@
   level: advanced
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: OSDev Wiki
   url: https://wiki.osdev.org/
   description: 'The reference wiki for writing your own operating system: boot, memory management, interrupts, drivers.'
@@ -129,3 +165,5 @@
   original_url: https://wiki.osdev.org/Main_Page
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
