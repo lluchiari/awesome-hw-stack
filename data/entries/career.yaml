@@ -10,6 +10,8 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Embedded C interview questions and answers (Aticleworld)
   url: https://aticleworld.com/embedded-c-interview-questions-2/
   description: 100 Embedded C short interview questions.
@@ -18,6 +20,9 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215020240/https://aticleworld.com/embedded-c-interview-questions-2/
+  checked: '2026-12-15'
 - name: 'Interview Question Breakdown: Bad C Analysis'
   url: https://embeddedartistry.com/blog/2017/06/05/interview-question-breakdown-bad-c-analysis/
   description: Set of interview questions based on a C problem.
@@ -26,6 +31,9 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  archive_url: https://web.archive.org/web/20261215020319/https://embeddedartistry.com/blog/2017/06/05/interview-question-breakdown-bad-c-analysis/
+  checked: '2026-12-15'
 - name: What are some more obscure interview questions for embedded positions?
   url: https://www.reddit.com/r/embedded/comments/bqoqpr/what_are_some_more_obscure_interview_questions/
   description: r/embedded thread with interesting interview questions.
@@ -34,6 +42,8 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Marketing for Engineers
   url: https://github.com/goabstract/Marketing-for-Engineers
   description: Curated marketing resources for engineers and makers launching a product.
@@ -42,3 +52,8 @@
   level: beginner
   sources: [curated]
   added: '2026-10-21'
+  status: archived-repo
+  archive_url: https://web.archive.org/web/20261215020348/https://github.com/goabstract/Marketing-for-Engineers
+  checked: '2026-12-15'
+  stars: 13292
+  pushed_at: '2020-10-27'

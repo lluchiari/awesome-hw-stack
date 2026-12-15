@@ -10,6 +10,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Richi's Lab
   url: https://www.richis-lab.de/index.htm
   description: Decapped chips and die photos with analysis of IC internals.
@@ -19,6 +21,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: All about magnetization direction (K&J Magnetics)
   url: https://www.kjmagnetics.com/blog.asp?p=magnetization-direction
   description: How magnet magnetization directions are specified and why they matter.
@@ -27,6 +31,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: e-Magnetica
   url: https://www.e-magnetica.pl/doku.php/start
   description: Encyclopedia of magnetism, magnetic materials, devices and sensors.
@@ -36,6 +42,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: K&J Magnetics
   url: https://www.kjmagnetics.com/
   description: Magnet supplier with excellent calculators and technical blog.
@@ -44,6 +52,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Magpylib
   url: https://magpylib.readthedocs.io/en/stable/
   description: Python library for fast analytical magnetic field computation.
@@ -52,6 +62,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: TI Magnetic Sense Simulator (TIMSS)
   url: https://webench.ti.com/timss/
   description: Online simulator for Hall-effect sensor and magnet placement.
@@ -60,6 +72,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: 'Magnetic angle sensors: resolution explained (MPS)'
   url: https://www.monolithicpower.com/en/magnetic-angle-sensors-resolution-explained
   description: Resolution, noise and accuracy in magnetic angle sensors.
@@ -68,6 +82,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: 'Sinais de encoder incremental: HTL ou TTL (POSITAL)'
   url: https://www.posital.com/pt/produtos/interface-de-comunicacao/incremental/incremental-encoder.php
   description: Comparison of push-pull HTL and RS-422 TTL encoder outputs.
@@ -77,6 +93,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Edmund Optics Knowledge Center
   url: https://www.edmundoptics.com/knowledge-center/
   description: Application notes and tutorials on optics, lasers and imaging.
@@ -87,6 +105,8 @@
   sources: [bookmarks]
   added: '2026-10-21'
   original_url: https://www.edmundoptics.com/knowledge-center?Query=&CategoryId=33613&
+  status: ok
+  checked: '2026-12-15'
 - name: Introdução à safira óptica
   url: https://chineselens.com/pt/introduction-to-optical-sapphire/
   description: Optical sapphire properties and uses.
@@ -96,6 +116,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Hirose Electric
   url: https://www.hirose.com/en/product
   description: Connector manufacturer catalogue (board-to-board, FPC, RF).
@@ -104,6 +126,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Ladd Industries (DEUTSCH connectors)
   url: https://laddinc.com/
   description: Distributor of DEUTSCH sealed connectors used in vehicles and industrial gear.
@@ -112,6 +136,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: TKP Connectors
   url: http://www.tkp.com.tw/en/index.html
   description: Terminals and connectors manufacturer (Taiwan).
@@ -120,6 +146,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: ChipDocs – National Semiconductor
   url: http://www.chipdocs.com/manufacturers/NSC.html
   description: Manufacturer logo and part references for National Semiconductor.
@@ -128,6 +156,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Device marking conventions (TI/National)
   url: https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/151/devicemarkingconventions.pdf
   description: TI document explaining marking codes for National Semiconductor parts.
@@ -136,6 +166,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: IC logos (Elnec)
   url: https://www.elnec.com/en/support/ic-logos/?method=logo
   description: Identify chip manufacturers by their package logo.
@@ -145,6 +177,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Yoo Need One - SMD Marking Database
   url: https://smd.yooneed.one/
   description: Surface Mount Device (SMD) component marking database.
@@ -153,3 +187,5 @@
   level: all
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'

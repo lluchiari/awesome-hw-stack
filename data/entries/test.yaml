@@ -10,6 +10,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: ngscopeclient
   url: https://github.com/ngscopeclient/scopehal-apps
   description: High-performance open-source oscilloscope client and protocol analysis.
@@ -18,6 +20,10 @@
   level: advanced
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 946
+  pushed_at: '2026-12-11'
 - name: sigrok / PulseView
   url: https://sigrok.org/
   description: Open-source signal analysis suite for logic analyzers, scopes and multimeters.
@@ -26,6 +32,8 @@
   level: intermediate
   sources: [github-topics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Using a Rigol DS1074Z under Linux with PulseView
   url: https://skyboo.net/2019/03/using-rigol-ds1074z-oscilloscope-under-linux-and-pulseview/
   description: Capture data from a Rigol scope with sigrok/PulseView.
@@ -34,6 +42,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Floating Oscilloscope Measurements and Operator Protection (Tektronix)
   url: https://www.tek.com/en/documents/technical-brief/floating-oscilloscope-measurements-and-operator-protection
   description: Safety and technique for measuring non-ground-referenced signals.
@@ -42,6 +52,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Fundamentals of Floating Measurements and Isolated-Input Oscilloscopes (Tektronix)
   url: https://download.tek.com/document/3AW_19134_2_MR_Letter.pdf
   description: Primer on isolated-input scopes and common-mode issues.
@@ -50,6 +62,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: The Three Facets of Floating Measurements (Tektronix)
   url: https://www.tek.com/en/documents/application-note/three-facets-floating-measurement-solutions
   description: Differential, isolated and floating scope measurements compared.
@@ -58,6 +72,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Jumpstarter
   url: https://github.com/jumpstarter-dev/jumpstarter
   description: Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
@@ -66,6 +82,10 @@
   level: advanced
   sources: [delftopenhardware/awesome-open-hardware]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 239
+  pushed_at: '2026-12-14'
 - name: PCB Bring-Up Checklist
   url: https://pcbwiki.com/learn/pcb-bring-up-checklist
   description: A source-bounded, nine-stage workflow for inspection, controlled first power, rail checks, programming, interfaces, thermal checks, and a reproducible known-good baseline.
@@ -74,6 +94,8 @@
   level: intermediate
   sources: [SergioGasquez/awesome-electronic-engineering]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Promax pogo test pins
   url: https://promaxpogopin.com/pogo-test-pin/
   description: Pogo pin manufacturer for test fixtures and bed-of-nails.
@@ -82,6 +104,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: What is ICT – in-circuit test (Electronics Notes)
   url: https://www.electronics-notes.com/articles/test-methods/automatic-automated-test-ate/ict-in-circuit-test-what-is-primer.php
   description: How bed-of-nails in-circuit testing works and its trade-offs.
@@ -90,6 +114,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Antenna Test Lab
   url: https://antennatestlab.com/
   description: Antenna test lab with useful articles on antenna measurements and certification.
@@ -98,6 +124,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Electromagnetic Compatibility Engineering (Henry W. Ott)
   url: https://www.wiley.com/en-us/Electromagnetic+Compatibility+Engineering-p-9780470189306
   description: 'The standard reference on EMC design: grounding, shielding, filtering and PCB layout.'
@@ -108,6 +136,8 @@
   isbn: '9780470189306'
   sources: [curated]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: 'High-Speed Digital Design: A Handbook of Black Magic (Johnson & Graham)'
   url: https://www.informit.com/store/high-speed-digital-design-a-handbook-of-black-magic-9780133957242
   description: Classic on high-speed digital signals, transmission lines and grounding.
@@ -117,6 +147,8 @@
   isbn: '9780133957242'
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: LearnEMC
   url: https://learnemc.com/
   description: Free EMC tutorials, calculators and design guidelines by Todd Hubing.
@@ -126,6 +158,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: PCB design techniques for lowest-cost EMC compliance (Keith Armstrong)
   url: http://www.compliance-club.com/archive/keitharmstrong/design_techniques5.html
   description: Classic series on PCB layout for EMC.
@@ -135,6 +169,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Signal and Power Integrity – Simplified (Eric Bogatin), 3rd ed.
   url: https://www.informit.com/store/signal-and-power-integrity-simplified-9780134513416
   description: 'Intuitive treatment of SI/PI: impedance, reflections, crosstalk and PDN design.'
@@ -144,6 +180,8 @@
   isbn: '9780134513416'
   sources: [curated]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Implementing IEC/UL 60730 safety standards (NXP)
   url: https://www.nxp.com/files-static/training_pdf/WBNR_FTF10_ENT_F0714.pdf
   description: Training deck on Class B software self-tests for appliance safety.
@@ -153,6 +191,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Extracting temperature data from FLIR images (ResearchGate)
   url: https://www.researchgate.net/post/How-do-I-extract-floating-point-temperature-data-from-FLIR-B335-IR-camera-images
   description: Methods for converting raw FLIR data to temperatures.
@@ -161,6 +201,8 @@
   level: advanced
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: FLIR metadata format (FLIR developer forum)
   url: https://developer.flir.com/forums/topic/metadata-format/
   description: Discussion of FLIR radiometric metadata.
@@ -169,6 +211,8 @@
   level: advanced
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: FLIR tags (ExifTool)
   url: https://exiftool.org/TagNames/FLIR.html
   description: Metadata tags in FLIR radiometric images, needed to extract temperatures.
@@ -177,6 +221,8 @@
   level: advanced
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: FLIR thermal dataset for algorithm training
   url: https://www.flir.com/oem/adas/adas-dataset-form/
   description: Free annotated thermal image dataset (ADAS).
@@ -185,6 +231,8 @@
   level: advanced
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Data acquisition systems (Industrial Electronics)
   url: https://www.industrial-electronics.com/DAQ/index.html
   description: Reference material on DAQ hardware and signal conditioning.
@@ -193,6 +241,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: Halvorsen.blog (The Technical Guy)
   url: https://www.halvorsen.blog/
   description: Tutorials on LabVIEW, Python, DAQ and control systems.
@@ -201,6 +251,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: LabVIEW Wiki
   url: https://labviewwiki.org/wiki/Home
   description: Community wiki for LabVIEW development.
@@ -209,6 +261,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: NI-XNET C API reference
   url: https://www.ni.com/docs/en-US/bundle/ni-xnet-api-ref/page/ni-xnet-api-ref/reference_c.html
   description: Official C API reference for NI-XNET.
@@ -217,6 +271,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: nixnet-python
   url: https://github.com/ni/nixnet-python
   description: Python API for NI-XNET CAN, LIN and FlexRay interfaces.
@@ -225,6 +281,10 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 30
+  pushed_at: '2026-10-22'
 - name: IIO Oscilloscope
   url: https://github.com/analogdevicesinc/iio-oscilloscope
   description: GUI to capture and plot data from Linux IIO devices such as ADCs and SDRs.
@@ -233,6 +293,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 348
+  pushed_at: '2026-11-19'
 - name: npTDMS
   url: https://github.com/adamreeve/npTDMS
   description: Python library to read and write NI TDMS files from LabVIEW.
@@ -241,6 +305,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 278
+  pushed_at: '2026-12-06'
 - name: Scopy
   url: https://github.com/analogdevicesinc/scopy
   description: Software oscilloscope, spectrum analyser and signal toolkit for ADALM2000 and other ADI hardware.
@@ -249,6 +317,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 505
+  pushed_at: '2026-12-14'
 - name: wavebin
   url: https://github.com/sam210723/wavebin
   description: Viewer and converter for oscilloscope waveform captures.
@@ -257,6 +329,10 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 88
+  pushed_at: '2024-05-05'
 - name: WaveForms Live
   url: https://github.com/Digilent/waveforms-live
   description: Browser-based waveform viewer for Digilent instruments.
@@ -265,3 +341,7 @@
   level: intermediate
   sources: [aolofsson/awesome-opensource-hardware]
   added: '2026-12-10'
+  status: ok
+  checked: '2026-12-15'
+  stars: 99
+  pushed_at: '2020-07-07'

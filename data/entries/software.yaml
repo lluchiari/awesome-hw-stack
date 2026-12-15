@@ -10,6 +10,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Cprogramming.com
   url: https://www.cprogramming.com/
   description: Beginner-friendly C and C++ tutorials, quizzes and reference.
@@ -18,6 +20,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Learn Advanced C++ Programming (playlist)
   url: https://www.youtube.com/playlist?list=PL6tEaVUU83w2__ngt9Ier5vAM1b9ZJgQi
   description: 'Video course on advanced C++: templates, STL, C++11 features, building a fractal app.'
@@ -26,6 +30,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Performance Ninja
   url: https://products.easyperf.net/perf-ninja
   description: 'Free hands-on course on low-level performance tuning: CPU caches, branch prediction, vectorisation.'
@@ -35,6 +41,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  fail_count: 1
+  checked: '2026-12-15'
 - name: How to visualize sound in Python
   url: https://learnpython.com/blog/plot-waveform-in-python/
   description: Read WAV files and plot waveforms and spectra with Python.
@@ -43,6 +51,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Blocking Fortune Client example
   url: https://doc.qt.io/qt-6/qtnetwork-blockingfortuneclient-example.html
   description: Official example of synchronous networking inside a dedicated QThread.
@@ -52,6 +62,8 @@
   original_url: https://stuff.mit.edu/afs/athena/software/texmaker_v5.0.2/qt57/doc/qtnetwork/qtnetwork-blockingfortuneclient-example.html
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: How To Really, Truly Use QThreads (Maya Posch)
   url: https://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
   description: The widely cited article that popularised the worker-object pattern for QThread.
@@ -61,6 +73,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: How to use QThread properly (Viking Software)
   url: https://www.vikingsoftware.com/how-to-use-qthread-properly/
   description: Worker-object vs subclassing QThread, with pitfalls explained.
@@ -69,6 +83,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Mandelbrot example (Qt threads)
   url: https://doc.qt.io/qt-6/qtcore-threads-mandelbrot-example.html
   description: Official example of a worker QThread doing heavy rendering without blocking the GUI.
@@ -78,6 +94,8 @@
   original_url: https://stuff.mit.edu/afs/athena/software/texmaker_v5.0.2/qt57/doc/qtcore/qtcore-threads-mandelbrot-example.html
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: mikeroyal/Qt-Guide
   url: https://github.com/mikeroyal/Qt-Guide
   description: Curated guide to Qt tools, libraries, learning resources and IDEs.
@@ -86,6 +104,10 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 141
+  pushed_at: '2024-01-04'
 - name: QSerialPort obsolete members (Qt 5.15)
   url: https://doc.qt.io/qt-5/qserialport-obsolete.html
   description: Documents settingsRestoredOnClose and other legacy QSerialPort behaviour.
@@ -94,6 +116,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: QSerialPort raises DTR on close (Qt Forum)
   url: https://forum.qt.io/topic/52613/qserialport-sets-dtr-to-high-upon-closing-port-won-t-emit-readyready-when-dtr-is-otherwise-held-high
   description: Forum thread on QSerialPort toggling DTR on close and readyRead not firing, a common USB-serial gotcha.
@@ -102,6 +126,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Qss Stock
   url: https://qss-stock.devsecstudio.com/
   description: Ready-made Qt Style Sheet (QSS) themes for Qt Widgets applications.
@@ -111,6 +137,8 @@
   original_url: https://qss-stock.devsecstudio.com/templates.php
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: QtSerialPort and threads (Qt Forum)
   url: https://forum.qt.io/topic/28145/solved-qtserialport-and-threads/7
   description: Discussion of running QSerialPort in worker threads correctly.
@@ -119,6 +147,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Threading Basics (Qt)
   url: https://doc.qt.io/qt-6/thread-basics.html
   description: Official introduction to threads in Qt and when to use each threading technology.
@@ -128,6 +158,8 @@
   original_url: https://doc.qt.io/archives/qt-4.8/thread-basics.html
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Threads and QObjects
   url: https://doc.qt.io/qt-6/threads-qobject.html
   description: Official guide to thread affinity, queued connections and signals across threads.
@@ -137,6 +169,8 @@
   original_url: https://stuff.mit.edu/afs/athena/software/texmaker_v5.0.2/qt57/doc/qtdoc/threads-qobject.html#signals-and-slots-across-threads
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Design Patterns in C++ (Medium)
   url: https://medium.com/@lokeshbihani99/design-patterns-in-c-5cdf245d594d
   description: Walk-through of the classic GoF patterns implemented in modern C++.
@@ -145,6 +179,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Junzhuodu/design-patterns
   url: https://github.com/Junzhuodu/design-patterns
   description: C++ implementations of all 23 GoF design patterns.
@@ -153,6 +189,10 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
+  stars: 153
+  pushed_at: '2023-01-27'
 - name: Modern C++ Design Patterns (GeeksforGeeks)
   url: https://www.geeksforgeeks.org/modern-c-design-patterns-tutorial/
   description: Overview of creational, structural and behavioural patterns with C++ examples.
@@ -161,6 +201,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: O que é SOLID
   url: https://medium.com/desenvolvendo-com-paixao/o-que-%C3%A9-solid-o-guia-completo-para-voc%C3%AA-entender-os-5-princ%C3%ADpios-da-poo-2b937b3fc530
   description: Guide to the five SOLID principles of object-oriented design.
@@ -170,6 +212,8 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: Projeto de Algoritmos em C (IME-USP)
   url: https://www.ime.usp.br/~pf/algorithms/
   description: Paulo Feofiloff's classic course notes on algorithms and data structures in C.
@@ -180,6 +224,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Signal Processing for Communications
   url: https://www.sp4comm.org/webversion.html
   description: Free online book by Prandoni and Vetterli on DSP fundamentals.
@@ -189,6 +235,8 @@
   essential: true
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Rerun
   url: https://rerun.io/
   description: SDK and viewer for logging and visualising time-series, sensor and robotics data.
@@ -197,6 +245,8 @@
   level: intermediate
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Scilab with Xcos
   url: https://www.scilab.org/
   description: Open-source MATLAB alternative; Xcos adds Simulink-like electrical system modelling.
@@ -205,6 +255,8 @@
   level: intermediate
   sources: [kitspace/awesome-electronics]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: Beginner's guide to contributing to a GitHub project
   url: https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/
   description: Fork, branch, commit and pull-request workflow explained step by step.
@@ -213,6 +265,8 @@
   level: beginner
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: HackerRank
   url: https://www.hackerrank.com/
   description: Coding challenges and interview preparation in many languages.
@@ -221,6 +275,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
 - name: LeetCode
   url: https://leetcode.com/
   description: Algorithm and data-structure problems, widely used for interview practice.
@@ -229,6 +285,8 @@
   level: all
   sources: [bookmarks]
   added: '2026-10-21'
+  status: unverified
+  checked: '2026-12-15'
 - name: run.codes
   url: https://run.codes/
   description: Online judge used by Brazilian universities (USP and others) for programming assignments.
@@ -238,3 +296,5 @@
   lang: pt
   sources: [bookmarks]
   added: '2026-10-21'
+  status: ok
+  checked: '2026-12-15'
