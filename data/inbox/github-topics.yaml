@@ -1,0 +1,4072 @@
+# Candidates from GitHub topics. Move the good ones into data/entries/<category>.yaml,
+# rewrite the description, set sub/type/level, then delete them from this file.
+- name: m3y54m/Embedded-Engineering-Roadmap
+  url: https://github.com/m3y54m/Embedded-Engineering-Roadmap
+  description: Comprehensive roadmap for aspiring Embedded Systems Engineers, featuring a curated list of learning resources
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 14259
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: onceupon/Bash-Oneliner
+  url: https://github.com/onceupon/Bash-Oneliner
+  description: A collection of handy Bash One-Liners and terminal tricks for data processing and Linux system maintenance.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 10814
+  pushed_at: '2026-09-22'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: pikvm/pikvm
+  url: https://github.com/pikvm/pikvm
+  description: Open and inexpensive DIY IP-KVM based on Raspberry Pi
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 10699
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: LibreHardwareMonitor/LibreHardwareMonitor
+  url: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+  description: Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9804
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: hybridgroup/gobot
+  url: https://github.com/hybridgroup/gobot
+  description: Golang framework for robotics, drones, and the Internet of Things (IoT)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9519
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: realsenseai/librealsense
+  url: https://github.com/realsenseai/librealsense
+  description: RealSense SDK
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9159
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: greatscottgadgets/hackrf
+  url: https://github.com/greatscottgadgets/hackrf
+  description: low cost software radio platform
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8362
+  pushed_at: '2026-12-18'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: BruceDevices/firmware
+  url: https://github.com/BruceDevices/firmware
+  description: Predatory ESP32 Firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7899
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: ValveSoftware/openvr
+  url: https://github.com/ValveSoftware/openvr
+  description: OpenVR SDK
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6729
+  pushed_at: '2026-12-05'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: serialport/node-serialport
+  url: https://github.com/serialport/node-serialport
+  description: Access serial ports with JavaScript. Linux, OSX and Windows. Welcome your robotic JavaScript overlords. Better yet, program them!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5994
+  pushed_at: '2026-01-17'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: dorianborian/sesame-robot
+  url: https://github.com/dorianborian/sesame-robot
+  description: An open and affordable mini quadruped robot based on ESP32.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5456
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: wireviz/WireViz
+  url: https://github.com/wireviz/WireViz
+  description: Easily document cables and wiring harnesses.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5398
+  pushed_at: '2026-12-27'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: blinker-iot/blinker-library
+  url: https://github.com/blinker-iot/blinker-library
+  description: An IoT Solution,Blinker library for embedded hardware. Works with Arduino R4, ESP32.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5220
+  pushed_at: '2026-12-22'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: open-sdr/openwifi
+  url: https://github.com/open-sdr/openwifi
+  description: 'open-source IEEE 802.11 WiFi baseband FPGA (chip) design: driver, software'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4965
+  pushed_at: '2026-11-16'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: jaredthecoder/awesome-vehicle-security
+  url: https://github.com/jaredthecoder/awesome-vehicle-security
+  description: 🚗  A curated list of resources for learning about vehicle security and car hacking.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4881
+  pushed_at: '2026-05-30'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: HQarroum/awesome-iot
+  url: https://github.com/HQarroum/awesome-iot
+  description: 🤖 A curated list of awesome Internet of Things projects and resources.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4599
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: byrantech/laptop
+  url: https://github.com/byrantech/laptop
+  description: anyon_e, a highly integrated, high end, open source laptop. Attempt the impossible.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4377
+  pushed_at: '2026-03-29'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: mixelpixx/KiCAD-MCP-Server
+  url: https://github.com/mixelpixx/KiCAD-MCP-Server
+  description: KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4226
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: Blynk-Technologies/blynk-library
+  url: https://github.com/Blynk-Technologies/blynk-library
+  description: Blynk library for IoT boards. Works with Arduino, ESP32, ESP8266, Raspberry Pi, Particle, etc.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4006
+  pushed_at: '2026-12-07'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: google/OpenSK
+  url: https://github.com/google/OpenSK
+  description: OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3521
+  pushed_at: '2026-12-27'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: tirthajyoti/Papers-Literature-ML-DL-RL-AI
+  url: https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI
+  description: Highly cited and useful papers related to machine learning, deep learning, AI, game theory, reinforcement learning
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2972
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: jherrodthomas/automotive-skills-suite
+  url: https://github.com/jherrodthomas/automotive-skills-suite
+  description: 100+ installable Claude skills covering Engineering areas such as, ISO 26262 functional safety, ISO/SAE 21434 cybersecurity, ISO 21448 SOTIF, AIAG-VDA quality (APQP/PPAP/FMEA), Automotive SPICE, and continuous improvement tools — every builder paired with a confirmation reviewer.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2896
+  pushed_at: '2026-10-16'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: le0pard/pgtune
+  url: https://github.com/le0pard/pgtune
+  description: Pgtune - tuning PostgreSQL config by your hardware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2764
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: HermannBjorgvin/Clawdmeter
+  url: https://github.com/HermannBjorgvin/Clawdmeter
+  description: ESP32 display that shows you your Claude Code usage
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2453
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: LucidVR/lucidgloves
+  url: https://github.com/LucidVR/lucidgloves
+  description: Arduino/ESP32 based DIY VR Haptic gloves. Compatible with SteamVR via OpenGloves.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2434
+  pushed_at: '2025-10-29'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: pyusb/pyusb
+  url: https://github.com/pyusb/pyusb
+  description: Easy USB access for Python
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2314
+  pushed_at: '2026-02-12'
+  sources:
+  - github-topics
+  note: found via topic:hardware
+- name: autonomous-ai/Personal-AI-Computer
+  url: https://github.com/autonomous-ai/Personal-AI-Computer
+  description: 'Open-source AI computer builds, from 2-GPU desktops to 8-GPU servers: CAD, BOM, BIOS and build guides. Get the case kit with PCIe risers, or ask us for a free fit check.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1645
+  pushed_at: '2026-11-05'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: autonomous-ai/openharness
+  url: https://github.com/autonomous-ai/openharness
+  description: 'The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build across disciplines: CAD, circuits, robots, games and music.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1627
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: GliaX/Stethoscope
+  url: https://github.com/GliaX/Stethoscope
+  description: A research-validated stethoscope whose plans are available Freely and openly. The cost of the entire stethoscope is between $2.5 to $5 to produce
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1029
+  pushed_at: '2026-04-28'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: tjhorner/upsy-desky
+  url: https://github.com/tjhorner/upsy-desky
+  description: Make your standing desk smarter
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 849
+  pushed_at: '2026-08-22'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: 21cncstudio/project_aura
+  url: https://github.com/21cncstudio/project_aura
+  description: ESP32‑S3 air‑quality station with LVGL UI, MQTT, Home Assistant
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 845
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: DresdenGman/QuietFrame
+  url: https://github.com/DresdenGman/QuietFrame
+  description: QuietFrame — open-source AI glasses that stay quiet until they're sure.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 777
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: iandchasse/silkscreen-pcb
+  url: https://github.com/iandchasse/silkscreen-pcb
+  description: 'Silkscreen: open-hardware ESP32-S3 e-paper reader mainboard (KiCad 9). Formerly the de-link hub.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 621
+  pushed_at: '2026-12-16'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: wntrblm/Castor_and_Pollux
+  url: https://github.com/wntrblm/Castor_and_Pollux
+  description: A Juno-inspired dual oscillator
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 591
+  pushed_at: '2025-09-22'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: antmicro/jetson-nano-baseboard
+  url: https://github.com/antmicro/jetson-nano-baseboard
+  description: Antmicro's open hardware baseboard for the NVIDIA Jetson Nano, TX2 NX and Xavier NX
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 558
+  pushed_at: '2025-12-31'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: OpenDrone-hw/OpenRX
+  url: https://github.com/OpenDrone-hw/OpenRX
+  description: OpenRX open-source ExpressLRS receiver family hub; board sources live in four dedicated hardware repositories.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 521
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: agamrossen/VolAnti
+  url: https://github.com/agamrossen/VolAnti
+  description: Open-source acoustic drone detection. It hears the propellers, not the radio, so it works against fibre-optic FPV aircraft that emit no signal at all.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 509
+  pushed_at: '2026-11-30'
+  sources:
+  - github-topics
+  note: found via topic:open-hardware
+- name: Source-Robotics/PAROL6-Desktop-robot-arm
+  url: https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm
+  description: 'PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3794
+  pushed_at: '2026-12-01'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: theacodes/kicanvas
+  url: https://github.com/theacodes/kicanvas
+  description: The KiCAD web viewer
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1198
+  pushed_at: '2026-04-28'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: chipsalliance/Cores-VeeR-EH1
+  url: https://github.com/chipsalliance/Cores-VeeR-EH1
+  description: VeeR EH1 core
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 987
+  pushed_at: '2026-07-16'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: dorukkumkumoglu/optocamzero
+  url: https://github.com/dorukkumkumoglu/optocamzero
+  description: Optocam Zero is a Raspberry Pi Zero based compact digital camera made using off the shelf components.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 968
+  pushed_at: '2026-10-18'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: Source-Robotics/Faze4-Robotic-arm
+  url: https://github.com/Source-Robotics/Faze4-Robotic-arm
+  description: 'Faze4: open-source 3D-printed 6-axis robot arm with cycloidal gearboxes and the wiring inside the arm, the files to build it.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 952
+  pushed_at: '2026-11-10'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: evanman83/OURS-project
+  url: https://github.com/evanman83/OURS-project
+  description: Step-by-step instructions to build a smartphone that is open-source, upgradeable, repairable, and Big Tech free.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 932
+  pushed_at: '2026-03-07'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: Het-Bhavsar/loop0
+  url: https://github.com/Het-Bhavsar/loop0
+  description: 'An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 814
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: JulianKemmerer/PipelineC
+  url: https://github.com/JulianKemmerer/PipelineC
+  description: 'PypelineC: A hardware description language (HDL) adding high level synthesis(HLS)-like automatic pipelining as a language construct/compiler feature.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 758
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: MusicTribeOpenSource/0700-AAM
+  url: https://github.com/MusicTribeOpenSource/0700-AAM
+  description: Professional Standalone Music Production Center with 7" Touch Screen, Sampler, Touch Strip and Music Tribe JAM DAW
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 673
+  pushed_at: '2026-10-23'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: calyxir/calyx
+  url: https://github.com/calyxir/calyx
+  description: Intermediate Language (IL) for Hardware Accelerator Generators
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 621
+  pushed_at: '2026-12-16'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: cifertech/TamaFi
+  url: https://github.com/cifertech/TamaFi
+  description: TamaFi is an open-source, WiFi-enabled virtual pet project built with an ESP32-s3
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 517
+  pushed_at: '2026-11-08'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: Iam5tillLearning/OpenSource-Ai-Glasses
+  url: https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses
+  description: Open-source standalone AI glasses platform built on embedded Linux, with system-level customization, C/C++ SDK, RTSP video streaming, BLE, audio, camera, and optional display support.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 515
+  pushed_at: '2026-12-19'
+  sources:
+  - github-topics
+  note: found via topic:open-source-hardware
+- name: EmenstaNougat/ESP32-BlueJammer
+  url: https://github.com/EmenstaNougat/ESP32-BlueJammer
+  description: The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disrupts 2.4GHz communications. Using an ESP32 and nRF24 modules, it generates noise and unnecessary packets, causing interference between the devices communicating, making them unable to work as intended. Ideal for controlled disruption and security testing.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9344
+  pushed_at: '2026-03-29'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: Kaustubh-Natuskar/moreThanFAANGM
+  url: https://github.com/Kaustubh-Natuskar/moreThanFAANGM
+  description: This repository contains opportunities for you to apply to more than 400 product base companies(NOT JUST FAANGM) & good start-ups.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5288
+  pushed_at: '2026-08-10'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: KiCad/kicad-source-mirror
+  url: https://github.com/KiCad/kicad-source-mirror
+  description: This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). Pull requests on GitHub are not accepted or watched.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3399
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: tscircuit/tscircuit
+  url: https://github.com/tscircuit/tscircuit
+  description: Create real electronics with Typescript and React
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3275
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: LibrePCB/LibrePCB
+  url: https://github.com/LibrePCB/LibrePCB
+  description: A powerful, innovative and intuitive EDA suite for everyone!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3124
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: linjiejim/ohmwork
+  url: https://github.com/linjiejim/ohmwork
+  description: 交互式电子电路学堂：用可以动手拨弄的仿真学电路
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2325
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: aklofas/kicad-happy
+  url: https://github.com/aklofas/kicad-happy
+  description: 'KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2215
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: Part-DB/Part-DB-server
+  url: https://github.com/Part-DB/Part-DB-server
+  description: Part-DB is an Open source inventory management system for your electronic components
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1907
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: zhoushoujianwork/easyeda-agent
+  url: https://github.com/zhoushoujianwork/easyeda-agent
+  description: 嘉立创 EDA 专业版（EasyEDA Pro）开源 AI 自动化：原理图、PCB 布局布线与工程检查，支持 CLI / Agent Skill / MCP。配套 EdaDesk Desktop 内测版可下载体验。Open-source AI schematic and PCB automation for EasyEDA Pro.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1776
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: hridaya423/kelvin
+  url: https://github.com/hridaya423/kelvin
+  description: PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1776
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: ubden/coff.dev
+  url: https://github.com/ubden/coff.dev
+  description: An electronics lab on your computer. Place real boards and parts, wire them, write the program and watch it run, in 2D and 3D. Works offline on Windows, macOS and Linux.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1575
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: ra3xdh/qucs_s
+  url: https://github.com/ra3xdh/qucs_s
+  description: Qucs-S is a circuit simulation program with Qt-based GUI
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1558
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: jamisonderek/flipper-zero-tutorials
+  url: https://github.com/jamisonderek/flipper-zero-tutorials
+  description: See README.md for link to Discord & YouTube. I will use this repository for my Flipper Zero projects & wiki.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1526
+  pushed_at: '2026-03-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: agharsallah/esp-labs-web
+  url: https://github.com/agharsallah/esp-labs-web
+  description: 'The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1475
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: SPIRIT-org/SPIRIT
+  url: https://github.com/SPIRIT-org/SPIRIT
+  description: Smartphone based on the Raspberry Pi CM 5.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1402
+  pushed_at: '2026-12-07'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: iDoka/awesome-embedded-software
+  url: https://github.com/iDoka/awesome-embedded-software
+  description: ':stars: List of software (HW interfaces, libs, protocols, etc) specifically suitable for resource-constrained Embedded Systems (low-memory and low-power) like 8-bit, 16-bit and 32-bit microcontrollers.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1168
+  pushed_at: '2026-11-17'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: scikit-rf/scikit-rf
+  url: https://github.com/scikit-rf/scikit-rf
+  description: RF and Microwave Engineering Scikit
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 994
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: xodio/xod
+  url: https://github.com/xodio/xod
+  description: XOD IDE
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 933
+  pushed_at: '2026-10-28'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: arwidcool/BetterSPICE
+  url: https://github.com/arwidcool/BetterSPICE
+  description: Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 921
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: kumarguo7595/ansys-ls-dyna-2024-r2
+  url: https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2
+  description: Ansys LS-DYNA 2024 R2; explicit finite element and multiphysics solver for Windows desktop; crash simulation, impact analysis and material modeling. Engineering analysis and CAE teams.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 834
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: copperheadhq/copperhead
+  url: https://github.com/copperheadhq/copperhead
+  description: Hardware as fast as software.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 823
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: tardate/LittleArduinoProjects
+  url: https://github.com/tardate/LittleArduinoProjects
+  description: a collection of "Little Electronic & Arduino Projects", most involving electronics or an Arduino in one way or another!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 807
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: Rhoban/microban
+  url: https://github.com/Rhoban/microban
+  description: Microban is an affordable, fully 3D-printable, and 100% open-source humanoid robot. Powered by a Raspberry Pi Zero 2W and 19 Dynamixel servomotors, it serves as an accessible DIY platform for learning, experimentation, and research in robotics.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 794
+  pushed_at: '2026-11-01'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: ajaymnk/open-electronics
+  url: https://github.com/ajaymnk/open-electronics
+  description: 📚 💻 Great Resources for Electronics Enthusiasts
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 781
+  pushed_at: '2026-12-04'
+  sources:
+  - github-topics
+  note: found via topic:electronics
+- name: help-14/mechanical-keyboard
+  url: https://github.com/help-14/mechanical-keyboard
+  description: DIY mechanical keyboard and where to find them
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3444
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: Keycapsss/awesome-mechanical-keyboard
+  url: https://github.com/Keycapsss/awesome-mechanical-keyboard
+  description: ⌨️ A curated list of Open Source Mechanical Keyboard resources.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3351
+  pushed_at: '2026-09-07'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: mattdibi/redox-keyboard
+  url: https://github.com/mattdibi/redox-keyboard
+  description: Ergonomic split mechanical keyboard
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1998
+  pushed_at: '2026-05-26'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: tompi/cheapino
+  url: https://github.com/tompi/cheapino
+  description: An affordable split 36 keys keyboard
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1205
+  pushed_at: '2026-09-25'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: wagiminator/ATmega-Soldering-Station
+  url: https://github.com/wagiminator/ATmega-Soldering-Station
+  description: T12 Quick Heating Soldering Station
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1096
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: drandyhaas/KiCadRoutingTools
+  url: https://github.com/drandyhaas/KiCadRoutingTools
+  description: A set of Python/Rust tools to aid routing and placement in KiCad
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1023
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: yaqwsx/jlcparts
+  url: https://github.com/yaqwsx/jlcparts
+  description: Better parametric search for components available for JLC PCB assembly
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 860
+  pushed_at: '2026-12-22'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: Spandey399/ansys-sherlock-2024
+  url: https://github.com/Spandey399/ansys-sherlock-2024
+  description: For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulating thermal, mechanical, and vibration stress.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 858
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: 30350n/pcb2blender
+  url: https://github.com/30350n/pcb2blender
+  description: KiCad to Blender 3D model workflow
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 818
+  pushed_at: '2026-04-21'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: ra9fael/FPGA_MCU_Debugger_Collections
+  url: https://github.com/ra9fael/FPGA_MCU_Debugger_Collections
+  description: 各种LInk大合集
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 770
+  pushed_at: '2026-11-08'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: bennymeg/Fabrication-Toolkit
+  url: https://github.com/bennymeg/Fabrication-Toolkit
+  description: An JLC PCB Fabrication Plugin for KiCad
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 724
+  pushed_at: '2026-09-29'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: CDFER/JLCPCB-Kicad-Library
+  url: https://github.com/CDFER/JLCPCB-Kicad-Library
+  description: A set of symbols, footprints and 3d models of the basic components from JLCPCB's smt assembly
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 645
+  pushed_at: '2026-09-21'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: CircuitProApp/CircuitPro
+  url: https://github.com/CircuitProApp/CircuitPro
+  description: Circuit Pro — a Mac-native PCB design tool. Free for personal and commercial use.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 561
+  pushed_at: '2026-03-27'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: salitronic/eda-agent
+  url: https://github.com/salitronic/eda-agent
+  description: 'Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, editing the open design in place while you watch. Around 650 tools: schematic, PCB, library and project automation, design review, audits, rendering, auto-placement, panelization, autonomous design-plan executor. Apache-2.0.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 558
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: Wren6991/RISCBoy
+  url: https://github.com/Wren6991/RISCBoy
+  description: 'Portable games console, designed from scratch: CPU, graphics, PCB, and the kitchen sink'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 517
+  pushed_at: '2025-12-14'
+  sources:
+  - github-topics
+  note: found via topic:pcb
+- name: scottbez1/splitflap
+  url: https://github.com/scottbez1/splitflap
+  description: DIY split-flap display
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4291
+  pushed_at: '2026-08-14'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: RemiFM/USB-LiDAR-VL53L9
+  url: https://github.com/RemiFM/USB-LiDAR-VL53L9
+  description: USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2415
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: stack-chan/stack-chan
+  url: https://github.com/stack-chan/stack-chan
+  description: A JavaScript-driven M5Stack-embedded super-kawaii robot.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1989
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: espressif/kicad-libraries
+  url: https://github.com/espressif/kicad-libraries
+  description: KiCad libraries for Espressif SoCs, modules, and DevKits.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1473
+  pushed_at: '2026-11-16'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: skot/bitaxe
+  url: https://github.com/skot/bitaxe
+  description: Open source ASIC Bitcoin miner hardware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1387
+  pushed_at: '2025-08-27'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: gcormier/megadesk
+  url: https://github.com/gcormier/megadesk
+  description: Open-source IKEA Bekant controller board
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 825
+  pushed_at: '2026-11-04'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: Hanqaqa/Easyduino
+  url: https://github.com/Hanqaqa/Easyduino
+  description: Easily dive into different PCB KiCad designs of the most popular microcontroller devboards
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 764
+  pushed_at: '2026-06-28'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: leoheck/kiri
+  url: https://github.com/leoheck/kiri
+  description: Kiri is a visual tool designed for reviewing schematics and layouts of KiCad projects that are version-controlled with Git.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 734
+  pushed_at: '2026-06-22'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: joanbono/awesome-kicad
+  url: https://github.com/joanbono/awesome-kicad
+  description: A curated list of awesome KiCad plugins and resources
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 680
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:kicad
+- name: hildogjr/KiCost
+  url: https://github.com/hildogjr/KiCost
+  description: Build cost spreadsheet for a KiCad project.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 632
+  pushed_at: '2026-07-08'
+  sources:
+  - github-topics
+  note: found via topic:altium
+- name: ClickHouse/ClickHouse
+  url: https://github.com/ClickHouse/ClickHouse
+  description: ClickHouse® is a real-time analytics database management system
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 51870
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: raysan5/raylib
+  url: https://github.com/raysan5/raylib
+  description: A simple and easy-to-use library to enjoy videogames programming
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 36216
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: memvid/memvid
+  url: https://github.com/memvid/memvid
+  description: Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 17587
+  pushed_at: '2026-07-14'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: alibaba/zvec
+  url: https://github.com/alibaba/zvec
+  description: A lightweight, lightning-fast, in-process vector database
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 16379
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: threat9/routersploit
+  url: https://github.com/threat9/routersploit
+  description: Exploitation Framework for Embedded Devices
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13417
+  pushed_at: '2026-05-05'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: cesanta/mongoose
+  url: https://github.com/cesanta/mongoose
+  description: Embedded web server, with TCP/IP network stack, MQTT and Websocket
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13191
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: nasa/fprime
+  url: https://github.com/nasa/fprime
+  description: F´ - A flight software and embedded systems framework
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 11978
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: francescopace/espectre
+  url: https://github.com/francescopace/espectre
+  description: Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 10127
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: nhivp/Awesome-Embedded
+  url: https://github.com/nhivp/Awesome-Embedded
+  description: A curated list of awesome embedded programming.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9485
+  pushed_at: '2026-12-19'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: dusty-nv/jetson-inference
+  url: https://github.com/dusty-nv/jetson-inference
+  description: Hello AI World guide to deploying deep-learning inference networks and deep vision primitives with TensorRT and NVIDIA Jetson.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9049
+  pushed_at: '2025-10-16'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: rust-embedded/awesome-embedded-rust
+  url: https://github.com/rust-embedded/awesome-embedded-rust
+  description: Curated list of resources for Embedded and Low-level development in the Rust programming language
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8237
+  pushed_at: '2026-10-27'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: wasm3/wasm3
+  url: https://github.com/wasm3/wasm3
+  description: 🚀 A fast WebAssembly interpreter and the most universal WASM runtime
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8129
+  pushed_at: '2026-09-30'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: hrvach/deskhop
+  url: https://github.com/hrvach/deskhop
+  description: Fast Desktop Switching Device
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8005
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: idea4good/GuiLite
+  url: https://github.com/idea4good/GuiLite
+  description: ✔️The smallest header-only GUI library(4 KLOC) for all platforms
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7787
+  pushed_at: '2025-10-22'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: FastLED/FastLED
+  url: https://github.com/FastLED/FastLED
+  description: "The FastLED library for colored LED animation on Arduino.  Please direct questions/requests for help to the FastLED Reddit community: http://fastled.io/r   We'd like to use github \"issues\" just for tracking library bugs / enhancements."
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7559
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: Serial-Studio/Serial-Studio
+  url: https://github.com/Serial-Studio/Serial-Studio
+  description: Open-source telemetry dashboard. Supports UART, BLE, MQTT, Modbus, CAN Bus and more.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7395
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: PaddlePaddle/Paddle-Lite
+  url: https://github.com/PaddlePaddle/Paddle-Lite
+  description: PaddlePaddle High Performance Deep Learning Inference Engine for Mobile and Edge (飞桨高性能深度学习端侧推理引擎）
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7295
+  pushed_at: '2026-04-27'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: bblanchon/ArduinoJson
+  url: https://github.com/bblanchon/ArduinoJson
+  description: 📟 JSON library for Arduino and embedded C++. Simple and efficient.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7268
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: littlefs-project/littlefs
+  url: https://github.com/littlefs-project/littlefs
+  description: A little fail-safe filesystem designed for microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7079
+  pushed_at: '2026-11-16'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: tock/tock
+  url: https://github.com/tock/tock
+  description: A secure embedded operating system for microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6546
+  pushed_at: '2026-12-25'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: lmarzen/esp32-weather-epd
+  url: https://github.com/lmarzen/esp32-weather-epd
+  description: A low-power E-Paper weather display powered by an ESP32 microcontroller. Utilizes the OpenWeatherMap API.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6434
+  pushed_at: '2026-07-22'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: wasm-micro-runtime/wasm-micro-runtime
+  url: https://github.com/wasm-micro-runtime/wasm-micro-runtime
+  description: WebAssembly Micro Runtime (WAMR)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6286
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: rhaiscript/rhai
+  url: https://github.com/rhaiscript/rhai
+  description: Rhai - An embedded scripting language for Rust.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5934
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: nanopb/nanopb
+  url: https://github.com/nanopb/nanopb
+  description: Protocol Buffers with small code size
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5643
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded
+- name: ruvnet/RuView
+  url: https://github.com/ruvnet/RuView
+  description: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 111038
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: arendst/Tasmota
+  url: https://github.com/arendst/Tasmota
+  description: Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 25148
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: DarkFlippers/unleashed-firmware
+  url: https://github.com/DarkFlippers/unleashed-firmware
+  description: Flipper Zero Unleashed Firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 23209
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: justcallmekoko/ESP32Marauder
+  url: https://github.com/justcallmekoko/ESP32Marauder
+  description: A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13664
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: Next-Flip/Momentum-Firmware
+  url: https://github.com/Next-Flip/Momentum-Firmware
+  description: 🐬 Feature-rich, stable and customizable Flipper Firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9581
+  pushed_at: '2026-08-18'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: crosspoint-reader/crosspoint-reader
+  url: https://github.com/crosspoint-reader/crosspoint-reader
+  description: Open-source e-reader firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9498
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: Ralim/IronOS
+  url: https://github.com/Ralim/IronOS
+  description: Open Source Soldering Iron firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8525
+  pushed_at: '2026-12-25'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: Abdess/retrobios
+  url: https://github.com/Abdess/retrobios
+  description: 'BIOS and firmware files for emulators, put in the right folder and checked: RetroArch, Batocera, Recalbox, EmuDeck, RetroBat, RetroDECK, Lakka, RetroPie, RomM, ROCKNIX, MiSTer and more. One-line installer or ZIP pack.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8023
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: nodemcu/nodemcu-firmware
+  url: https://github.com/nodemcu/nodemcu-firmware
+  description: Lua based interactive firmware for ESP8266, ESP8285 and ESP32
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 7964
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: tianocore/edk2
+  url: https://github.com/tianocore/edk2
+  description: EDK II
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6507
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: Asuswrt-Merlin/asuswrt-merlin.ng
+  url: https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng
+  description: Third party firmware for Asus routers (main development)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6351
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: armbian/build
+  url: https://github.com/armbian/build
+  description: The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5638
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: timschneeb/GalaxyBudsClient
+  url: https://github.com/timschneeb/GalaxyBudsClient
+  description: Unofficial Galaxy Buds Manager for Windows, macOS, Linux, and Android
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5466
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: fwupd/fwupd
+  url: https://github.com/fwupd/fwupd
+  description: A system daemon to allow session software to update firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4281
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: blacktop/ipsw
+  url: https://github.com/blacktop/ipsw
+  description: iOS/macOS Research Swiss Army Knife
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4113
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: openwrt-xiaomi/xmir-patcher
+  url: https://github.com/openwrt-xiaomi/xmir-patcher
+  description: Firmware patcher for Xiaomi routers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4077
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: e-m-b-a/emba
+  url: https://github.com/e-m-b-a/emba
+  description: EMBA - The firmware security analyzer
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3827
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: chipsec/chipsec
+  url: https://github.com/chipsec/chipsec
+  description: Platform Security Assessment Framework
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3354
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: mriscoc/Ender3V2S1
+  url: https://github.com/mriscoc/Ender3V2S1
+  description: This is optimized firmware for Ender3 V2/S1 3D printers.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3214
+  pushed_at: '2026-09-22'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: xoseperez/espurna
+  url: https://github.com/xoseperez/espurna
+  description: Home automation firmware for ESP8266-based devices
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3060
+  pushed_at: '2026-10-11'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: RavenSystem/esp-homekit-devices
+  url: https://github.com/RavenSystem/esp-homekit-devices
+  description: Advanced firmware to add native Apple HomeKit and custom configurations, compatible with any SoC based on ESP32, ESP32-S, ESP32-C and ESP8266 series. (Shelly, Sonoff, Electrodragon, Tuya...)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3023
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: seemoo-lab/nexmon
+  url: https://github.com/seemoo-lab/nexmon
+  description: The C-based Firmware Patching Framework for Broadcom/Cypress WiFi Chips that enables Monitor Mode, Frame Injection and much more
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2946
+  pushed_at: '2026-11-26'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: coreboot/coreboot
+  url: https://github.com/coreboot/coreboot
+  description: Read-only mirror of https://review.coreboot.org/coreboot.git. Synced every hour. We don't handle Pull Requests.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2884
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: ARMmbed/DAPLink
+  url: https://github.com/ARMmbed/DAPLink
+  description: 'TODO: write a one-sentence description.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2876
+  pushed_at: '2026-11-09'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: cesanta/mongoose-os
+  url: https://github.com/cesanta/mongoose-os
+  description: 'Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F4, STM32L4, STM32F7. Amazon AWS IoT, Microsoft Azure, Google IoT Core integrated. Code in C or JavaScript.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2672
+  pushed_at: '2026-11-30'
+  sources:
+  - github-topics
+  note: found via topic:firmware
+- name: tinygo-org/tinygo
+  url: https://github.com/tinygo-org/tinygo
+  description: Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 18296
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: microsoft/IoT-For-Beginners
+  url: https://github.com/microsoft/IoT-For-Beginners
+  description: 12 Weeks, 24 Lessons, IoT for All!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 17265
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: RT-Thread/rt-thread
+  url: https://github.com/RT-Thread/rt-thread
+  description: RT-Thread is an open source IoT Real-Time Operating System (RTOS).                                                                                                https://rt-thread.github.io/rt-thread/
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 12427
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: olikraus/u8g2
+  url: https://github.com/olikraus/u8g2
+  description: U8glib library for monochrome displays, version 2
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6816
+  pushed_at: '2026-12-14'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: eclipse-threadx/threadx
+  url: https://github.com/eclipse-threadx/threadx
+  description: Eclipse ThreadX is an advanced real-time operating system (RTOS) designed specifically for deeply embedded applications.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3593
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: rtic-rs/rtic
+  url: https://github.com/rtic-rs/rtic
+  description: Real-Time Interrupt-driven Concurrency (RTIC) framework for ARM Cortex-M microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2457
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: stnolting/neorv32
+  url: https://github.com/stnolting/neorv32
+  description: 🖥️ A size-optimized, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC written in platform-independent VHDL.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2347
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: kritishmohapatra/100_Days_100_IoT_Projects
+  url: https://github.com/kritishmohapatra/100_Days_100_IoT_Projects
+  description: A 100-day challenge exploring IoT and embedded systems using ESP32, ESP8266, and Raspberry Pi Pico with MicroPython. Each day covers a new sensor or module with complete code, circuit diagram, and explanation.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1810
+  pushed_at: '2026-07-17'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: pikasTech/PikaPython
+  url: https://github.com/pikasTech/PikaPython
+  description: 'An ultra-lightweight Python interpreter that runs with only 4KB of RAM, zero dependencies. It is ready to use out of the box without any configuration required and easy to extend with C. Similar project: MicroPython, JerryScript.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1772
+  pushed_at: '2026-09-11'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: embox/embox
+  url: https://github.com/embox/embox
+  description: Modular and configurable OS for embedded applications
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1607
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: SmingHub/Sming
+  url: https://github.com/SmingHub/Sming
+  description: Sming - powerful  open source framework simplifying the creation of embedded C++ applications.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1574
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: pyocd/pyOCD
+  url: https://github.com/pyocd/pyOCD
+  description: Open source Python library for programming and debugging Arm Cortex-M microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1504
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: Ampixa/sanoTTS
+  url: https://github.com/Ampixa/sanoTTS
+  description: "sanoTTS (सानो = 'small' in Nepali): 8k-110k parameter neural TTS that runs anywhere, in the browser, or in Python with low-latency streaming."
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1307
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: ariel-os/ariel-os
+  url: https://github.com/ariel-os/ariel-os
+  description: Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, written in Rust
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1293
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: cmsis-svd/cmsis-svd
+  url: https://github.com/cmsis-svd/cmsis-svd
+  description: CMSIS-SVD tools
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1212
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: MCUdude/MiniCore
+  url: https://github.com/MCUdude/MiniCore
+  description: Arduino hardware package for ATmega8, ATmega48, ATmega88, ATmega168, ATmega328 and ATmega328PB
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1160
+  pushed_at: '2026-12-20'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: TinyMPC/TinyMPC
+  url: https://github.com/TinyMPC/TinyMPC
+  description: Model-predictive control for microcontrollers, an ICRA 2024 Best Paper Award
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1129
+  pushed_at: '2026-12-15'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: picoruby/picoruby
+  url: https://github.com/picoruby/picoruby
+  description: PicoRuby is the smallest Ruby implementation for one-chip microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1110
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:microcontroller
+- name: meshtastic/firmware
+  url: https://github.com/meshtastic/firmware
+  description: The official firmware for Meshtastic, an open-source, off-grid mesh communication system.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8825
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: cpq/bare-metal-programming-guide
+  url: https://github.com/cpq/bare-metal-programming-guide
+  description: A bare metal programming guide (ARM microcontrollers)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5149
+  pushed_at: '2026-12-26'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: Bodmer/TFT_eSPI
+  url: https://github.com/Bodmer/TFT_eSPI
+  description: Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driver chips
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5024
+  pushed_at: '2026-04-03'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: zlgopen/awtk
+  url: https://github.com/zlgopen/awtk
+  description: AWTK = Toolkit AnyWhere(a cross-platform embedded GUI)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3338
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: qmk/qmk_toolbox
+  url: https://github.com/qmk/qmk_toolbox
+  description: A Toolbox companion for QMK Firmware
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3136
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: gioblu/PJON
+  url: https://github.com/gioblu/PJON
+  description: PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible, multi-master, multi-media network protocol
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2838
+  pushed_at: '2026-11-26'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: No-Chicken/OV-Watch
+  url: https://github.com/No-Chicken/OV-Watch
+  description: A powerful Smart Watch based on STM32, FreeRTOS, LVGL.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2656
+  pushed_at: '2026-05-26'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: iliasam/OpenSimpleLidar
+  url: https://github.com/iliasam/OpenSimpleLidar
+  description: Open Source scanning laser rangefinder
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2585
+  pushed_at: '2025-07-22'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: atomvm/AtomVM
+  url: https://github.com/atomvm/AtomVM
+  description: Tiny Erlang VM
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2286
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: rmk-rs/rmk
+  url: https://github.com/rmk-rs/rmk
+  description: A modern, easy-to-use, and feature-rich keyboard firmware written in Rust.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1885
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: MaJerle/stm32-usart-uart-dma-rx-tx
+  url: https://github.com/MaJerle/stm32-usart-uart-dma-rx-tx
+  description: STM32 examples for USART using DMA for efficient RX and TX transmission
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1862
+  pushed_at: '2026-09-12'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: AxxAxx/AxxSolder
+  url: https://github.com/AxxAxx/AxxSolder
+  description: STM32 Based soldering station for JBC cartridges, 9-24 VDC and USB-PD power
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1776
+  pushed_at: '2026-12-22'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: KMKfw/kmk_firmware
+  url: https://github.com/KMKfw/kmk_firmware
+  description: Clackety Keyboards Powered by Python
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1769
+  pushed_at: '2026-04-09'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: waveshareteam/e-Paper
+  url: https://github.com/waveshareteam/e-Paper
+  description: 'TODO: write a one-sentence description.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1761
+  pushed_at: '2026-10-27'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: bve/OpenOSC
+  url: https://github.com/bve/OpenOSC
+  description: Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1732
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: arkhipenko/TaskScheduler
+  url: https://github.com/arkhipenko/TaskScheduler
+  description: Cooperative multitasking for Arduino, ESPx, STM32, nRF and other microcontrollers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1664
+  pushed_at: '2026-12-12'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: klonyyy/MCUViewer
+  url: https://github.com/klonyyy/MCUViewer
+  description: Real-time embedded variable & trace viewer
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1512
+  pushed_at: '2026-11-01'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: mysensors/MySensors
+  url: https://github.com/mysensors/MySensors
+  description: MySensors library and examples
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1365
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: moononournation/Arduino_GFX
+  url: https://github.com/moononournation/Arduino_GFX
+  description: Arduino GFX developing for various color displays and various data bus interfaces
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1174
+  pushed_at: '2026-12-18'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: LonelyWolf/stm32
+  url: https://github.com/LonelyWolf/stm32
+  description: STM32 stuff
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1159
+  pushed_at: '2026-12-18'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: akospasztor/stm32-bootloader
+  url: https://github.com/akospasztor/stm32-bootloader
+  description: Customizable Bootloader for STM32 microcontrollers. This example demonstrates how to perform in-application-programming of a firmware located on an external SD card with FAT32 file system.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1083
+  pushed_at: '2026-11-20'
+  sources:
+  - github-topics
+  note: found via topic:stm32
+- name: 78/xiaozhi-esp32
+  url: https://github.com/78/xiaozhi-esp32
+  description: XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 35564
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: wled/WLED
+  url: https://github.com/wled/WLED
+  description: Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 19405
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: makerspet/oomwoo
+  url: https://github.com/makerspet/oomwoo
+  description: Open-source vacuum robot cleaner
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13538
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: xinnan-tech/xiaozhi-esp32-server
+  url: https://github.com/xinnan-tech/xiaozhi-esp32-server
+  description: 本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 11767
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: onehumanbeing/esp32-iphone-agent
+  url: https://github.com/onehumanbeing/esp32-iphone-agent
+  description: Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6706
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: geo-tp/ESP32-Bit-Pirate
+  url: https://github.com/geo-tp/ESP32-Bit-Pirate
+  description: A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6692
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: ExpressLRS/ExpressLRS
+  url: https://github.com/ExpressLRS/ExpressLRS
+  description: High Performance Open Source Radio Control Link
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5652
+  pushed_at: '2026-12-27'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: davidmonterocrespo24/velxio
+  url: https://github.com/davidmonterocrespo24/velxio
+  description: 'Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no cloud, no limits.. Discord: https://discord.gg/3mARjJrh4E'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4755
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: cifertech/ESP32-DIV
+  url: https://github.com/cifertech/ESP32-DIV
+  description: ESP32DIV is a multi-purpose wireless offensive and defensive toolkit powered by an ESP32
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4685
+  pushed_at: '2026-11-30'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: 1technophile/OpenMQTTGateway
+  url: https://github.com/1technophile/OpenMQTTGateway
+  description: MQTT gateway for ESP8266 or ESP32 with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, Bluetooth, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi Scale, TPMS, BBQ thermometer compatibility & LoRa.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4148
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: M-Abozaid/esp32-c3-adblock
+  url: https://github.com/M-Abozaid/esp32-c3-adblock
+  description: 'Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4068
+  pushed_at: '2026-12-11'
+  sources:
+  - github-topics
+  note: found via topic:esp32
+- name: openwall/john
+  url: https://github.com/openwall/john
+  description: John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 14111
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: SpinalHDL/VexRiscv
+  url: https://github.com/SpinalHDL/VexRiscv
+  description: A FPGA friendly 32 bit RISC-V CPU implementation
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3327
+  pushed_at: '2026-10-13'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: openhwfoundation/cva6
+  url: https://github.com/openhwfoundation/cva6
+  description: The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3273
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: darklife/darkriscv
+  url: https://github.com/darklife/darkriscv
+  description: opensouce RISC-V cpu core implemented in Verilog from scratch in one night!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2659
+  pushed_at: '2026-12-25'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: fastmachinelearning/hls4ml
+  url: https://github.com/fastmachinelearning/hls4ml
+  description: Machine learning on FPGAs using HLS
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2268
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: jbush001/NyuziProcessor
+  url: https://github.com/jbush001/NyuziProcessor
+  description: GPGPU microprocessor architecture
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2253
+  pushed_at: '2026-11-01'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: SpinalHDL/SpinalHDL
+  url: https://github.com/SpinalHDL/SpinalHDL
+  description: Scala based HDL
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2074
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: riscv-mcu/e203_hbirdv2
+  url: https://github.com/riscv-mcu/e203_hbirdv2
+  description: The Ultra-Low Power RISC-V Core
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2015
+  pushed_at: '2026-09-25'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: FPGAwars/icestudio
+  url: https://github.com/FPGAwars/icestudio
+  description: ':snowflake: Visual editor for open FPGA boards'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1960
+  pushed_at: '2026-11-14'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: olofk/serv
+  url: https://github.com/olofk/serv
+  description: SERV - The SErial RISC-V CPU
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1959
+  pushed_at: '2026-08-25'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: trabucayre/openFPGALoader
+  url: https://github.com/trabucayre/openFPGALoader
+  description: Universal utility for programming FPGA
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1836
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: pulp-platform/axi
+  url: https://github.com/pulp-platform/axi
+  description: AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1787
+  pushed_at: '2026-12-09'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: Xilinx/Vitis-Tutorials
+  url: https://github.com/Xilinx/Vitis-Tutorials
+  description: Vitis In-Depth Tutorials
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1653
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: clash-lang/clash-compiler
+  url: https://github.com/clash-lang/clash-compiler
+  description: Haskell to VHDL/Verilog/SystemVerilog compiler
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1649
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: Xilinx/brevitas
+  url: https://github.com/Xilinx/brevitas
+  description: 'Brevitas: neural network quantization in PyTorch'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1611
+  pushed_at: '2026-12-22'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: ZipCPU/zipcpu
+  url: https://github.com/ZipCPU/zipcpu
+  description: A small, light weight, RISC CPU soft core
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1607
+  pushed_at: '2026-09-16'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: olofk/fusesoc
+  url: https://github.com/olofk/fusesoc
+  description: Package manager and build abstraction tool for FPGA/ASIC development
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1502
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: sylefeb/Silice
+  url: https://github.com/sylefeb/Silice
+  description: Silice is an easy-to-learn, powerful hardware description language, that simplifies designing hardware algorithms with parallelism and pipelines.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1435
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: cariboulabs/cariboulite
+  url: https://github.com/cariboulabs/cariboulite
+  description: CaribouLite turns any 40-pin Raspberry-Pi into a Tx/Rx 6GHz SDR
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1359
+  pushed_at: '2025-07-24'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: EttusResearch/uhd
+  url: https://github.com/EttusResearch/uhd
+  description: The USRP™ Hardware Driver Repository
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1327
+  pushed_at: '2026-12-18'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: hdl-util/hdmi
+  url: https://github.com/hdl-util/hdmi
+  description: Send video/audio over HDMI on an FPGA
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1324
+  pushed_at: '2026-11-10'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: verilog-to-routing/vtr-verilog-to-routing
+  url: https://github.com/verilog-to-routing/vtr-verilog-to-routing
+  description: Verilog to Routing -- Open Source CAD Flow for FPGA Research
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1294
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:fpga
+- name: chipsalliance/chisel
+  url: https://github.com/chipsalliance/chisel
+  description: 'Chisel: A Modern Hardware Design Language'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4867
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: verilator/verilator
+  url: https://github.com/verilator/verilator
+  description: Verilator open-source SystemVerilog simulator and lint system
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4237
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: The-OpenROAD-Project/OpenROAD
+  url: https://github.com/The-OpenROAD-Project/OpenROAD
+  description: OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3458
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: The-OpenROAD-Project/OpenLane
+  url: https://github.com/The-OpenROAD-Project/OpenLane
+  description: OpenLane is an automated RTL to GDSII flow based on several components including OpenROAD, Yosys, Magic, Netgen and custom methodology scripts for design exploration and optimization.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2044
+  pushed_at: '2026-03-25'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: google/xls
+  url: https://github.com/google/xls
+  description: 'XLS: Accelerated HW Synthesis'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2027
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: siliconcompiler/siliconcompiler
+  url: https://github.com/siliconcompiler/siliconcompiler
+  description: Modular hardware build system
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1256
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: MikePopoloski/slang
+  url: https://github.com/MikePopoloski/slang
+  description: SystemVerilog compiler and language services
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1217
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: drom/awesome-hdl
+  url: https://github.com/drom/awesome-hdl
+  description: Hardware Description Languages
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1183
+  pushed_at: '2026-10-27'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: circuitvalley/USB_C_Industrial_Camera_FPGA_USB3
+  url: https://github.com/circuitvalley/USB_C_Industrial_Camera_FPGA_USB3
+  description: Source and Documentation files for USB C Industrial Camera Project, This repo contains PCB boards, FPGA , Camera and USB along with FPGA Firmware and USB Controller Firmware source.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1181
+  pushed_at: '2026-09-13'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: splinedrive/kianRiscV
+  url: https://github.com/splinedrive/kianRiscV
+  description: 'RISC-V XV6/Linux SoC, marchID: 0x2b, 0x34'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1141
+  pushed_at: '2026-11-24'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: veryl-lang/veryl
+  url: https://github.com/veryl-lang/veryl
+  description: 'Veryl: A Modern Hardware Description Language'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1095
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: FPGAwars/apio
+  url: https://github.com/FPGAwars/apio
+  description: ':seedling: Open source ecosystem for open FPGA boards'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1035
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: syntacore/scr1
+  url: https://github.com/syntacore/scr1
+  description: SCR1 is a high-quality open-source RISC-V MCU core in Verilog
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1020
+  pushed_at: '2026-11-26'
+  sources:
+  - github-topics
+  note: found via topic:verilog
+- name: RIOT-OS/RIOT
+  url: https://github.com/RIOT-OS/RIOT
+  description: RIOT -  The friendly OS for IoT
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5856
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: littlekernel/lk
+  url: https://github.com/littlekernel/lk
+  description: LK embedded kernel
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3727
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: imKeYan/EmbedBooks
+  url: https://github.com/imKeYan/EmbedBooks
+  description: 嵌入式经典书籍分享，C程序员常读书单整理，含下载地址，成体系提升技术能力。书籍资源包括电子基础、C/C++、Arm架构、Linux、网络、设计模式、各类行业报告等等。
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2092
+  pushed_at: '2026-05-07'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: QuantumLeaps/modern-embedded-programming-course
+  url: https://github.com/QuantumLeaps/modern-embedded-programming-course
+  description: Companion repository to the "Modern Embedded Systems Programming" video course.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1617
+  pushed_at: '2026-07-07'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: QuantumLeaps/qpc
+  url: https://github.com/QuantumLeaps/qpc
+  description: QP/C Real-Time Event Framework/RTOS implements event-driven Active Object (Actor) model combined with Hierarchical State Machines. Specifically designed for embedded systems (e.g., ARM Cortex-M MCUs).
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1415
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: whitecatboard/Lua-RTOS-ESP32
+  url: https://github.com/whitecatboard/Lua-RTOS-ESP32
+  description: Lua RTOS for ESP32
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1339
+  pushed_at: '2026-12-27'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: weston-embedded/uC-OS3
+  url: https://github.com/weston-embedded/uC-OS3
+  description: µC/OS-III is a preemptive, highly portable, and scalable real-time kernel. Designed for ease of use on a huge number of CPU architectures.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1108
+  pushed_at: '2026-12-15'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: rokath/trice
+  url: https://github.com/rokath/trice
+  description: 🟢 Ultra-fast, tiny C/C++ tracing and logging, even in interrupts ⚡, with printf-like syntax and real-time PC visualization 💻
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1044
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: IoTSharp/mqttclient
+  url: https://github.com/IoTSharp/mqttclient
+  description: A high-performance, high-stability, cross-platform MQTT client, developed based on the socket API, can be used on embedded devices (FreeRTOS / LiteOS / RT-Thread / TencentOS tiny), Linux, Windows, Mac, with a very concise The API interface realizes the quality of service of QOS2 with very few resources, and seamlessly connects the mbedtls encryption library.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 856
+  pushed_at: '2026-02-11'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: f9micro/f9-kernel
+  url: https://github.com/f9micro/f9-kernel
+  description: An efficient and secure microkernel built for ARM Cortex-M cores, inspired by L4
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 772
+  pushed_at: '2026-03-25'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: TrampolineRTOS/trampoline
+  url: https://github.com/TrampolineRTOS/trampoline
+  description: Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standards.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 768
+  pushed_at: '2026-10-19'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: weston-embedded/uC-OS2
+  url: https://github.com/weston-embedded/uC-OS2
+  description: µC/OS-II is a preemptive, highly portable, and scalable real-time kernels. Designed for ease of use on a huge number of CPU architectures.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 746
+  pushed_at: '2026-12-15'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: munozabdullah/cortex-cpp
+  url: https://github.com/munozabdullah/cortex-cpp
+  description: For C++ developers building high-performance services, Cortex Cpp is the native HTTP and WebSocket framework that compiles request routing into static dispatch tables for Windows and Linux.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 652
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: openLuat/LuatOS
+  url: https://github.com/openLuat/LuatOS
+  description: LuatOS -- Powerful embedded Lua Engine for IoT devices, with many components and low memory requirements (16K RAM, 128K Flash)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 615
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: MaJerle/lwesp
+  url: https://github.com/MaJerle/lwesp
+  description: Lightweight and versatile AT parser library for ESP8266 and ESP32 devices.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 567
+  pushed_at: '2026-11-29'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: skaiui2/SKRTOS_sparrow
+  url: https://github.com/skaiui2/SKRTOS_sparrow
+  description: A modular RTOS microkernel with tutorials—built for embedded systems, teaching, and architecture research.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 506
+  pushed_at: '2026-03-11'
+  sources:
+  - github-topics
+  note: found via topic:rtos
+- name: thingsboard/thingsboard-gateway
+  url: https://github.com/thingsboard/thingsboard-gateway
+  description: Open-source IoT Gateway - integrates devices connected to legacy and third-party systems with ThingsBoard IoT Platform using Modbus, CAN bus, BACnet, BLE, OPC-UA, MQTT, ODBC and REST protocols.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2229
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: hypery11/flipper-tesla-fsd
+  url: https://github.com/hypery11/flipper-tesla-fsd
+  description: Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2068
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: cedricp/ddt4all
+  url: https://github.com/cedricp/ddt4all
+  description: OBD tool
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2037
+  pushed_at: '2026-12-20'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: GENIVI/CANdevStudio
+  url: https://github.com/GENIVI/CANdevStudio
+  description: Development tool for CAN bus simulation
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1159
+  pushed_at: '2026-12-01'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: MatthewKuKanich/CAN_Commander
+  url: https://github.com/MatthewKuKanich/CAN_Commander
+  description: CAN Commander is a comprehensive tool designed for the reverse engineering of CAN (Controller Area Network) bus systems. This project aims to provide a robust platform for automotive enthusiasts, engineers, and security researchers to interact with and analyze CAN networks, facilitating a deeper understanding and manipulation of communication.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1114
+  pushed_at: '2026-11-15'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: autowp/arduino-mcp2515
+  url: https://github.com/autowp/arduino-mcp2515
+  description: Arduino MCP2515 CAN interface library
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1052
+  pushed_at: '2026-02-27'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: CaringCaribou/caringcaribou
+  url: https://github.com/CaringCaribou/caringcaribou
+  description: A friendly car security exploration tool for the CAN bus
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 980
+  pushed_at: '2026-06-12'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: Seeed-Studio/Seeed_Arduino_CAN
+  url: https://github.com/Seeed-Studio/Seeed_Arduino_CAN
+  description: Seeed Arduino CAN-BUS library - MCP2518FD&MCP2515&MCP2551
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 940
+  pushed_at: '2026-05-26'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: zhinkgit/embeddedskills
+  url: https://github.com/zhinkgit/embeddedskills
+  description: An open-source collection of embedded development and debugging skills for Claude Code, Copilot, TRAE, and other AI coding assistants that support the Skill protocol. Once installed, the AI assistant can directly operate compilers, debuggers, and communication buses, automating the full workflow from code generation to hardware verification.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 878
+  pushed_at: '2026-12-09'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: MagnusThome/RejsaCAN-ESP32
+  url: https://github.com/MagnusThome/RejsaCAN-ESP32
+  description: ESP32 and ESP32-S3 board with CAN interface, runs on 12V power (with auto shutdown)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 839
+  pushed_at: '2026-07-26'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: pylessard/python-udsoncan
+  url: https://github.com/pylessard/python-udsoncan
+  description: Python implementation of UDS (ISO-14229) standard.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 761
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: szieke/ScriptCommunicator_serial-terminal
+  url: https://github.com/szieke/ScriptCommunicator_serial-terminal
+  description: 'Scriptable cross-platform data terminal which supports: serial port, UDP, TCP, SPI, I2C and CAN.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 760
+  pushed_at: '2026-01-29'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: Ircama/ELM327-emulator
+  url: https://github.com/Ircama/ELM327-emulator
+  description: ELM327 Emulator for testing software interfacing OBDII via ELM327 adapter supporting multi-ECU simulation
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 730
+  pushed_at: '2026-12-26'
+  sources:
+  - github-topics
+  note: found via topic:can-bus
+- name: canopen-python/canopen
+  url: https://github.com/canopen-python/canopen
+  description: CANopen for Python
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 570
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:canopen
+- name: OpenEtherCATsociety/SOEM
+  url: https://github.com/OpenEtherCATsociety/SOEM
+  description: Simple Open Source EtherCAT Master
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2183
+  pushed_at: '2026-10-15'
+  sources:
+  - github-topics
+  note: found via topic:ethercat
+- name: OpenEtherCATsociety/SOES
+  url: https://github.com/OpenEtherCATsociety/SOES
+  description: Simple Open Source EtherCAT Slave
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 875
+  pushed_at: '2026-11-20'
+  sources:
+  - github-topics
+  note: found via topic:ethercat
+- name: ghaerr/elks
+  url: https://github.com/ghaerr/elks
+  description: Embeddable Linux Kernel Subset - Linux for 8086
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1748
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: sony/flutter-embedded-linux
+  url: https://github.com/sony/flutter-embedded-linux
+  description: Embedded Linux embedding for Flutter
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1359
+  pushed_at: '2025-07-25'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: dikeckaan/mu300-linux
+  url: https://github.com/dikeckaan/mu300-linux
+  description: 'Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1257
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: OWASP/IoTGoat
+  url: https://github.com/OWASP/IoTGoat
+  description: IoTGoat is a deliberately insecure firmware created to educate software developers and security professionals with testing commonly found vulnerabilities in IoT devices.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 985
+  pushed_at: '2026-12-13'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: chris-ritsen/samsung-tv-root
+  url: https://github.com/chris-ritsen/samsung-tv-root
+  description: Samsung Tizen root
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 689
+  pushed_at: '2026-11-14'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: Harmony-NG/harmony-ng
+  url: https://github.com/Harmony-NG/harmony-ng
+  description: 'Open firmware and local control for Logitech Harmony Hubs and Harmony remotes: Linux 6.18, web app, IR, Bluetooth, RF remotes, plugins, MQTT and Home Assistant'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 581
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:embedded-linux
+- name: sysprog21/lkmpg
+  url: https://github.com/sysprog21/lkmpg
+  description: The Linux Kernel Module Programming Guide (updated for 5.0+ kernels)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8681
+  pushed_at: '2026-09-07'
+  sources:
+  - github-topics
+  note: found via topic:device-driver
+- name: dokan-dev/dokany
+  url: https://github.com/dokan-dev/dokany
+  description: User mode file system library for windows with FUSE Wrapper
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6012
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:device-driver
+- name: analogdevicesinc/no-OS
+  url: https://github.com/analogdevicesinc/no-OS
+  description: Software drivers in C for systems without an operating system
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1428
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:device-driver
+- name: ikwzm/udmabuf
+  url: https://github.com/ikwzm/udmabuf
+  description: User space mappable dma buffer device driver for Linux.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 713
+  pushed_at: '2026-11-24'
+  sources:
+  - github-topics
+  note: found via topic:device-driver
+- name: infinition/Bjorn
+  url: https://github.com/infinition/Bjorn
+  description: Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6441
+  pushed_at: '2026-07-20'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: V33RU/awesome-connected-things-sec
+  url: https://github.com/V33RU/awesome-connected-things-sec
+  description: A Curated list of Security Resources for all connected things
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3605
+  pushed_at: '2026-12-24'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: wilbowes/EchoMuse
+  url: https://github.com/wilbowes/EchoMuse
+  description: 'A local voice assistant for Home Assistant on old Amazon Echoes, with no Amazon software left on them: our own Linux userspace (emOS), our own audio pipeline, and a wake word that runs on the Echo, so nothing is sent until you say it.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1804
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: AIshihzong/awesome-reverse-engineer-anything
+  url: https://github.com/AIshihzong/awesome-reverse-engineer-anything
+  description: 'Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1544
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: GhostESP-Revival/GhostESP
+  url: https://github.com/GhostESP-Revival/GhostESP
+  description: The open-source wireless research platform for ESP32.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1347
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: wanderdev0/OpenTagViewer
+  url: https://github.com/wanderdev0/OpenTagViewer
+  description: Track your AirTags, Apple and Google FindMy devices and custom tags in one place on Android
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 535
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:hardware-hacking
+- name: Hack-with-Github/Awesome-Hacking
+  url: https://github.com/Hack-with-Github/Awesome-Hacking
+  description: A collection of various awesome lists for hackers, pentesters and security researchers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 129825
+  pushed_at: '2026-10-27'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: xtekky/gpt4free
+  url: https://github.com/xtekky/gpt4free
+  description: The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 67289
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: x64dbg/x64dbg
+  url: https://github.com/x64dbg/x64dbg
+  description: An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 50758
+  pushed_at: '2026-12-06'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: JCodesMore/ai-website-cloner-template
+  url: https://github.com/JCodesMore/ai-website-cloner-template
+  description: Clone any website with one command using AI coding agents
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 41749
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: librepods-org/librepods
+  url: https://github.com/librepods-org/librepods
+  description: AirPods liberated from Apple's ecosystem.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 31525
+  pushed_at: '2026-12-07'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: iBotPeaches/Apktool
+  url: https://github.com/iBotPeaches/Apktool
+  description: A tool for reverse engineering Android apk files
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 27778
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: radareorg/radare2
+  url: https://github.com/radareorg/radare2
+  description: UNIX-like reverse engineering framework and command-line toolset
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 25765
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: JuneYaooo/rea-video
+  url: https://github.com/JuneYaooo/rea-video
+  description: 'Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 23414
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: rizinorg/cutter
+  url: https://github.com/rizinorg/cutter
+  description: Free and Open Source Reverse Engineering Platform powered by rizin
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 20503
+  pushed_at: '2026-12-25'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: ntegrals/Awesome-Hacking-Resources
+  url: https://github.com/ntegrals/Awesome-Hacking-Resources
+  description: A collection of hacking / penetration testing resources to make you better!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 17778
+  pushed_at: '2026-12-25'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: Tyrrrz/YoutubeDownloader
+  url: https://github.com/Tyrrrz/YoutubeDownloader
+  description: Downloads videos and playlists from YouTube
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 17010
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: mytechnotalent/Reverse-Engineering
+  url: https://github.com/mytechnotalent/Reverse-Engineering
+  description: A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 15470
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: seemoo-lab/openhaystack
+  url: https://github.com/seemoo-lab/openhaystack
+  description: Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 15440
+  pushed_at: '2026-08-17'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: HIllya51/LunaTranslator
+  url: https://github.com/HIllya51/LunaTranslator
+  description: 视觉小说翻译器 / Visual Novel Translator
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 14974
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: mrexodia/ida-pro-mcp
+  url: https://github.com/mrexodia/ida-pro-mcp
+  description: AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13914
+  pushed_at: '2026-12-02'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: OWASP/mastg
+  url: https://github.com/OWASP/mastg
+  description: The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13451
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: Jakeschincariol/replica-skill
+  url: https://github.com/Jakeschincariol/replica-skill
+  description: 'Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13445
+  pushed_at: '2026-10-03'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: majd/ipatool
+  url: https://github.com/majd/ipatool
+  description: Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 13008
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: horsicq/Detect-It-Easy
+  url: https://github.com/horsicq/Detect-It-Easy
+  description: Program for determining types of files for Windows, Linux and MacOS.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 12267
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: WhiskeySockets/Baileys
+  url: https://github.com/WhiskeySockets/Baileys
+  description: Socket-based TS/JavaScript API for WhatsApp Web
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 12181
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: pwndbg/pwndbg
+  url: https://github.com/pwndbg/pwndbg
+  description: Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 11340
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: rehan-remade/universal-modder
+  url: https://github.com/rehan-remade/universal-modder
+  description: 'Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 10442
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: alufers/mitmproxy2swagger
+  url: https://github.com/alufers/mitmproxy2swagger
+  description: Automagically reverse-engineer REST APIs via capturing traffic
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9780
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: unicorn-engine/unicorn
+  url: https://github.com/unicorn-engine/unicorn
+  description: Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9730
+  pushed_at: '2026-11-10'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: qybaihe/bla
+  url: https://github.com/qybaihe/bla
+  description: 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9498
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: mandiant/flare-vm
+  url: https://github.com/mandiant/flare-vm
+  description: A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9477
+  pushed_at: '2026-10-07'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: capstone-engine/capstone
+  url: https://github.com/capstone-engine/capstone
+  description: Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum VM, HPPA, LoongArch, M68K, M680X, Mips, MOS65XX, PPC, RISC-V(rv32G/rv64G), SH, Sparc, SystemZ, TMS320C64X, TriCore, Webassembly, XCore and X86.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 9317
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: firerpa/lamda
+  url: https://github.com/firerpa/lamda
+  description: 'Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8857
+  pushed_at: '2026-12-06'
+  sources:
+  - github-topics
+  note: found via topic:reverse-engineering
+- name: OpenHantek/OpenHantek6022
+  url: https://github.com/OpenHantek/OpenHantek6022
+  description: OpenHantek6022 is a DSO software for Hantek USB digital signal oscilloscopes 6022BE / BL. Development OS is Debian Linux, but the program also works on FreeBSD, MacOS, RaspberryPi and Windows. No support for non-Linux related issues unless a volunteer steps in!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1178
+  pushed_at: '2026-12-08'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: BojanJurca/Esp32_oscilloscope
+  url: https://github.com/BojanJurca/Esp32_oscilloscope
+  description: ESP32 oscilloscope - see the signals through Web browser the way ESP32 sees them
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1104
+  pushed_at: '2026-06-02'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: alemidev/scope-tui
+  url: https://github.com/alemidev/scope-tui
+  description: oscilloscope/vectorscope/spectroscope for your terminal
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 784
+  pushed_at: '2026-12-07'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: jameshball/osci-render
+  url: https://github.com/jameshball/osci-render
+  description: 〰📺🔊 Synthesiser audio plugin for making music by drawing objects on an oscilloscope using audio.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 756
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: nominal-io/instro
+  url: https://github.com/nominal-io/instro
+  description: An open-source library for hardware test instrumentation
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 741
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: drandyhaas/HaasoscopePro
+  url: https://github.com/drandyhaas/HaasoscopePro
+  description: Affordable 2 GHz 3.2 GS/s 12 bit open-source open-hardware expandable USB real-time oscilloscope
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 504
+  pushed_at: '2026-12-19'
+  sources:
+  - github-topics
+  note: found via topic:oscilloscope
+- name: BigBodyCobain/Shadowbroker
+  url: https://github.com/BigBodyCobain/Shadowbroker
+  description: Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 12043
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: merbanan/rtl_433
+  url: https://github.com/merbanan/rtl_433
+  description: Program to decode radio transmissions from devices on the ISM bands (and other frequencies)
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 8067
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: AlexandreRouma/SDRPlusPlus
+  url: https://github.com/AlexandreRouma/SDRPlusPlus
+  description: Cross-Platform SDR Software
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6796
+  pushed_at: '2026-12-15'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: gnuradio/gnuradio
+  url: https://github.com/gnuradio/gnuradio
+  description: GNU Radio – the Free and Open Software Radio Ecosystem
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 6447
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: portapack-mayhem/mayhem-firmware
+  url: https://github.com/portapack-mayhem/mayhem-firmware
+  description: The firmware for the HackRF+PortaPack H1/H2/H4/H4M
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 5649
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: sgoudelis/ground-station
+  url: https://github.com/sgoudelis/ground-station
+  description: Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control, and telemetry decoding
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4940
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: f4exb/sdrangel
+  url: https://github.com/f4exb/sdrangel
+  description: SDR Rx/Tx software for Airspy, Airspy HF+, BladeRF, HackRF, LimeSDR, PlutoSDR, RTL-SDR, SDRplay and FunCube
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4268
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: W00t3k/Awesome-Cellular-Hacking
+  url: https://github.com/W00t3k/Awesome-Cellular-Hacking
+  description: Awesome-Cellular-Hacking
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4219
+  pushed_at: '2026-12-05'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: srsran/srsRAN_4G
+  url: https://github.com/srsran/srsRAN_4G
+  description: Open source SDR 4G software suite from Software Radio Systems (SRS) https://docs.srsran.com/projects/4g
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4207
+  pushed_at: '2026-12-15'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: eracle/OpenOutreach
+  url: https://github.com/eracle/OpenOutreach
+  description: Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 4188
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: gqrx-sdr/gqrx
+  url: https://github.com/gqrx-sdr/gqrx
+  description: Software defined radio receiver powered by GNU Radio and Qt.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 3744
+  pushed_at: '2026-11-23'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: BatchDrake/SigDigger
+  url: https://github.com/BatchDrake/SigDigger
+  description: Qt-based digital signal analyzer, using Suscan core and Sigutils DSP library
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2977
+  pushed_at: '2026-02-11'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: SatDump/SatDump
+  url: https://github.com/SatDump/SatDump
+  description: A generic satellite data processing software.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2676
+  pushed_at: '2026-11-03'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: miek/inspectrum
+  url: https://github.com/miek/inspectrum
+  description: Radio signal analyser
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2575
+  pushed_at: '2025-12-06'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: gnss-sdr/gnss-sdr
+  url: https://github.com/gnss-sdr/gnss-sdr
+  description: GNSS-SDR, an open-source software-defined GNSS receiver
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2364
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: kismetwireless/kismet
+  url: https://github.com/kismetwireless/kismet
+  description: Github mirror of official Kismet repository
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2326
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: cjcliffe/CubicSDR
+  url: https://github.com/cjcliffe/CubicSDR
+  description: Cross-Platform Software-Defined Radio Application
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2318
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: DSheirer/sdrtrunk
+  url: https://github.com/DSheirer/sdrtrunk
+  description: A cross-platform java application for decoding, monitoring, recording and streaming trunked mobile and related radio protocols using Software Defined Radios (SDR).
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2298
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: ESPARGOS/esp-sdr
+  url: https://github.com/ESPARGOS/esp-sdr
+  description: ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2298
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: ainfosec/FISSURE
+  url: https://github.com/ainfosec/FISSURE
+  description: The RF and reverse engineering framework for everyone. Follow and ★ to show your support!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2103
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: wiedehopf/tar1090
+  url: https://github.com/wiedehopf/tar1090
+  description: Provides an improved webinterface for use with ADS-B decoders readsb / dump1090-fa
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 2010
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: adswill/OnAir-SDR
+  url: https://github.com/adswill/OnAir-SDR
+  description: 'Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1676
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: ghostop14/sparrow-wifi
+  url: https://github.com/ghostop14/sparrow-wifi
+  description: Next-Gen GUI-based WiFi and Bluetooth Analyzer for Linux
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1665
+  pushed_at: '2026-11-20'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: rt-bishop/Look4Sat
+  url: https://github.com/rt-bishop/Look4Sat
+  description: Satellite tracker and pass predictor for Android, inspired by Gpredict
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1595
+  pushed_at: '2026-10-11'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: pothosware/SoapySDR
+  url: https://github.com/pothosware/SoapySDR
+  description: Vendor and platform neutral SDR support library.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1571
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: 7h30th3r0n3/Raspyjack
+  url: https://github.com/7h30th3r0n3/Raspyjack
+  description: Small offensive network toolkit for Raspberry Pi (+ Waveshare 1.44″ LCD HAT) and Cardputer Zero inspired by pager and sharkjack fonctionnalities.  For redteam and educational purposes only.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 1455
+  pushed_at: '2026-12-22'
+  sources:
+  - github-topics
+  note: found via topic:sdr
+- name: codecrafters-io/build-your-own-x
+  url: https://github.com/codecrafters-io/build-your-own-x
+  description: Master programming by recreating your favorite technologies from scratch.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 572784
+  pushed_at: '2026-12-29'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: sindresorhus/awesome
+  url: https://github.com/sindresorhus/awesome
+  description: '😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 562384
+  pushed_at: '2026-09-02'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: awesome-selfhosted/awesome-selfhosted
+  url: https://github.com/awesome-selfhosted/awesome-selfhosted
+  description: A list of Free Software network services and web applications which can be hosted on your own servers
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 352159
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: vinta/awesome-python
+  url: https://github.com/vinta/awesome-python
+  description: The definitive list that answers "I want to do X in Python, which tool should I use?"
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 344025
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: ossu/computer-science
+  url: https://github.com/ossu/computer-science
+  description: 🎓 Path to a free self-taught education in Computer Science!
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 214211
+  pushed_at: '2026-12-09'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: avelino/awesome-go
+  url: https://github.com/avelino/awesome-go
+  description: A curated list of awesome Go frameworks, libraries and software
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 203338
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: f/prompts.chat
+  url: https://github.com/f/prompts.chat
+  description: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 181922
+  pushed_at: '2026-12-30'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: VoltAgent/awesome-design-md
+  url: https://github.com/VoltAgent/awesome-design-md
+  description: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 150176
+  pushed_at: '2026-12-21'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: ripienaar/free-for-dev
+  url: https://github.com/ripienaar/free-for-dev
+  description: A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 146797
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: Chalarangelo/30-seconds-of-code
+  url: https://github.com/Chalarangelo/30-seconds-of-code
+  description: Coding articles to level up your development skills
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 129917
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: jaywcjlove/awesome-mac
+  url: https://github.com/jaywcjlove/awesome-mac
+  description:  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 122224
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: iluwatar/java-design-patterns
+  url: https://github.com/iluwatar/java-design-patterns
+  description: Design patterns implemented in Java
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 95030
+  pushed_at: '2026-10-08'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: MunGell/awesome-for-beginners
+  url: https://github.com/MunGell/awesome-for-beginners
+  description: A list of awesome beginners-friendly projects.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 93093
+  pushed_at: '2026-12-26'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: binhnguyennus/awesome-scalability
+  url: https://github.com/binhnguyennus/awesome-scalability
+  description: The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 76976
+  pushed_at: '2026-01-04'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: enaqx/awesome-react
+  url: https://github.com/enaqx/awesome-react
+  description: A collection of awesome things regarding React ecosystem
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 75759
+  pushed_at: '2026-09-04'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: fffaraz/awesome-cpp
+  url: https://github.com/fffaraz/awesome-cpp
+  description: A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 75215
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: sindresorhus/awesome-nodejs
+  url: https://github.com/sindresorhus/awesome-nodejs
+  description: ':zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 68014
+  pushed_at: '2026-09-02'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: Solido/awesome-flutter
+  url: https://github.com/Solido/awesome-flutter
+  description: An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 62414
+  pushed_at: '2026-09-03'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: hesreallyhim/awesome-claude-code
+  url: https://github.com/hesreallyhim/awesome-claude-code
+  description: A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 61210
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: lukasz-madon/awesome-remote-job
+  url: https://github.com/lukasz-madon/awesome-remote-job
+  description: A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 56954
+  pushed_at: '2026-09-21'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: VoltAgent/awesome-openclaw-skills
+  url: https://github.com/VoltAgent/awesome-openclaw-skills
+  description: A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 54555
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: serhii-londar/open-source-mac-os-apps
+  url: https://github.com/serhii-londar/open-source-mac-os-apps
+  description: 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 52742
+  pushed_at: '2027-01-01'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: DovAmir/awesome-design-patterns
+  url: https://github.com/DovAmir/awesome-design-patterns
+  description: A curated list of software and architecture related design patterns.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 50408
+  pushed_at: '2026-12-23'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: akullpp/awesome-java
+  url: https://github.com/akullpp/awesome-java
+  description: A curated list of awesome frameworks, libraries and software for the Java programming language.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 49913
+  pushed_at: '2026-09-23'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: brillout/awesome-react-components
+  url: https://github.com/brillout/awesome-react-components
+  description: Curated List of React Components & Libraries.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 49203
+  pushed_at: '2026-01-26'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: docker/awesome-compose
+  url: https://github.com/docker/awesome-compose
+  description: Awesome Docker Compose samples
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 46939
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: PatrickJS/awesome-cursorrules
+  url: https://github.com/PatrickJS/awesome-cursorrules
+  description: 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 41286
+  pushed_at: '2026-05-30'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: VoltAgent/claude-code-skills
+  url: https://github.com/VoltAgent/claude-code-skills
+  description: 'Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 38767
+  pushed_at: '2026-12-31'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: alebcay/awesome-shell
+  url: https://github.com/alebcay/awesome-shell
+  description: A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 38181
+  pushed_at: '2025-08-28'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
+- name: veggiemonk/awesome-docker
+  url: https://github.com/veggiemonk/awesome-docker
+  description: ':whale: A curated list of Docker resources and projects'
+  sub: TODO
+  type: repo
+  level: intermediate
+  stars: 37461
+  pushed_at: '2026-12-28'
+  sources:
+  - github-topics
+  note: found via topic:awesome-list
