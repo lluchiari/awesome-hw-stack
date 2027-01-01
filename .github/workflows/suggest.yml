@@ -55,7 +55,7 @@ jobs:
 
       - name: Explain what went wrong
         if: failure() && steps.entry.outputs.error != ''
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           ERR: ${{ steps.entry.outputs.error }}
         with:
